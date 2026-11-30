@@ -435,9 +435,9 @@ entries:
       been or will be filed on the model and rules described. The classification testers, incident coders, adjudicator,
       screeners and pre-publication reviewers were AI tools working under the author's direction; this is not peer
       review. The HO5 frame snapshot files are not redistributed; see S4/HO5/frames/SNAPSHOTS.md in the ZIP archive.
-    status: hold
-    reason: "Paper H v1.0 prepared for deposit on 30 Nov 2026 (sole author). Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets; the two registered HO5 files name the coders' provider, documented in S4/HO5/REDACTIONS.md); rights: own text and figures, CC BY badge as licensed, short quotations, no frame data redistributed; both gates confirmed by the author on 30 Nov 2026. Metadata review open."
-    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: open }
+    status: cleared
+    reason: "Paper H v1.0 prepared for deposit on 30 Nov 2026 (sole author). Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets; the two registered HO5 files name the coders' provider, documented in S4/HO5/REDACTIONS.md); rights: own text and figures, CC BY badge as licensed, short quotations, no frame data redistributed; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
   # Paper B v1.0: executive brief, research article, supplements S1–S7, the S1a requirements as CSV and one ZIP
   # archive (supplement sources; the S2-timeseries script is Apache-2.0), deposited as one work. Replaces the earlier
@@ -482,9 +482,9 @@ entries:
       example and as input to the W3C Community Group working on a high-assurance profile (proposed working title
       VC-HAP); it is not a W3C specification or Community Group report. The author's Community Group role is disclosed
       in the Statements.
-    status: hold
-    reason: "Sole-authored independent baseline analysis (author decision 30 Nov 2026); replaces the earlier planned co-authored profile entry; co-author gate not applicable. Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets); rights: own text and figures, CC BY badge as licensed, short quotations, ETSI documents cited not redistributed, script Apache-2.0; both gates confirmed by the author on 30 Nov 2026. Metadata review open."
-    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: open }
+    status: cleared
+    reason: "Sole-authored independent baseline analysis (author decision 30 Nov 2026); replaces the earlier planned co-authored profile entry; co-author gate not applicable. Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets); rights: own text and figures, CC BY badge as licensed, short quotations, ETSI documents cited not redistributed, script Apache-2.0; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
   - id: planned-agent-key-management-safety-kernel
     status: hold
