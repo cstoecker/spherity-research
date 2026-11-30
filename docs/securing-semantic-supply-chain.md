@@ -181,6 +181,14 @@ series_items:
     label: "Paper A"
     title: "Securing the Semantic Supply Chain"
     url: "/securing-semantic-supply-chain.html"
+  - position: 2
+    label: "Paper B"
+    title: "High-Assurance W3C Verifiable Credentials"
+    url: "/high-assurance-w3c-vc-baseline.html"
+  - position: 3
+    label: "Paper H"
+    title: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems"
+    url: "/secure-supply-chain-thinking-agentic-cps.html"
 
 search_research:
   reviewed_on: "2026-11-16"
