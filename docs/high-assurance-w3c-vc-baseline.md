@@ -15,7 +15,7 @@ abstract: "Verifiable credentials can support decisions with legal and economic 
 paper_status: "Spherity Research · Executive Brief + Research Article + Supplements · Version 1.0"
 paper_version: "1.0"
 # After the Zenodo DOI is reserved, add it here (without "https://doi.org/"):
-# doi: "10.5281/zenodo.0000000"
+doi: "10.5281/zenodo.24691034"
 authors:
   - "Dr. Carsten Stöcker"
 author_entities:

@@ -428,6 +428,8 @@ entries:
         identifier: "10.5281/zenodo.24293613"
       - relation: references
         identifier: "https://github.com/cstoecker/spherity-research/commit/4780d7b8b1e0cf5fb40431edd6575af270da371b"
+      - relation: references
+        identifier: "10.5281/zenodo.24691034"
     notes_for_zenodo: >-
       Research cut-off: external sources checked to 30 November 2026 (final review checks); most sources were accessed
       earlier, as dated in the references; legal facts are readings as of November 2026. The record holds one work: an executive brief, the research article,
@@ -435,16 +437,18 @@ entries:
       been or will be filed on the model and rules described. The classification testers, incident coders, adjudicator,
       screeners and pre-publication reviewers were AI tools working under the author's direction; this is not peer
       review. The HO5 frame snapshot files are not redistributed; see S4/HO5/frames/SNAPSHOTS.md in the ZIP archive.
-    status: cleared
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.24691030
+      concept_doi: 10.5281/zenodo.24691029
+      record_id: 24691030
+      published: "2026-11-30T16:58Z"
     reason: "Paper H v1.0 prepared for deposit on 30 Nov 2026 (sole author). Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets; the two registered HO5 files name the coders' provider, documented in S4/HO5/REDACTIONS.md); rights: own text and figures, CC BY badge as licensed, short quotations, no frame data redistributed; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
   # Paper B v1.0: executive brief, research article, supplements S1–S7, the S1a requirements as CSV and one ZIP
   # archive (supplement sources; the S2-timeseries script is Apache-2.0), deposited as one work. Replaces the earlier
-  # entry planned-haip-w3c-profile. Prepared on 30 Nov 2026; not deposited.
-  # Mutual link to Paper H, to add as a related identifier once both DOIs are reserved (not yet known):
-  #   - relation: references
-  #     identifier: "<Paper H version DOI>"
+  # entry planned-haip-w3c-profile. Production draft created on 30 Nov 2026 (DOI reserved); mutual link to Paper H set.
   - id: high-assurance-w3c-vc-baseline-analysis
     page: docs/high-assurance-w3c-vc-baseline.md
     title: "High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs"
@@ -469,6 +473,8 @@ entries:
     related_identifiers:
       - relation: references
         identifier: "10.5281/zenodo.24293613"
+      - relation: references
+        identifier: "10.5281/zenodo.24691030"
     notes_for_zenodo: >-
       Research cut-off: web sources accessed 17 November 2026 unless stated; sources checked against their primary
       source on 24 November 2026, editions dated after that read on 27 November 2026, and the final review checks
@@ -482,7 +488,12 @@ entries:
       example and as input to the W3C Community Group working on a high-assurance profile (proposed working title
       VC-HAP); it is not a W3C specification or Community Group report. The author's Community Group role is disclosed
       in the Statements.
-    status: cleared
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.24691034
+      concept_doi: 10.5281/zenodo.24691033
+      record_id: 24691034
+      published: "2026-11-30T16:58Z"
     reason: "Sole-authored independent baseline analysis (author decision 30 Nov 2026); replaces the earlier planned co-authored profile entry; co-author gate not applicable. Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets); rights: own text and figures, CC BY badge as licensed, short quotations, ETSI documents cited not redistributed, script Apache-2.0; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
