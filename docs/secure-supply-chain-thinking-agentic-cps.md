@@ -109,9 +109,254 @@ associated_media:
 cover_image: "/assets/secure-supply-chain-thinking/v1.0/executive-brief-cover.jpg"
 cover_image_alt: "First page of the executive brief Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems by Dr. Carsten Stöcker, version 1.0."
 
+figure_objects:
+  - id: "paper-h-brief-figure-1"
+    name: "Securing an agentic system: the idea in one picture"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.png"
+    alt: "Diagram in three parts: six groups of supply chains crossing supplier, integrator and your company; one checkpoint that asks three questions before an ordinary action and then acts or refuses, above a band stating that a local emergency stop acts at once, without this checkpoint; a bar of known, unknown and known-risk shares. Described in full below the figure."
+    width: 800
+    height: 726
+    description: "Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see \"The core\"). The bar shows, for illustration only, what is known and checked, unknown, or a known risk."
+    caption: "The idea in one picture. Source: Paper H v1.0, executive brief, Figure 1, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: &paper_h_figure_rightsholder
+      type: "Person"
+      name: "Dr. Carsten Stöcker"
+      url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    keywords: ["secure supply-chain thinking", "agentic cyber-physical systems", "commit point", "coverage", "supply-chain security"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Securing an agentic system: the idea in one picture — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/brief-figure-1-idea-in-one-picture.pdf"
+  - id: "paper-h-article-figure-1"
+    name: "A physical-AI reference set-up and its supply chains"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.png"
+    alt: "Diagram: ten supply chains, one per class, feed eight component groups of a generic agentic CPS through a matrix band; the agent layer reaches devices only through a commit point, and a safety function acts on the actuators without the agent. A dashed physical-protection frame surrounds all component groups; an arrow from it enters the commit point."
+    width: 700
+    height: 593
+    description: "Left: ten supply chains, one per class of the taxonomy. Middle: a matrix band in which a dot marks that the chain delivers artefacts to at least one component of a component group, and each chain's row ends in an arrow at a vertical delivery boundary. From the boundary one arrow enters the frame of the set-up at its title: the chains deliver into the set-up as a whole, not into the box level with a row. Right, inside that frame: a generic reference set-up of an agentic cyber-physical system that deploys physical AI. At the top, H People: the human operator interface for approvals, overrides and oversight. Below it, A Agent layer, with delegated authority: a planner or orchestrator agent, a foundation or vision-language-action model, system prompts and skills, and tools with their descriptions (MCP). Beside it, B Data and knowledge (knowledge graph, digital twin, product passport), C Compute (edge compute, TEE or GPU) and G Services (cloud APIs, inference services, registries and data spaces). The agent layer reaches the devices only through a commit point that applies QEU and writes a receipt. D Device and control: perception sensors feed a controller (PLC) that drives actuators; firmware and an operating system run in each device; a safety PLC or safety function acts on the actuators without the agent. The actuators act on the physical process (robots, vehicles, machines, grid and building assets), which the sensors perceive. Two bars underlie everything: E Connectivity and time (network, TSN or 5G, time source) and F Identity and keys (HSM, secure element, device and signing keys). A dashed frame inside the frame of the set-up surrounds all component groups: physical protection (§16), that is enclosures, seals, tamper sensors, cameras and access control; an arrow from the frame enters the commit point, because their evidence (EVD) reaches it (PH-1, PH-2), and physical access is an authority grant (AUT, PH-4). The matrix: MAT (hardware and parts: chips, sensors, cells, modules) feeds Compute, Device and control, Connectivity and time, Identity and keys; COD (firmware and software: firmware, OS, PLC logic, agent code) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys; MOD (models: base, adapted, merged, edge models) feeds Agent layer, Data and knowledge, Device and control; EVD (data and evidence: training data, telemetry, attestations) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys, Services, People; DIR (prompts, skills, manuals: system prompts, skills, procedures) feeds Agent layer, Device and control, People; SEM (vocabularies, meaning: ontologies, units, schemas) feeds Agent layer, Data and knowledge, Device and control, Services; NRM (norms, standards, law: standards, grid codes, contracts) feeds Agent layer, Data and knowledge, Device and control, Connectivity and time, Identity and keys, Services, People; AUT (keys, credentials, mandates: keys, certificates, tokens) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys, Services, People; SVC (services: cloud, inference, network, GNSS) feeds Agent layer, Data and knowledge, Compute, Connectivity and time, Services; ACT (people and agents: operators, suppliers, agent instances) feeds Agent layer, Device and control, Identity and keys, Services, People."
+    caption: "A physical-AI reference set-up and its supply chains. Right: a generic agentic CPS in eight component groups (A–H). The agent layer reaches the devices only through a commit point (§10); the safety function acts on the actuators without the agent; connectivity and time (E) and identity and keys (F) underlie every other group. Left: ten supply chains, one per class (Figure 5; Supplement S8). A dot in the band marks a chain that delivers artefacts to at least one component of the group. The dashed frame is the physical protection of the components (§16): enclosures, seals, tamper sensors, cameras and access control, whose evidence (EVD) reaches the commit point (PH-1, PH-2), while physical access is an authority grant (AUT, PH-4). The set-up and the matrix are illustrative, not exhaustive. Source: Paper H v1.0, Figure 1, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["physical AI", "agentic cyber-physical systems", "supply-chain security", "commit point", "safety function"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "A physical-AI reference set-up and its supply chains — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-01-physical-ai-reference.pdf"
+  - id: "paper-h-article-figure-4"
+    name: "The model at a glance: one artefact record, eight primitives and sixteen invariants"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.png"
+    alt: "Diagram: the eight primitives P1 to P8 write one artefact record with eleven fields; sixteen invariants SC-I1 to SC-I16 hold on it, in three groups."
+    width: 700
+    height: 471
+    description: "Three columns. Left: the eight primitive operations and what each writes: P1 originate writes the origin without inputs, and the release authority declares class and facets; P2 transform writes lineage from inputs, and its translate form re-releases content in another form or class; P3 aggregate or disaggregate writes containment; P4 assert writes claims on existing artefacts, registered dependants and resolutions of contested classes; P5 authorise or delegate writes authority grants; P6 transfer writes custody, ownership, control, licence and succession; P7 bind or unbind writes binding; P8 set-status writes status and is its only writer. Centre: the artefact record with eleven fields: identity, class (highlighted), facets, origin and lineage, closure, claims and levels, status, algorithm profile, propagation class, terms and relations. Right: the sixteen invariants that hold on the record, in three groups: ten headline invariants SC-I1 to SC-I10 (provenance, bounded closure, weakest input per claim, four claim classes, typed propagation, binding at crossings, counted independence, declared horizons, commit points, end-of-life closure); five refinements SC-I11 to SC-I15 (type and instance, attenuation, reflexivity, non-equivocation, conservation); and class integrity SC-I16, a headline invariant: content fills a slot only in the mode of its released class, and another class needs a P2 translate by a release authority of the target class. Each invariant is marked V (checked by the verifier), C (enforced at the commit point) or A (an audited obligation on a party)."
+    caption: "The model at a glance: one artefact record (§9.1), the eight primitives that write it (§9.4) and the sixteen invariants that hold on it (§10.1), grouped as ten headline invariants, five refinements and class integrity (SC-I16). V, C and A mark where each invariant is enforced: by the verifier, at the commit point, or as an audited obligation on a party. Source: Paper H v1.0, Figure 4, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["secure supply-chain thinking", "artefact record", "primitive operations", "invariants"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "The model at a glance: one artefact record, eight primitives and sixteen invariants — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-04-model-at-a-glance.pdf"
+  - id: "paper-h-article-figure-6"
+    name: "Class integrity at a slot (SC-I16)"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.png"
+    alt: "Diagram: retrieved text of class EVD is refused at an instruction slot of mode follow and admitted at an evidence slot; the only route into the follow slot is a P2 translate by a release authority of class DIR. A side note lists the universal slots and the secrets exception."
+    width: 700
+    height: 356
+    description: "Retrieved content, such as a page, email or tool output containing an emergency curtailment order, is class EVD.rec, because content retrieved at run time is evidence and its mode is believe. Offered to an instruction slot of mode follow, which admits only directives (DIR) released for that slot, it is refused. Offered to an evidence slot of mode believe, it is admitted. The only route into the follow slot is a P2 translate hop by a release authority of class DIR, which re-releases it as a new DIR artefact at no higher level; a label never admits content. The check runs at context assembly, at every tool call and at the commit point. Side note: universal slots (custody, transport, integrity check, display for review, archiving, training ingestion) admit every class; under the secrets exception, of the universal slots, an artefact that is, or contains, a secret (such as a key, token, password or account credential) is admitted only to custody, transport, integrity check and sealed archiving, never to display for review or training ingestion, and review is by custodial attestation only; until resolved, a class-contested artefact fills only custody, transport, integrity check and archiving, training ingestion needs a resolution and display for review is only for the review authority; no classification control delays a safety function."
+    caption: "Class integrity at a slot (SC-I16): retrieved text is EVD and is refused at an instruction (follow) slot, as in prompt injection; it reaches that mode only through a P2 translate by a release authority of class DIR. Universal slots admit every decided class; a class-contested artefact gets custody, transport, integrity check and archiving, review display only for the review authority and training only under a resolution (§8.4); the secrets exception limits secrets, among the universal slots, to custody, transport, integrity check and sealed archiving. Source: Paper H v1.0, Figure 6, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["class integrity", "prompt injection", "mode-of-use taxonomy", "AI agent security"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Class integrity at a slot (SC-I16) — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-06-class-integrity-at-a-slot.pdf"
+  - id: "paper-h-article-figure-8"
+    name: "Two planes: provenance chains and authority chains"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.png"
+    alt: "Diagram: authority chains feed an authority plane on top, provenance chains feed a data plane below; a meaning band crosses both; a crypto chip straddles the boundary; both planes converge at a commit point; three attacker arrows mark attacks from outside, a backdoor in a provenance chain and an attack on the authority chain."
+    width: 700
+    height: 506
+    description: "Two horizontal planes. The authority plane, on top, carries authority: AUT keys and certificates, tokens and accounts, grants, mandates and roles, trust lists and registers, and the ACT actors who exercise them. Its question is: who may do this, and is that power genuine and current? Withdrawal there removes a power from then on. It is fed from the left, through one bracket, by five authority chains: CA and PKI with HSMs, identity providers, credential and mandate issuers, trust lists and registers, and policies and rule bundles. The data plane, below, carries artefacts: MAT parts and crypto chips, COD firmware and software, MOD algorithms and models, EVD data and evidence, DIR prompts and skills. Its question is: is this the artefact it claims to be, and is it fit? Withdrawal there ends use or retracts a claim. It is fed by five provenance chains: parts and crypto chips, firmware and software, algorithms and models, data, and prompts. A vertical band, Meaning (SEM), crosses both planes: terms of mandates, roles and policies on the authority plane; units, schemas, vocabularies and mappings on the data plane; one closure for both. A crypto chip is drawn across the boundary between the planes: a part with provenance on the data plane whose custody grade caps the authority of its keys on the authority plane. Both planes feed one commit point on the right, where evidence meets authority, QEU is applied under one meaning closure and a receipt is written (SC-I9); an EVD never fills an AUT slot (SC-I16). Three attacks: (1) an attacker outside tries impersonation, stolen tokens and phishing against the authority plane and is stopped by authentication and authorisation; (2) a backdoor or poison enters a provenance chain upstream, inside a release, and is caught by transparency: provenance, independent rebuild, custody records and logs; (3) an attack on the authority chain itself, by a rogue CA, identity provider, chip, issuer or contractor, is caught by custody, transparency of authority and counted independence."
+    caption: "Two planes. Authority chains feed the authority plane (top), provenance chains the data plane (bottom), and meaning spans both. The planes converge at commit points, where QEU is applied and a receipt written (SC-I9). Three attack directions: (1) from outside against the authority plane, answered by authentication and authorisation; (2) a backdoor in a provenance chain, answered by transparency; (3) an attack on the authority chain itself, answered by custody, transparency of authority and counted independence. The crypto chip is the crossing: a part with provenance whose custody grade caps the authority of its keys. Source: Paper H v1.0, Figure 8, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["authority chains", "provenance", "authority plane", "data plane", "commit point"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Two planes: provenance chains and authority chains — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-08-two-planes.pdf"
+  - id: "paper-h-article-figure-13"
+    name: "Would the model have stopped these incidents? Verdicts on the 96-incident development corpus"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.png"
+    alt: "Bar chart of four verdicts for 96 incidents, round 3 against round 1. Both coders agree in round 3 (at least one coder; both in round 1): prevented 41 (49; 33), contained 17 (31; 11), not bounded 13 (25; 13), cannot assess 6 (10; 5), with Wilson 95 % intervals."
+    width: 700
+    height: 477
+    description: "Horizontal bar chart. Two coders judged, independently and blind, whether the supply-chain model as stated would have stopped each of 96 public supply-chain incidents. Four verdicts: prevented, the attack would not have succeeded; contained, it would have started but been detected or kept from spreading; not bounded, the model would not have helped; cannot assess, the public record is too thin. For each verdict a solid bar shows the round-3 share on which both coders agree, a hatched band extends it to the share that at least one coder gave, and whiskers show the Wilson 95 % interval of the both-coders share. A slimmer grey bar below shows the round-1 share on which both coders agreed, coded blind before the nine settled readings of the model text. Prevented: round 3 both 41 of 96 (42.7 %, interval 33.3 to 52.7), at least one 49 (51.0 %); round 1 both 33 (34.4 %, interval 25.6 to 44.3). Contained: round 3 both 17 (17.7 %, interval 11.4 to 26.5), at least one 31 (32.3 %); round 1 both 11 (11.5 %, interval 6.5 to 19.4). Not bounded: round 3 both 13 (13.5 %, interval 8.1 to 21.8), at least one 25 (26.0 %); round 1 both 13 (13.5 %). Cannot assess: round 3 both 6 (6.2 %, interval 2.9 to 13.0), at least one 10 (10.4 %); round 1 both 5 (5.2 %, interval 2.2 to 11.6). Prevented or contained, both coders: round 3 64 of 96 (67 %); round 1 56 of 96 (58 %). Verdict kappa: round 1 0.50, round 3 0.71; raw agreement in round 3 80.2 %. Limits: the result is a counterfactual that assumes the model is fully and correctly implemented; the coders are AI agents on one model; the incidents also informed the rules, so this is not a held-out test."
+    caption: "Would the model have stopped these incidents? Two blind AI coders (separate sessions of one model) judged the 96 public incidents of the purposively selected development corpus (62 of them attacks through a supply chain, Table 34) against the model as stated. For each verdict, the solid bar is the share on which both coders agree in round 3, the hatched band extends it to the share that at least one coder gave, and the whisker is the 95 % interval (Wilson) of the “both” share. The slim grey bar is the “both” share in round 1, coded blind before the nine settled readings (κ = 0.50; round 3 κ = 0.71). Prevented or contained, both coders: 64 of 96 (67 %) in round 3, 56 of 96 (58 %) in round 1. The verdicts come from AI coders on one model and are a counterfactual, not a held-out test. Data: Supplement S4, S4-agreement-v2.md §2–§3 (round 1) and §8 (round 3). Source: Paper H v1.0, Figure 13, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["incident tests", "supply-chain incidents", "counterfactual", "inter-coder agreement"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Would the model have stopped these incidents? Verdicts on the 96-incident development corpus — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-13-incident-verdicts.pdf"
+  - id: "paper-h-article-figure-14"
+    name: "Held-out test HO4: verdicts on 60 incidents, with and without the 16 seen rows"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.png"
+    alt: "Horizontal bar chart of four verdicts for the 60 held-out incidents, each with a bar for all 60 and one for the 44 unseen rows: prevented, both coders 30 (50 %) and 21 (48 %); contained 12 and 10; not bounded 3 and 3; cannot assess 7 and 5; hatched bands extend to the share at least one coder gave, with Wilson 95 % intervals."
+    width: 700
+    height: 510
+    description: "Horizontal bar chart. Two further coders judged, independently and blind, whether the supply-chain model as stated would have stopped each of 60 public incidents held out from the development corpus. Four verdicts: prevented, the attack would not have succeeded; contained, it would have started but its effects would have been limited (detection counts only if it triggers a specified response within the declared lag, before the harm completes); not bounded, the model would not have helped; cannot assess, the public record is too thin. Each verdict has two bars, one for all 60 incidents and one for the 44 incidents left after removing the 16 rows known to the rule writers before coding. A solid bar shows the share on which both coders agree, a hatched band extends it to the share that at least one coder gave, and whiskers show the Wilson 95 % interval of the both-coders share. Prevented: all 60, both 30 (50.0 %, interval 37.7 to 62.3), at least one 37 (61.7 %); 44 unseen, both 21 (47.7 %, interval 33.8 to 62.1), at least one 25 (56.8 %). Contained: all 60, both 12 (20.0 %, interval 11.8 to 31.8), at least one 17 (28.3 %); 44 unseen, both 10 (22.7 %, interval 12.8 to 37.0), at least one 13 (29.5 %). Not bounded: all 60, both 3 (5.0 %, interval 1.7 to 13.7), at least one 4 (6.7 %); 44 unseen, both 3 (6.8 %, interval 2.3 to 18.2), at least one 3 (6.8 %). Cannot assess: all 60, both 7 (11.7 %, interval 5.8 to 22.2), at least one 10 (16.7 %); 44 unseen, both 5 (11.4 %, interval 5.0 to 24.0), at least one 8 (18.2 %). Prevented or contained, both coders: all 60, 46 (76.7 %); 44 unseen, 33 (75.0 %); at least one coder: 50 (83.3 %) and 36 (81.8 %). Verdict kappa 0.78 for all 60 and 0.82 for the 44. Limits: the result is a counterfactual that assumes the model is fully and correctly implemented; the coders are AI agents on one model."
+    caption: "Held-out test HO4: would the model have stopped these incidents? Two further blind AI coders (C5 and C6, separate sessions of one model) judged 60 public incidents outside the development corpus against the model as stated. For each verdict, one bar shows all 60 incidents and one the 44 left without the 16 seen rows; the solid bar is the share on which both coders agree, the hatched band extends it to the share that at least one coder gave, and the whisker is the 95 % interval (Wilson) of the “both” share. Prevented or contained, both coders: 46 of 60 (77 %) and 33 of 44 (75 %), counting rows where one coder said prevented and the other contained; verdict κ = 0.78 and 0.82. Contained means the incident would start but its effects would be limited; for HO4, detection counts only when it triggers a specified response within the declared lag and before the harm completes. A counterfactual that assumes full and correct implementation; the coders are AI agents on one model. Data: Supplement S4, HO4-results.md and agreement.txt. Source: Paper H v1.0, Figure 14, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["held-out test", "incident tests", "supply-chain incidents", "inter-coder agreement"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Held-out test HO4: verdicts on 60 incidents, with and without the 16 seen rows — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-14-ho4-verdicts.pdf"
+  - id: "paper-h-article-figure-15"
+    name: "HO5: verdict shares per frame for 180 randomly drawn incidents (60 per frame), never pooled"
+    content_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.svg"
+    raster_url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.png"
+    alt: "Three panels, frames E, A and F. Per frame: the share both coders judge prevented or contained (E 7.2 %, A 35.7 %, F 100.0 %), with a band to the share at least one coder gave (15.0, 51.3 and 100.0 %) and the Wilson 95 % interval; the share both judge prevented (6.9, 30.4 and 44.0 %); the share both rate cannot assess (62.0, 1.2 and 0.0 %); and, dashed and labelled post-hoc, not pre-registered, the both-coder share among incidents not rated cannot assess by both coders (19.0, 36.1 and 100.0 %)."
+    width: 700
+    height: 533
+    description: "Horizontal bar chart in three panels, one per frame of the pre-registered random sample HO5. Two blind AI coders on two models of one provider judged whether the supply-chain model as stated would have stopped each of 60 incidents drawn at random per frame. Shares are design-weighted shares of each frame's eligible incidents; whiskers are Wilson 95 % intervals on the effective sample size; frames are never pooled. Frame E, cyber incidents (EuRepoC v1.3, 2019–2024; N = 2,099): prevented or contained by both coders 7.2 % (interval 2.9 to 16.6), by at least one coder 15.0 %; prevented by both 6.9 % (interval 2.7 to 16.2); cannot assess by both 62.0 % (interval 49.3 to 73.2); post-hoc, not pre-registered, prevented or contained by both among the 32 incidents not rated cannot assess by both 19.0 % (interval 9.1 to 35.6). Frame A, AI incidents (AI Incident Database, 2019-01 to 2026-06; N = 1,500): prevented or contained by both coders 35.7 % (interval 24.0 to 49.3), by at least one coder 51.3 %; prevented by both 30.4 % (interval 19.3 to 44.2); cannot assess by both 1.2 % (interval 0.2 to 8.1); post-hoc, not pre-registered, prevented or contained by both among the 59 incidents not rated cannot assess by both 36.1 % (interval 24.3 to 49.8). Frame F, medical-device recalls (openFDA; software, component or labelling cause; N = 2,047): prevented or contained by both coders 100.0 % (interval 94.0 to 100.0), by at least one coder 100.0 %; prevented by both 44.0 % (interval 32.2 to 56.5); cannot assess by both 0.0 % (interval 0.0 to 6.0); post-hoc, not pre-registered, prevented or contained by both among the 60 incidents not rated cannot assess by both 100.0 % (interval 94.0 to 100.0). Frame E is low mainly because its records are too thin to judge. In frame F every record is a recall, so contained is nearly automatic and the prevented share is the informative one. The post-hoc share is drawn as a dashed outline and was not pre-registered; it explains the primary share and does not replace it. The result is a counterfactual that assumes the model is fully and correctly implemented."
+    caption: "HO5: would the model have stopped randomly drawn incidents? Design-weighted shares per frame, never pooled: prevented or contained by both coders (solid; band to at least one coder; whisker: 95 % Wilson interval on n_eff), prevented by both, cannot assess by both (grey), and, with a dashed outline and marked post-hoc, not pre-registered, the both-coder share among incidents that not both coders rated cannot assess (E 19.0 %, A 36.1 %, F 100.0 %). E 7.2 % (2.9–16.6), A 35.7 % (24.0–49.3), F 100.0 % (94.0–100.0; prevented 44.0 %, 32.2–56.5). A counterfactual that assumes full and correct implementation; the coders are AI agents on two models of one provider. Data: S4, HO5/analysis/results.json, post-hoc-assessable.json. Source: Paper H v1.0, Figure 15, doi:10.5281/zenodo.24691030."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_h_figure_rightsholder
+    keywords: ["pre-registered random sample", "incident tests", "cyber incidents", "AI incidents", "device recalls"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "HO5: verdict shares per frame for 180 randomly drawn incidents (60 per frame), never pooled — vector PDF"
+        url: "/assets/secure-supply-chain-thinking/v1.0/figures/article-figure-15-ho5-verdicts.pdf"
+
 robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
 license: "https://creativecommons.org/licenses/by/4.0/"
-license_scope: "This research page, the executive brief, the research article and supplements S1–S11"
+license_scope: "This research page, the executive brief, the research article, supplements S1–S11 and the figures on this page"
 
 image: "/assets/preview-secure-supply-chain-thinking-agentic-cps.webp"
 image_alt: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems research preview with the research article cover."
@@ -298,6 +543,8 @@ toc_items:
     href: "#regulation-and-adoption"
   - title: "Limits"
     href: "#limits"
+  - title: "Figures"
+    href: "#figures"
   - title: "Supplements and data"
     href: "#supplements"
   - title: "Related work in the programme"
@@ -403,6 +650,36 @@ For adoption, the paper gives rules for complexity, a minimum viable secure supp
 - **Maturity and novelty.** Operational costs are unmeasured. Each element is known in some domain; the candidate contribution is a uniform combination of known elements, and the novelty finding is a search result, not a proof of absence.
 
 Version 1.1 plans a larger pre-registered random sample with human and second-provider coders, followed by a fresh blind test of the taxonomy.
+
+<h2 id="figures">Figures</h2>
+
+The main figures of the executive brief and the research article, with their captions as published in version 1.0. Each figure can be downloaded as SVG, PNG or vector PDF with embedded title, author, licence and DOI metadata. The figures are licensed under CC BY 4.0: credit Dr. Carsten Stöcker, link to this page or to doi:10.5281/zenodo.24691030, and indicate any changes.
+
+{% assign research_figure = page.figure_objects[0] %}
+{% include research-figure.html figure=research_figure number="1 (executive brief)" %}
+
+*Figure description.* Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see "The core"). The bar shows, for illustration only, what is known and checked, unknown, or a known risk.
+
+{% assign research_figure = page.figure_objects[1] %}
+{% include research-figure.html figure=research_figure number="1 (research article)" %}
+
+{% assign research_figure = page.figure_objects[2] %}
+{% include research-figure.html figure=research_figure number="4 (research article)" %}
+
+{% assign research_figure = page.figure_objects[3] %}
+{% include research-figure.html figure=research_figure number="6 (research article)" %}
+
+{% assign research_figure = page.figure_objects[4] %}
+{% include research-figure.html figure=research_figure number="8 (research article)" %}
+
+{% assign research_figure = page.figure_objects[5] %}
+{% include research-figure.html figure=research_figure number="13 (research article)" %}
+
+{% assign research_figure = page.figure_objects[6] %}
+{% include research-figure.html figure=research_figure number="14 (research article)" %}
+
+{% assign research_figure = page.figure_objects[7] %}
+{% include research-figure.html figure=research_figure number="15 (research article)" %}
 
 <h2 id="supplements">Supplements and data</h2>
 

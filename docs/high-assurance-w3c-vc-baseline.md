@@ -94,9 +94,134 @@ associated_media:
 cover_image: "/assets/high-assurance-w3c-vc/v1.0/executive-brief-cover.jpg"
 cover_image_alt: "First page of the executive brief High-Assurance W3C Verifiable Credentials by Dr. Carsten Stöcker, version 1.0."
 
+figure_objects:
+  - id: "paper-b-brief-figure-1"
+    name: "Relying on verifiable credentials: the idea in one picture, with one example"
+    content_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.svg"
+    raster_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.png"
+    alt: "Headline: a signature from the issuer's key shows who said it; not what it means, whether they may say it, or what it is worth. When software acts on credentials without a person reading them, it must check all four. Example: an AI agent orders a spare part for a production line. It relies on three required inputs: a mandate that it may order for the line, qualified and a power; the supplier's conformity declaration, signed and a fact; and sensor readings from the line, signed and a fact; the supplier's unsigned web page only helps find the part. Four checks, each with the example: 1, is the signature valid (issuer's key, not revoked, not changed): the mandate, the declaration and the readings pass, and the web page has no signature to check. 2, what does it mean (the agreed vocabulary pinned in the credential): each term is read under its pinned vocabulary, see Figure 2, and the web page cannot redefine it. 3, may the issuer say this (entitled to issue this type of credential): the mandate counts only if its issuer is entitled to grant that power for the line. 4, how much is it worth (qualified, signed or unsigned): its weakest required input is signed, so the order's record says signed. Outcome: order the part and record what the decision relied on, or hold the order if the mandate's status is unknown; a buyer may proceed only under a separately authorised, recorded decision. Bottom: weight never grows by adding more of the same; signed plus signed equals signed, not qualified (the struck-out box has the double border of qualified). Qualified means legal effect set by EU law, shown with a double border; signed means a verified signature, solid border; unsigned means no signature, dashed border, which can help find things but cannot stand in for signed evidence. Footer: check the signature, the meaning, the right to say it and the weight."
+    width: 800
+    height: 890
+    description: "A signature from the issuer's key shows who said something, not what it means, whether they may say it, or what it is worth. Example: an AI agent orders a spare part, relying on a qualified mandate (a power) and a signed conformity declaration and signed sensor readings (facts); an unsigned web page only helps find the part. Four checks come before relying on them: is the signature valid; what does it mean under the vocabulary pinned in the credential; may the issuer say this, that is, is the mandate's issuer entitled to grant that power for the line; and how much is it worth. The weakest input the order needs is signed, so the order's record says signed; if the mandate's status is unknown, the order is held; a buyer may proceed only under a separately authorised, recorded decision. Signed plus signed stays signed, never qualified. Qualified means legal effect set by EU law; unsigned inputs can help find things but cannot stand in for signed evidence."
+    caption: "The idea in one picture, with one example. Source: Paper B v1.0, executive brief, Figure 1, doi:10.5281/zenodo.24691034."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: &paper_b_figure_rightsholder
+      type: "Person"
+      name: "Dr. Carsten Stöcker"
+      url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    keywords: ["verifiable credentials", "W3C verifiable credentials", "qualified electronic attestation of attributes", "evidence levels", "AI agents"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Relying on verifiable credentials: the idea in one picture, with one example — vector PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-1-idea-in-one-picture.pdf"
+  - id: "paper-b-brief-figure-2"
+    name: "The meaning supply chain of a verifiable credential and how to secure it (first page: parts 1 and 2)"
+    content_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.svg"
+    raster_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.png"
+    alt: "Headline: a credential's meaning lives outside it; whoever can change those documents can change what a signed credential says. Part 1, the meaning supply chain: law and rulebook, vocabulary and schema, context file mapping terms to meaning, signed credential, verifier and decision. Weak points: a term widened without notice; a new version with no record; the file behind the link swapped; an undefined field silently dropped; a cached copy from elsewhere. Example from the paper: swapping the file behind one link turned distribution system operator, public data access into transmission system operator, restricted, and the signature still verified. Part 2, how the baseline secures it, in five steps and one experimental addition: 1, release meaning like software, with a named publisher, version and digest; a release never changes. 2, pin it in the credential: a digest of every context beyond the base one travels with it, and verifiers use local copies, never live fetches. 3, hash it again when verifying: every file actually used must match the pinned digest and a signed approved list. 4, withdraw and warn: a withdrawn release stops counting, with signed warnings, and verifiers check fresh status. 5, record it: each decision record carries the digest of the meaning it used. Experimental addition (not a baseline step): prove what was in force, with the digest of the signed approved list inside the credential and a time stamp over it. The figure continues on the next page with parts 3 and 4."
+    width: 800
+    height: 776
+    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
+    caption: "The meaning supply chain and how to secure it. Source: Paper B v1.0, executive brief, Figure 2, doi:10.5281/zenodo.24691034."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_b_figure_rightsholder
+    keywords: ["semantic integrity", "JSON-LD contexts", "verifiable credentials", "meaning supply chain"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "The meaning supply chain of a verifiable credential and how to secure it (first page: parts 1 and 2) — vector PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2a-meaning-supply-chain.pdf"
+  - id: "paper-b-brief-figure-2-continued"
+    name: "The meaning supply chain of a verifiable credential and how to secure it (continued: parts 3 and 4)"
+    content_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.svg"
+    raster_url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.png"
+    alt: "Continued. Part 3, why it matters for qualified credentials: a qualified attestation has the legal effect of a paper attestation in the EU (eIDAS Art. 45b(2)). Secure meaning: its terms come from an identified publisher, are pinned by digest, are on the verifier's signed approved list, and are the only meaning a verifier applies. Part 4, one core, one module per jurisdiction: Among the jurisdictions checked, only the EU combines this paper-equivalent legal effect for qualified attestations of attributes with a statutory route for recognising third-country trust services. As of 27 November 2026, we found no recognition under that route in force; the UK has recognition routes for signatures, seals, time stamps and registered delivery. On that combination the EU is the first mover, and we expect others to follow. An illustrative diagram shows an EU module as the first module and two dashed modules, not yet existing, for further jurisdictions, on a jurisdiction-neutral core covering securing, meaning, levels, authority and evidence, and conformance; each module fills the core's roles with its own laws, trust lists and registers, and the verification logic stays the same. Footer: sign the bytes, pin the meaning, record which meaning you relied on."
+    width: 800
+    height: 644
+    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
+    caption: "Source: Paper B v1.0, executive brief, Figure 2 (continued), doi:10.5281/zenodo.24691034."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_b_figure_rightsholder
+    keywords: ["qualified electronic attestation of attributes", "eIDAS 2.0", "jurisdiction-neutral core", "semantic integrity"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "The meaning supply chain of a verifiable credential and how to secure it (continued: parts 3 and 4) — vector PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/brief-figure-2b-meaning-supply-chain-continued.pdf"
+  - id: "paper-b-article-figure-1"
+    name: "Where the data is, and what it means: semantic pre-processing of enterprise data"
+    content_url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.svg"
+    raster_url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.png"
+    alt: "Where the data is, and what it means: a released mapping with quality gates lifts enterprise tables into an evidence graph; below, the layers of meaning the mapping points into."
+    width: 800
+    height: 980
+    description: "Headline: where the data is, and what it means. Enterprise tables hold codes, not meaning; a released mapping with quality gates lifts them into an evidence graph, where every fact keeps its level and its source. Left: three enterprise tables, orders, materials and suppliers, whose columns carry codes without explicit meaning. Middle: a mapping release with a named publisher, version and digest passes four numbered gates. Gate 1, same answer, question by question: each known business question gives the same answer on source and graph. Gate 2, admissible joins only: across companies only via released matches and, for entities, identity evidence; a statistical match alone stays unsigned. Gate 3, drift and diverging definitions: publisher drift suspends the column's certificate; consumer drift pauses that consumer's reliance; diverging definitions of one term cap the facts lifted through it at unsigned. Gate 4, no elevation: a lifted fact never carries a higher level than its source. Right: an evidence graph with four facts, supplier identity (qualified, double border), order quantity (signed, solid border), material match (unsigned, dashed border) and delivery date (signed). Arrows from the last gate lead into the three lifted facts, which are pinned to the mapping release they came through; supplier identity comes from a qualified credential. Bottom: the layers of meaning the mapping points into, from upper ontology (the most general categories) to mid-level ontology (shared industrial notions), domain ontology (one industry's vocabulary) and application ontology (one system's own terms). Each layer is a separate release from its own publisher; a lower layer may only extend the one above conservatively; withdrawing a release marks the releases that depend on it, and a lower layer is re-checked before it adopts a new version above. Footer: data become evidence only through a released, gated mapping. Illustrative."
+    caption: "Where the data is, and what it means: a released mapping with quality gates lifts enterprise tables into an evidence graph; below, the layers of meaning the mapping points into. Source: Paper B v1.0, Figure 1, doi:10.5281/zenodo.24691034."
+    credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
+    copyright_notice: "© 2026 Dr. Carsten Stöcker"
+    license: "https://creativecommons.org/licenses/by/4.0/"
+    creator_type: "Person"
+    creator_name: "Dr. Carsten Stöcker"
+    creator_url: "https://spherity.github.io/spherity-research/#dr-carsten-stoecker"
+    copyright_holder: *paper_b_figure_rightsholder
+    keywords: ["evidence graphs", "semantic pre-processing", "enterprise data", "mapping quality gates", "knowledge graphs"]
+    distributions:
+      - label: "SVG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.svg"
+        encoding_format: "image/svg+xml"
+      - label: "PNG"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.png"
+        encoding_format: "image/png"
+      - label: "PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.pdf"
+        encoding_format: "application/pdf"
+    downloads:
+      - name: "Where the data is, and what it means: semantic pre-processing of enterprise data — vector PDF"
+        url: "/assets/high-assurance-w3c-vc/v1.0/figures/article-figure-01-exp20-semantic-pre-processing.pdf"
+
 robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
 license: "https://creativecommons.org/licenses/by/4.0/"
-license_scope: "This research page, the executive brief, the research article and supplements S1–S7"
+license_scope: "This research page, the executive brief, the research article, supplements S1–S7 and the figures on this page"
 
 image: "/assets/preview-high-assurance-w3c-vc-baseline.webp"
 image_alt: "High-Assurance W3C Verifiable Credentials research preview with the research article cover."
@@ -279,6 +404,8 @@ toc_items:
     href: "#experimental-mechanisms"
   - title: "Evidence and limits"
     href: "#evidence-and-limits"
+  - title: "Figures"
+    href: "#figures"
   - title: "Supplements and data"
     href: "#supplements"
   - title: "Related work in the programme"
@@ -368,6 +495,26 @@ Part II documents experimental mechanisms with their variants, as prior art and 
 - **Scope.** Credential formats other than W3C VCDM, protocol design, and post-quantum suites until they are W3C Recommendations are out of scope.
 
 AI tools supported drafting, research and the scripts for the measurement and the bounded model, under the author's direction; the reviews recorded in S5 were made by AI tools and are not peer review. The author checked every claim and result and the sources marked as checked against their primary source, and is responsible for the content.
+
+<h2 id="figures">Figures</h2>
+
+The main figures of the executive brief and the research article, with their captions as published in version 1.0. Each figure can be downloaded as SVG, PNG or vector PDF with embedded title, author, licence and DOI metadata. The figures are licensed under CC BY 4.0: credit Dr. Carsten Stöcker, link to this page or to doi:10.5281/zenodo.24691034, and indicate any changes.
+
+{% assign research_figure = page.figure_objects[0] %}
+{% include research-figure.html figure=research_figure number="1 (executive brief)" %}
+
+*Figure description.* A signature from the issuer's key shows who said something, not what it means, whether they may say it, or what it is worth. Example: an AI agent orders a spare part, relying on a qualified mandate (a power) and a signed conformity declaration and signed sensor readings (facts); an unsigned web page only helps find the part. Four checks come before relying on them: is the signature valid; what does it mean under the vocabulary pinned in the credential; may the issuer say this, that is, is the mandate's issuer entitled to grant that power for the line; and how much is it worth. The weakest input the order needs is signed, so the order's record says signed; if the mandate's status is unknown, the order is held; a buyer may proceed only under a separately authorised, recorded decision. Signed plus signed stays signed, never qualified. Qualified means legal effect set by EU law; unsigned inputs can help find things but cannot stand in for signed evidence.
+
+{% assign research_figure = page.figure_objects[1] %}
+{% include research-figure.html figure=research_figure number="2 (executive brief)" %}
+
+{% assign research_figure = page.figure_objects[2] %}
+{% include research-figure.html figure=research_figure number="2, continued (executive brief)" %}
+
+*Figure description.* Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first.
+
+{% assign research_figure = page.figure_objects[3] %}
+{% include research-figure.html figure=research_figure number="1 (research article)" %}
 
 <h2 id="supplements">Supplements and data</h2>
 

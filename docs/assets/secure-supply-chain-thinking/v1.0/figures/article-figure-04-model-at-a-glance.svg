@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 471" width="700" height="471" role="img" aria-labelledby="fig4-title fig4-desc" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="10">
+<title id="fig4-title">The model at a glance</title>
+<desc id="fig4-desc">Three columns. Left: the eight primitive operations and what each writes: P1 originate writes the origin without inputs, and the release authority declares class and facets; P2 transform writes lineage from inputs, and its translate form re-releases content in another form or class; P3 aggregate or disaggregate writes containment; P4 assert writes claims on existing artefacts, registered dependants and resolutions of contested classes; P5 authorise or delegate writes authority grants; P6 transfer writes custody, ownership, control, licence and succession; P7 bind or unbind writes binding; P8 set-status writes status and is its only writer. Centre: the artefact record with eleven fields: identity, class (highlighted), facets, origin and lineage, closure, claims and levels, status, algorithm profile, propagation class, terms and relations. Right: the sixteen invariants that hold on the record, in three groups: ten headline invariants SC-I1 to SC-I10 (provenance, bounded closure, weakest input per claim, four claim classes, typed propagation, binding at crossings, counted independence, declared horizons, commit points, end-of-life closure); five refinements SC-I11 to SC-I15 (type and instance, attenuation, reflexivity, non-equivocation, conservation); and class integrity SC-I16, a headline invariant: content fills a slot only in the mode of its released class, and another class needs a P2 translate by a release authority of the target class. Each invariant is marked V (checked by the verifier), C (enforced at the commit point) or A (an audited obligation on a party).</desc><metadata id="spherity-figure-metadata"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"><rdf:Description rdf:about="https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-4-figure"><dc:title><rdf:Alt><rdf:li xml:lang="x-default">The model at a glance: one artefact record, eight primitives and sixteen invariants</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>Dr. Carsten Stöcker</rdf:li></rdf:Seq></dc:creator><dc:date>2026-11-30</dc:date><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Diagram: the eight primitives P1 to P8 write one artefact record with eleven fields; sixteen invariants SC-I1 to SC-I16 hold on it, in three groups.</rdf:li></rdf:Alt></dc:description><dc:subject><rdf:Bag><rdf:li>secure supply-chain thinking</rdf:li><rdf:li>artefact record</rdf:li><rdf:li>primitive operations</rdf:li><rdf:li>invariants</rdf:li></rdf:Bag></dc:subject><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">© 2026 Dr. Carsten Stöcker, CC BY 4.0</rdf:li></rdf:Alt></dc:rights><dc:source>https://doi.org/10.5281/zenodo.24691030</dc:source><dc:identifier>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-4-figure</dc:identifier><dc:format>image/svg+xml</dc:format><dc:language>en</dc:language><xmpRights:Marked>True</xmpRights:Marked><xmpRights:WebStatement>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#license-and-citation</xmpRights:WebStatement><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><cc:attributionName>Dr. Carsten Stöcker</cc:attributionName></rdf:Description></rdf:RDF></metadata>
+<style>
+@media (prefers-color-scheme: dark) {
+  .f-bg{fill:#1b1b1a} .s-bg{stroke:#1b1b1a}
+  .f-ink{fill:#ededea} .s-ink{stroke:#ededea}
+  .f-ink2{fill:#cfcec7} .s-ink2{stroke:#cfcec7}
+  .f-mut{fill:#a9a89f} .s-mut{stroke:#a9a89f}
+  .f-fill{fill:#2b2b29} .s-fill{stroke:#2b2b29}
+  .f-fill2{fill:#3a3a37} .s-fill2{stroke:#3a3a37}
+  .f-line{fill:#bdbcb4} .s-line{stroke:#bdbcb4}
+  .f-line2{fill:#9d9c93} .s-line2{stroke:#9d9c93}
+  .f-grid{fill:#4a4a46} .s-grid{stroke:#4a4a46}
+  .f-acc{fill:#3987e5} .s-acc{stroke:#3987e5}
+  .f-acct{fill:#1d3049} .s-acct{stroke:#1d3049}
+  .f-ref{fill:#e06a35} .s-ref{stroke:#e06a35}
+  .f-reft{fill:#4a2618} .s-reft{stroke:#4a2618}
+  .f-dark{fill:#cfcec7} .s-dark{stroke:#cfcec7}
+}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-dark" fill="#333333"/></marker><marker id="arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-acc" fill="#2a78d6"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ref" fill="#c8501c"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut" fill="#595959"/></marker><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" class="s-acc" stroke="#2a78d6" stroke-width="1.4"/></pattern></defs>
+<rect x="0" y="0" width="700" height="471" class="f-bg" fill="#ffffff"/>
+<text x="10.0" y="18.0" font-size="11.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Eight primitives write it</text>
+<text x="10.0" y="32.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">§9.4; each yields a signed hop record</text>
+<text x="243.0" y="18.0" font-size="11.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">One artefact record</text>
+<text x="243.0" y="32.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">§9.1; for every artefact of every class</text>
+<text x="476.0" y="18.0" font-size="11.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Sixteen invariants hold on it</text>
+<text x="476.0" y="32.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">§10.1; enforced by V, C or A</text>
+<rect x="10.0" y="40.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="54.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P1 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">originate</tspan></text>
+<text x="17.0" y="68.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes origin without inputs; the release</text>
+<text x="17.0" y="79.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">authority declares class and facets</text>
+<rect x="10.0" y="89.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="103.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P2 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">transform</tspan></text>
+<text x="17.0" y="117.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes lineage from inputs; translate re-releases</text>
+<text x="17.0" y="128.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">in another form or class</text>
+<rect x="10.0" y="138.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="152.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P3 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">aggregate / disaggregate</tspan></text>
+<text x="17.0" y="166.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes containment; both keep identity and</text>
+<text x="17.0" y="177.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">class</text>
+<rect x="10.0" y="187.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="201.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P4 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">assert</tspan></text>
+<text x="17.0" y="215.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes claims on existing artefacts; registered</text>
+<text x="17.0" y="226.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">dependants; resolutions of contests</text>
+<rect x="10.0" y="236.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="250.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P5 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">authorise / delegate</tspan></text>
+<text x="17.0" y="264.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes authority grants: release for a mode of</text>
+<text x="17.0" y="275.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">use, recognition, mandate</text>
+<rect x="10.0" y="285.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="299.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P6 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">transfer</tspan></text>
+<text x="17.0" y="313.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes custody, ownership, control, licence;</text>
+<text x="17.0" y="324.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">succession</text>
+<rect x="10.0" y="334.0" width="214.0" height="44.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="348.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P7 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">bind / unbind</tspan></text>
+<text x="17.0" y="362.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes binding to a running instance or carrier</text>
+<rect x="10.0" y="383.0" width="214.0" height="44.0" rx="3" class="f-fill s-line" fill="#eeeeee" stroke="#000000" stroke-width="1.0"/>
+<text x="17.0" y="397.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">P8 </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">set-status</tspan></text>
+<text x="17.0" y="411.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">writes status: the only writer of status</text>
+<rect x="243.0" y="40.0" width="214.0" height="387.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="251.0" y="56.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Identity</text>
+<text x="251.0" y="68.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">under a declared regime; type and instance</text>
+<rect x="246" y="77.6" width="208" height="34.6" rx="2" class="f-acct" fill="#dce9f8"/>
+<text x="251.0" y="90.6" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Class</text>
+<text x="251.0" y="102.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">class and sub-class, or contested{…}</text>
+<line x1="249.0" y1="77.6" x2="451.0" y2="77.6" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="125.3" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Facets</text>
+<text x="251.0" y="137.3" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">F1–F15 and qualifiers</text>
+<line x1="249.0" y1="112.3" x2="451.0" y2="112.3" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="159.9" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Origin and lineage</text>
+<text x="251.0" y="171.9" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">originate event, anchor or input edges</text>
+<line x1="249.0" y1="146.9" x2="451.0" y2="146.9" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="194.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Closure</text>
+<text x="251.0" y="206.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">each element pinned, leased or named</text>
+<line x1="249.0" y1="181.5" x2="451.0" y2="181.5" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="229.2" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Claims and levels</text>
+<text x="251.0" y="241.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">four claim classes; Q, E, U, ⊥</text>
+<line x1="249.0" y1="216.2" x2="451.0" y2="216.2" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="263.8" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Status</text>
+<text x="251.0" y="275.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">one value of the closed set</text>
+<line x1="249.0" y1="250.8" x2="451.0" y2="250.8" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="298.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Algorithm profile</text>
+<text x="251.0" y="310.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">algorithms, horizon, rotatability</text>
+<line x1="249.0" y1="285.5" x2="451.0" y2="285.5" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="333.1" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Propagation class</text>
+<text x="251.0" y="345.1" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">per input edge</text>
+<line x1="249.0" y1="320.1" x2="451.0" y2="320.1" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="367.7" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Terms</text>
+<text x="251.0" y="379.7" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">references to NRM artefacts</text>
+<line x1="249.0" y1="354.7" x2="451.0" y2="354.7" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="251.0" y="402.4" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Relations</text>
+<text x="251.0" y="414.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">custody, containment, binding, dependants</text>
+<line x1="249.0" y1="389.4" x2="451.0" y2="389.4" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="226.0" y1="233.5" x2="241.0" y2="233.5" class="s-dark" stroke="#333333" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="474.0" y1="233.5" x2="459.0" y2="233.5" class="s-dark" stroke="#333333" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="476.0" y="40.0" width="214.0" height="154.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="483.0" y="53.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Headline invariants</text>
+<text x="483.0" y="68.0" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I1</text>
+<text x="528.0" y="68.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Provenance</text>
+<text x="683.0" y="68.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="81.2" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I2</text>
+<text x="528.0" y="81.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Bounded closure</text>
+<text x="683.0" y="81.2" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="94.4" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I3</text>
+<text x="528.0" y="94.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Weakest input, per claim</text>
+<text x="683.0" y="94.4" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="107.6" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I4</text>
+<text x="528.0" y="107.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Four claim classes</text>
+<text x="683.0" y="107.6" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="120.8" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I5</text>
+<text x="528.0" y="120.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Typed propagation</text>
+<text x="683.0" y="120.8" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V, A, C</text>
+<text x="483.0" y="134.0" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I6</text>
+<text x="528.0" y="134.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Binding at crossings</text>
+<text x="683.0" y="134.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="147.2" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I7</text>
+<text x="528.0" y="147.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Counted independence</text>
+<text x="683.0" y="147.2" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V; A</text>
+<text x="483.0" y="160.4" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I8</text>
+<text x="528.0" y="160.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Declared horizons</text>
+<text x="683.0" y="160.4" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="173.6" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I9</text>
+<text x="528.0" y="173.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Commit points</text>
+<text x="683.0" y="173.6" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">C</text>
+<text x="483.0" y="186.8" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I10</text>
+<text x="528.0" y="186.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">End-of-life closure</text>
+<text x="683.0" y="186.8" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">A; V</text>
+<rect x="476.0" y="200.0" width="214.0" height="88.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="483.0" y="213.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Refinements</text>
+<text x="483.0" y="228.0" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I11</text>
+<text x="528.0" y="228.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Type and instance (of I5)</text>
+<text x="683.0" y="228.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="241.2" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I12</text>
+<text x="528.0" y="241.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Attenuation (of I4, I9)</text>
+<text x="683.0" y="241.2" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">C</text>
+<text x="483.0" y="254.4" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I13</text>
+<text x="528.0" y="254.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Reflexivity (of I1)</text>
+<text x="683.0" y="254.4" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<text x="483.0" y="267.6" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I14</text>
+<text x="528.0" y="267.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Non-equivocation (of I1)</text>
+<text x="683.0" y="267.6" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V; A</text>
+<text x="483.0" y="280.8" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I15</text>
+<text x="528.0" y="280.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">Conservation (of I3)</text>
+<text x="683.0" y="280.8" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">V</text>
+<rect x="476.0" y="294.0" width="214.0" height="133.0" rx="3" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1.4"/>
+<text x="483.0" y="307.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Class integrity (headline)</text>
+<text x="483.0" y="322.0" font-size="9.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">SC-I16</text>
+<text x="683.0" y="322.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">C; V</text>
+<text x="483.0" y="335.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">Content fills a slot only in the mode of its</text>
+<text x="483.0" y="346.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">released class; another class needs a P2</text>
+<text x="483.0" y="357.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">translate by a release authority of the target</text>
+<text x="483.0" y="368.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">class.</text>
+<text x="483.0" y="383.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">Enforced at context assembly, at every tool call</text>
+<text x="483.0" y="394.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">and at the commit point.</text>
+<text x="10.0" y="447.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">V checked by the verifier · C enforced at the commit point · A obligation on a party, audited from evidence.</text>
+<text x="10.0" y="461.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">Only P8 writes status. No primitive raises a level. Each relying party&#x27;s configuration pin sits outside the record.</text>
+</svg>
