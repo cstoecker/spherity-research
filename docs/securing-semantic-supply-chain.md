@@ -29,7 +29,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-11-16"
-last_modified_at: "2026-11-16"
+last_modified_at: "2026-11-30"
 research_cutoff: "2026-11-15"
 research_cutoff_label: "Standards, regulation and implementation evidence reviewed to this date"
 lang: "en"
@@ -276,6 +276,12 @@ questions_answered:
     answer: "It binds meaning, not its truth. It does not show that the attack taxonomy is complete, does not demonstrate hardware isolation (it is simulated on a software TPM), does not implement attribution enrolment, and maps SD-JWT VC, ISO mdoc and EUDI rulebooks by design reasoning only. Timings come from one machine and one software stack, and the AI-model reviews recorded in S5 are not peer review."
 
 related_publications:
+  - title: "High-Assurance W3C Verifiable Credentials"
+    url: "/high-assurance-w3c-vc-baseline.html"
+    context: "Paper B, published on 30 November 2026, turns this article's 91 requirements into requirements per role for an independent high-assurance baseline; its Supplement S6 maps all 91."
+  - title: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems"
+    url: "/secure-supply-chain-thinking-agentic-cps.html"
+    context: "Paper H, published on 30 November 2026, relies on this article for securing meaning and extends supply-chain thinking to every class."
   - title: "Proofs over Statements: Verifiable Evidence Graphs"
     url: "/proofs-over-statements-evidence-graphs.html"
     context: "The foundation of this article: it assumes pinned contexts and an authenticated context closure, which this article shows how to produce, release and withdraw."
@@ -290,7 +296,7 @@ related_publications:
     context: "Explains mandates and action receipts for AI agents, which this article extends with withdrawal of meaning and decision receipts."
 
 toc_items:
-  - title: "Downloads and citation"
+  - title: "Downloads"
     href: "#downloads"
   - title: "Abstract"
     href: "#abstract"
@@ -308,6 +314,8 @@ toc_items:
     href: "#software-and-reproducibility"
   - title: "Supplements and data"
     href: "#supplements"
+  - title: "Related work in the programme"
+    href: "#programme"
   - title: "References"
     href: "#references"
   - title: "License and citation"
@@ -322,24 +330,27 @@ tags:
   - digital-product-passport
   - trusted-ai
   - knowledge-graphs
+
+downloads_before_summary: true
 ---
 
-<section class="paper-download-grid" id="downloads" aria-labelledby="downloads-title">
+<section class="paper-download-grid is-tiered" id="downloads" aria-labelledby="downloads-title">
   <div class="paper-download">
     <h2 id="downloads-title">Read the executive brief</h2>
-    <a href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief (PDF, 8 pages)</a>
+    <a class="paper-download-primary" href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief <span class="paper-download-meta">PDF, 8 pages</span></a>
     <p><strong>For decision makers.</strong> Why meaning is now a trust and liability problem, three short stories, five results and what each role should do.</p>
   </div>
   <div class="paper-download">
     <h2>Read the research article</h2>
-    <a href="{{ page.pdf_url | relative_url }}">Download the research article (PDF, 45 pages)</a>
+    <a class="paper-download-primary" href="{{ page.pdf_url | relative_url }}">Download the research article <span class="paper-download-meta">PDF, 45 pages</span></a>
     <p><strong>Version 1.0, 16 November 2026.</strong> Archived on Zenodo with supplements S1–S5 and two CSV files.</p>
-    <ol class="paper-download-links" role="list">
+    <ol class="paper-download-links is-secondary" role="list">
       <li><a href="https://doi.org/{{ page.doi }}">Zenodo record: doi:{{ page.doi }}</a></li>
-      <li><a href="#supplements">Supplements S1–S5 on this page</a></li>
+      <li><a href="#supplements">Supplements S1–S5 <span aria-hidden="true">↓</span></a></li>
     </ol>
   </div>
 </section>
+<!-- /downloads -->
 
 <figure class="paper-figure centered-figure">
   <a href="{{ page.executive_brief_pdf_url | relative_url }}"><img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_image_alt }}" width="1241" height="1754" loading="lazy" decoding="async"></a>
@@ -418,7 +429,11 @@ The supplements are part of the publication and carry the full record. Numbers i
 | S4 | Prior-art ledger and novelty records | [PDF, 14 pp.]({{ '/Spherity-Research-Semantic-Supply-Chain-S4-Prior-Art.pdf' | relative_url }}) |
 | S5 | Method, review and reproducibility record | [PDF, 23 pp.]({{ '/Spherity-Research-Semantic-Supply-Chain-S5-Review-Record.pdf' | relative_url }}) |
 
+<h2 id="programme">Related work in the programme</h2>
+
 This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}), which also lists the planned work: a high-assurance profile for W3C VCDM 2.0, verifiable knowledge graphs for AI and key management for AI agents.
+
+Two papers published on 30 November 2026 build on this one. [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}) ([doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034)), an independent baseline analysis, turns the 91 requirements into requirements per role; its Supplement S6 maps all 91. [Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}) ([doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030)) relies on this paper for securing meaning and extends supply-chain thinking to every class.
 
 <h2 id="references">Selected references</h2>
 

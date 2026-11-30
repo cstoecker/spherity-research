@@ -14,7 +14,6 @@ abstract: "Agentic cyber-physical systems, such as AI-run robots, rely on many s
 
 paper_status: "Spherity Research · Executive Brief + Research Article + Supplements · Version 1.0"
 paper_version: "1.0"
-# After the Zenodo DOI is reserved, add it here (without "https://doi.org/"):
 doi: "10.5281/zenodo.24691030"
 authors:
   - "Dr. Carsten Stöcker"
@@ -117,7 +116,7 @@ figure_objects:
     alt: "Diagram in three parts: six groups of supply chains crossing supplier, integrator and your company; one checkpoint that asks three questions before an ordinary action and then acts or refuses, above a band stating that a local emergency stop acts at once, without this checkpoint; a bar of known, unknown and known-risk shares. Described in full below the figure."
     width: 800
     height: 726
-    description: "Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see \"The core\"). The bar shows, for illustration only, what is known and checked, unknown, or a known risk."
+    description: "Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see the section \"The commit point and safety precedence\"). The bar shows, for illustration only, what is known and checked, unknown, or a known risk."
     caption: "The idea in one picture. Source: Paper H v1.0, executive brief, Figure 1, doi:10.5281/zenodo.24691030."
     credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
     copyright_notice: "© 2026 Dr. Carsten Stöcker"
@@ -527,7 +526,7 @@ related_publications:
     context: "Earlier work on verifiable safety and cyber evidence for physical AI, cited as anticipating part of the runtime-observation rules."
 
 toc_items:
-  - title: "Downloads and citation"
+  - title: "Downloads"
     href: "#downloads"
   - title: "Abstract"
     href: "#abstract"
@@ -562,25 +561,28 @@ tags:
   - supply-chain-security
   - verifiable-credentials
   - knowledge-graphs
+
+downloads_before_summary: true
 ---
 
-<section class="paper-download-grid" id="downloads" aria-labelledby="downloads-title">
+<section class="paper-download-grid is-tiered" id="downloads" aria-labelledby="downloads-title">
   <div class="paper-download">
     <h2 id="downloads-title">Read the executive brief</h2>
-    <a href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief (PDF, 11 pages)</a>
+    <a class="paper-download-primary" href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief <span class="paper-download-meta">PDF, 11 pages</span></a>
     <p><strong>For decision makers.</strong> Why every supply chain is a way in, the model in brief, what the evidence shows and does not show, and the author's recommendations to boards, security and compliance leads, regulators and engineers.</p>
   </div>
   <div class="paper-download">
     <h2>Read the research article</h2>
-    <a href="{{ page.pdf_url | relative_url }}">Download the research article (PDF, 230 pages)</a>
+    <a class="paper-download-primary" href="{{ page.pdf_url | relative_url }}">Download the research article <span class="paper-download-meta">PDF, 230 pages</span></a>
     <p><strong>Version 1.0, 30 November 2026.</strong> One work with the executive brief, supplements S1–S11 and a ZIP archive of the supplements' data and scripts.</p>
-    <ol class="paper-download-links" role="list">
+    <ol class="paper-download-links is-secondary" role="list">
       {% if page.doi %}<li><a href="https://doi.org/{{ page.doi }}">Zenodo record: doi:{{ page.doi }}</a></li>{% endif %}
-      <li><a href="#supplements">Supplements S1–S11 on this page</a></li>
-      <li><a href="{{ '/Spherity-Research-Secure-Supply-Chain-Thinking-S11-Security-Map.pdf' | relative_url }}">The one-page security map (S11)</a></li>
+      <li><a href="#supplements">Supplements S1–S11 <span aria-hidden="true">↓</span></a></li>
+      <li><a href="{{ '/Spherity-Research-Secure-Supply-Chain-Thinking-S11-Security-Map.pdf' | relative_url }}">One-page security map (PDF, S11)</a></li>
     </ol>
   </div>
 </section>
+<!-- /downloads -->
 
 <figure class="paper-figure centered-figure">
   <a href="{{ page.executive_brief_pdf_url | relative_url }}"><img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_image_alt }}" width="1241" height="1754" loading="lazy" decoding="async"></a>
@@ -658,7 +660,7 @@ The main figures of the executive brief and the research article, with their cap
 {% assign research_figure = page.figure_objects[0] %}
 {% include research-figure.html figure=research_figure number="1 (executive brief)" %}
 
-*Figure description.* Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see "The core"). The bar shows, for illustration only, what is known and checked, unknown, or a known risk.
+*Figure description.* Six groups of supply chains (a simplified grouping of the paper's ten classes, Paper H §8.2: parts and chips, software and updates, AI models and data, words and meanings, permissions and keys, services and people) cross supplier, integrator and your own company. Before an ordinary consequential action, one checkpoint (the paper's commit point) asks whether the input is genuine and fit for use, who may do this and whether that is still valid, and what it means in the agreed words; it then acts and keeps a receipt, or refuses what cannot be checked (the model also allows it to restrict or to escalate). A Zero Trust policy engine asks mainly the second question. A local emergency stop acts at once, without this checkpoint; a protective command sent over a network passes only its own three checks (see [The commit point and safety precedence](#commit-point)). The bar shows, for illustration only, what is known and checked, unknown, or a known risk.
 
 {% assign research_figure = page.figure_objects[1] %}
 {% include research-figure.html figure=research_figure number="1 (research article)" %}
@@ -704,13 +706,13 @@ The HO5 frame snapshot files, and texts built from them, are not redistributed, 
 
 <h2 id="programme">Related work in the programme</h2>
 
-This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), treats meaning as a supply chain for verifiable credentials and JSON-LD; this paper relies on it and does not repeat it. [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), deposited in parallel in a separate Zenodo record, treats credential-level context integrity and supplies the assessment model QEU used at commit points; Paper B in turn takes its authority and evidence classes from this paper's taxonomy (S8, S9).
+This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), treats meaning as a supply chain for verifiable credentials and JSON-LD; this paper relies on it and does not repeat it. [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), deposited in parallel in a separate Zenodo record ([doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034)), treats credential-level context integrity and supplies the assessment model QEU used at commit points; Paper B in turn takes its authority and evidence classes from this paper's taxonomy (S8, S9).
 
 <h2 id="references">Selected references</h2>
 
 1. C. Stöcker, *Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life*, version 1.0, Spherity Research, 30 November 2026.
 2. C. Stöcker, [*Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure*]({{ '/securing-semantic-supply-chain.html' | relative_url }}), version 1.0, Spherity Research, 16 November 2026. [doi:10.5281/zenodo.24293613](https://doi.org/10.5281/zenodo.24293613).
-3. C. Stöcker, [*High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs*]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), version 1.0, Spherity Research, deposited in parallel in a separate Zenodo record.
+3. C. Stöcker, [*High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs*]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), version 1.0, Spherity Research, 30 November 2026, deposited in parallel in a separate Zenodo record. [doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034).
 4. C. Stöcker, [*Proofs over Statements in Verifiable Evidence Graphs for the European Business Wallet*]({{ '/proofs-over-statements-evidence-graphs.html' | relative_url }}), v1.3, Spherity Research, 9 November 2026.
 5. Registration of the HO5 random sample: [commit 4780d7b8b1e0cf5fb40431edd6575af270da371b](https://github.com/cstoecker/spherity-research/commit/4780d7b8b1e0cf5fb40431edd6575af270da371b), file `research-assets/preregistrations/paper-H-HO5-registration.md`, pushed 28 November 2026.
 

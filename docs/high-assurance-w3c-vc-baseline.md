@@ -14,7 +14,6 @@ abstract: "Verifiable credentials can support decisions with legal and economic 
 
 paper_status: "Spherity Research · Executive Brief + Research Article + Supplements · Version 1.0"
 paper_version: "1.0"
-# After the Zenodo DOI is reserved, add it here (without "https://doi.org/"):
 doi: "10.5281/zenodo.24691034"
 authors:
   - "Dr. Carsten Stöcker"
@@ -135,7 +134,7 @@ figure_objects:
     alt: "Headline: a credential's meaning lives outside it; whoever can change those documents can change what a signed credential says. Part 1, the meaning supply chain: law and rulebook, vocabulary and schema, context file mapping terms to meaning, signed credential, verifier and decision. Weak points: a term widened without notice; a new version with no record; the file behind the link swapped; an undefined field silently dropped; a cached copy from elsewhere. Example from the paper: swapping the file behind one link turned distribution system operator, public data access into transmission system operator, restricted, and the signature still verified. Part 2, how the baseline secures it, in five steps and one experimental addition: 1, release meaning like software, with a named publisher, version and digest; a release never changes. 2, pin it in the credential: a digest of every context beyond the base one travels with it, and verifiers use local copies, never live fetches. 3, hash it again when verifying: every file actually used must match the pinned digest and a signed approved list. 4, withdraw and warn: a withdrawn release stops counting, with signed warnings, and verifiers check fresh status. 5, record it: each decision record carries the digest of the meaning it used. Experimental addition (not a baseline step): prove what was in force, with the digest of the signed approved list inside the credential and a time stamp over it. The figure continues on the next page with parts 3 and 4."
     width: 800
     height: 776
-    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
+    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the executive brief's next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
     caption: "The meaning supply chain and how to secure it. Source: Paper B v1.0, executive brief, Figure 2, doi:10.5281/zenodo.24691034."
     credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
     copyright_notice: "© 2026 Dr. Carsten Stöcker"
@@ -165,7 +164,7 @@ figure_objects:
     alt: "Continued. Part 3, why it matters for qualified credentials: a qualified attestation has the legal effect of a paper attestation in the EU (eIDAS Art. 45b(2)). Secure meaning: its terms come from an identified publisher, are pinned by digest, are on the verifier's signed approved list, and are the only meaning a verifier applies. Part 4, one core, one module per jurisdiction: Among the jurisdictions checked, only the EU combines this paper-equivalent legal effect for qualified attestations of attributes with a statutory route for recognising third-country trust services. As of 27 November 2026, we found no recognition under that route in force; the UK has recognition routes for signatures, seals, time stamps and registered delivery. On that combination the EU is the first mover, and we expect others to follow. An illustrative diagram shows an EU module as the first module and two dashed modules, not yet existing, for further jurisdictions, on a jurisdiction-neutral core covering securing, meaning, levels, authority and evidence, and conformance; each module fills the core's roles with its own laws, trust lists and registers, and the verification logic stays the same. Footer: sign the bytes, pin the meaning, record which meaning you relied on."
     width: 800
     height: 644
-    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
+    description: "Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the executive brief's next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first."
     caption: "Source: Paper B v1.0, executive brief, Figure 2 (continued), doi:10.5281/zenodo.24691034."
     credit_text: "Dr. Carsten Stöcker / Spherity GmbH"
     copyright_notice: "© 2026 Dr. Carsten Stöcker"
@@ -390,7 +389,7 @@ related_publications:
     context: "Background on the proposed European Business Wallet Regulation, which the paper's EU reference case reads as a proposal still in the legislative procedure."
 
 toc_items:
-  - title: "Downloads and citation"
+  - title: "Downloads"
     href: "#downloads"
   - title: "Abstract"
     href: "#abstract"
@@ -422,25 +421,28 @@ tags:
   - identity
   - european-business-wallet
   - knowledge-graphs
+
+downloads_before_summary: true
 ---
 
-<section class="paper-download-grid" id="downloads" aria-labelledby="downloads-title">
+<section class="paper-download-grid is-tiered" id="downloads" aria-labelledby="downloads-title">
   <div class="paper-download">
     <h2 id="downloads-title">Read the executive brief</h2>
-    <a href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief (PDF, 13 pages)</a>
+    <a class="paper-download-primary" href="{{ page.executive_brief_pdf_url | relative_url }}">Download the executive brief <span class="paper-download-meta">PDF, 13 pages</span></a>
     <p><strong>For decision makers.</strong> Why a valid signature is not enough, what the baseline proposes, how far its evidence goes, and the author's recommendations to organisations, standards bodies and engineers.</p>
   </div>
   <div class="paper-download">
     <h2>Read the research article</h2>
-    <a href="{{ page.pdf_url | relative_url }}">Download the research article (PDF, 132 pages)</a>
+    <a class="paper-download-primary" href="{{ page.pdf_url | relative_url }}">Download the research article <span class="paper-download-meta">PDF, 132 pages</span></a>
     <p><strong>Version 1.0, 30 November 2026.</strong> One work with the executive brief, supplements S1–S7, the requirements as CSV and a ZIP archive of the supplements with the measurement script.</p>
-    <ol class="paper-download-links" role="list">
+    <ol class="paper-download-links is-secondary" role="list">
       {% if page.doi %}<li><a href="https://doi.org/{{ page.doi }}">Zenodo record: doi:{{ page.doi }}</a></li>{% endif %}
-      <li><a href="#supplements">Supplements S1–S7 on this page</a></li>
-      <li><a href="{{ '/Spherity-Research-High-Assurance-W3C-VC-S1a-requirements.csv' | relative_url }}">The 146 requirements as CSV (S1a)</a></li>
+      <li><a href="#supplements">Supplements S1–S7 <span aria-hidden="true">↓</span></a></li>
+      <li><a href="{{ '/Spherity-Research-High-Assurance-W3C-VC-S1a-requirements.csv' | relative_url }}">The 146 requirements (CSV, S1a)</a></li>
     </ol>
   </div>
 </section>
+<!-- /downloads -->
 
 <figure class="paper-figure centered-figure">
   <a href="{{ page.executive_brief_pdf_url | relative_url }}"><img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_image_alt }}" width="1241" height="1754" loading="lazy" decoding="async"></a>
@@ -511,7 +513,7 @@ The main figures of the executive brief and the research article, with their cap
 {% assign research_figure = page.figure_objects[2] %}
 {% include research-figure.html figure=research_figure number="2, continued (executive brief)" %}
 
-*Figure description.* Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first.
+*Figure description.* Part 1 (first page): a credential's meaning lives in documents outside it, namely law and rulebook, vocabulary and schema, and the context file that maps terms to meaning. Each link has a weak point, such as a file swapped behind a link while the signature still verifies. Part 2: the baseline secures it in five steps: release meaning like software; pin in the credential a fingerprint of each context file it uses; hash it again when verifying; withdraw and warn; and record the digest of the meaning each decision used. An experimental addition, not a baseline step, proves which meaning was in force at issuance. Parts 3 and 4 (this page): this matters for qualified attestations, which have the legal effect of paper attestations in the EU. Part 4 adds the third-country condition, in the words of the executive brief's next section, and shows the jurisdiction-neutral core with one module per jurisdiction, the EU module first.
 
 {% assign research_figure = page.figure_objects[3] %}
 {% include research-figure.html figure=research_figure number="1 (research article)" %}
@@ -536,13 +538,13 @@ ETSI documents are cited, not redistributed.
 
 <h2 id="programme">Related work in the programme</h2>
 
-This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). It turns the 91 requirements of [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), into requirements per role; Supplement S6 records which it incorporates, merges, assigns to modules, defers or treats as experimental. Its authority and evidence classes, class integrity and status semantics come from the supply-chain taxonomy of [Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), deposited in parallel in a separate Zenodo record, which in turn uses this paper's assessment model QEU at its commit points.
+This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). It turns the 91 requirements of [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), into requirements per role; Supplement S6 records which it incorporates, merges, assigns to modules, defers or treats as experimental. Its authority and evidence classes, class integrity and status semantics come from the supply-chain taxonomy of [Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), deposited in parallel in a separate Zenodo record ([doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030)), which in turn uses this paper's assessment model QEU at its commit points.
 
 <h2 id="references">Selected references</h2>
 
 1. C. Stöcker, *High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs*, version 1.0, Spherity Research, 30 November 2026.
 2. C. Stöcker, [*Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure*]({{ '/securing-semantic-supply-chain.html' | relative_url }}), version 1.0, Spherity Research, 16 November 2026. [doi:10.5281/zenodo.24293613](https://doi.org/10.5281/zenodo.24293613).
-3. C. Stöcker, [*Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life*]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), version 1.0, Spherity Research, 30 November 2026, deposited in parallel in a separate Zenodo record.
+3. C. Stöcker, [*Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life*]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), version 1.0, Spherity Research, 30 November 2026, deposited in parallel in a separate Zenodo record. [doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030).
 4. C. Stöcker, [*Proofs over Statements in Verifiable Evidence Graphs for the European Business Wallet*]({{ '/proofs-over-statements-evidence-graphs.html' | relative_url }}), v1.3, Spherity Research, 9 November 2026.
 5. W3C, [*Verifiable Credentials Data Model v2.0*](https://www.w3.org/TR/vc-data-model-2.0/) and [*Verifiable Credential Data Integrity 1.0*](https://www.w3.org/TR/vc-data-integrity/), Recommendations, 15 May 2025.
 6. W3C, [High Assurance Profile for W3C VCDM 2.0 Community Group](https://www.w3.org/community/vc-haip/), launched 12 November 2026.

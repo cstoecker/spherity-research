@@ -25,7 +25,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-11-16"
-last_modified_at: "2026-11-16"
+last_modified_at: "2026-11-30"
 research_cutoff: "2026-11-15"
 research_cutoff_label: "Standards, regulation and implementation evidence reviewed to this date"
 lang: "en"
@@ -38,6 +38,16 @@ associated_media:
     url: "/Spherity-Research-Semantic-Supply-Chain-Article.pdf"
     cover_image: "/assets/securing-semantic-supply-chain/v1.0/article-cover.jpg"
     cover_image_alt: "First page of the research article Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure, version 1.0."
+    license: "https://creativecommons.org/licenses/by/4.0/"
+  - name: "High-Assurance W3C Verifiable Credentials — Research Article"
+    url: "/Spherity-Research-High-Assurance-W3C-VC-Article.pdf"
+    cover_image: "/assets/high-assurance-w3c-vc/v1.0/article-cover.jpg"
+    cover_image_alt: "First page of the research article High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs, version 1.0."
+    license: "https://creativecommons.org/licenses/by/4.0/"
+  - name: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems — Research Article"
+    url: "/Spherity-Research-Secure-Supply-Chain-Thinking-Article.pdf"
+    cover_image: "/assets/secure-supply-chain-thinking/v1.0/article-cover.jpg"
+    cover_image_alt: "First page of the research article Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life, version 1.0, with the abstract."
     license: "https://creativecommons.org/licenses/by/4.0/"
 cover_image: "/assets/securing-semantic-supply-chain/v1.0/executive-brief-cover.jpg"
 cover_image_alt: "First page of the executive brief Securing the Semantic Supply Chain by Dr. Carsten Stöcker, version 1.0."
@@ -87,7 +97,7 @@ keywords:
   - "software supply chain security"
   - "Dr. Carsten Stöcker"
 
-answer_summary: "Verifiable credentials, product passports and AI agents rely on meaning that arrives outside the signed bytes, through JSON-LD contexts, vocabularies, rulebooks and code tables. This programme studies how that meaning is produced, released, verified and withdrawn, and proposes controls for it. Its first paper, Securing the Semantic Supply Chain (version 1.0, doi:10.5281/zenodo.24293613), is published with an open test harness; further papers are planned and none of the proposed requirements has been adopted by a standards body."
+answer_summary: "Verifiable credentials, product passports and AI agents rely on meaning that arrives outside the signed bytes, through JSON-LD contexts, vocabularies, rulebooks and code tables. This programme studies how that meaning is produced, released, verified and withdrawn, and proposes controls for it. Its first paper, Securing the Semantic Supply Chain (version 1.0, doi:10.5281/zenodo.24293613), is published with an open test harness. Paper B, High-Assurance W3C Verifiable Credentials (version 1.0, doi:10.5281/zenodo.24691034), and Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems (version 1.0, doi:10.5281/zenodo.24691030), followed on 30 November 2026. Further papers are planned, and none of the proposed requirements has been adopted by a standards body."
 key_takeaways:
   - "A valid signature is not a valid meaning: the definitions that give a credential its meaning form a supply chain of their own, protected today only at one verifier at one moment."
   - "Paper A provides the threat model, five findings on production libraries, a formal model, 30 mechanisms and 91 proposed requirements, with an open harness archived on Zenodo."
@@ -108,6 +118,8 @@ mentions:
 citations:
   - "https://doi.org/10.5281/zenodo.24293613"
   - "https://doi.org/10.5281/zenodo.24281131"
+  - "https://doi.org/10.5281/zenodo.24691034"
+  - "https://doi.org/10.5281/zenodo.24691030"
   - "https://www.w3.org/TR/vc-data-model-2.0/"
   - "https://www.w3.org/TR/vc-data-integrity/"
   - "https://www.w3.org/community/vc-haip/"
@@ -200,11 +212,11 @@ questions_answered:
   - question: "What is the research programme Securing Meaning in Trust Infrastructure about?"
     answer: "It studies the semantic supply chain of verifiable credentials: the JSON-LD contexts, vocabularies, rulebooks and code tables that give signed data its meaning, how they are produced, released, verified and withdrawn, where today's stacks fail, and which mechanisms and requirements would secure them."
   - question: "What has been published so far?"
-    answer: "Paper A, Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure, version 1.0 of 16 November 2026, with an executive brief and supplements S1–S5 (doi:10.5281/zenodo.24293613), and the open semantic supply chain harness v0.4.0 (doi:10.5281/zenodo.24281131)."
+    answer: "Paper A, Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure, version 1.0 of 16 November 2026, with an executive brief and supplements S1–S5 (doi:10.5281/zenodo.24293613), and the open semantic supply chain harness v0.4.0 (doi:10.5281/zenodo.24281131). On 30 November 2026 followed Paper B, High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs, version 1.0, with an executive brief and supplements S1–S7 (doi:10.5281/zenodo.24691034), and Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life, version 1.0, with an executive brief and supplements S1–S11 (doi:10.5281/zenodo.24691030)."
   - question: "What comes next?"
     answer: "Planned are a high-assurance profile for W3C VCDM 2.0 in which every admitted serialisation (JSON-LD, CBOR-LD, YAML-LD as authoring source) binds to one RDF dataset, verifiable knowledge graphs for AI, and key management for AI agents. None of this planned work is part of Paper A's claims."
   - question: "Has a standards body adopted the proposed requirements?"
-    answer: "No. The 91 requirements are a proposal to the W3C Community Group for a High Assurance Profile for W3C VCDM 2.0, which was proposed on 11 November 2026 and launched on 12 November 2026; no W3C group has adopted them."
+    answer: "No. The 91 requirements are a proposal to the W3C Community Group for a High Assurance Profile for W3C VCDM 2.0, which was proposed on 11 November 2026 and launched on 12 November 2026; no W3C group has adopted them. Paper B's 146 requirements are offered to the same group as a checklist and as a reference for cross-checking; the group has not adopted them, and Paper B is not a W3C or Community Group deliverable."
 
 related_publications:
   - title: "Proofs over Statements: Verifiable Evidence Graphs"
@@ -221,10 +233,16 @@ related_publications:
     context: "Evidence graphs as the data plane for industrial AI, the setting of the planned verifiable knowledge graph work."
 
 toc_items:
+  - title: "Read the papers"
+    href: "#download-series"
   - title: "The question"
     href: "#the-question"
   - title: "Paper A"
     href: "#paper-a"
+  - title: "Paper B"
+    href: "#paper-b"
+  - title: "Paper H"
+    href: "#paper-h"
   - title: "Software and reproducibility"
     href: "#software"
   - title: "Standards work"
@@ -245,23 +263,53 @@ tags:
   - knowledge-graphs
   - european-business-wallet
   - digital-product-passport
+
+# The "Read the papers" cards below are this hub's series navigation, so the
+# layout omits the duplicate series box at the top (the end-of-page link stays).
+hide_series_nav: true
+downloads_before_summary: true
 ---
 
-<section class="paper-download-grid" id="download-series" aria-labelledby="download-series-title">
-  <div class="paper-download">
-    <h2 id="download-series-title">Start with the executive brief</h2>
-    <a href="{{ '/Spherity-Research-Semantic-Supply-Chain-Executive-Brief.pdf' | relative_url }}">Download the executive brief (PDF, 8 pages)</a>
-    <p><strong>Securing the Semantic Supply Chain.</strong> Why a valid signature is not a valid meaning, and what each role should do.</p>
+<section class="paper-download-grid is-papers" id="download-series" aria-labelledby="download-series-title">
+  <div class="paper-download-grid-heading">
+    <h2 id="download-series-title">Read the papers</h2>
+    <p>Each paper has a short executive brief for decision makers and a full research article. Start with Paper A; Papers B and H build on it, use each other's results and were published together on 30 November 2026.</p>
   </div>
   <div class="paper-download">
-    <h2>Read Paper A</h2>
-    <ol class="paper-download-links" role="list">
-      <li><a href="{{ '/securing-semantic-supply-chain.html' | relative_url }}">Paper A: Securing the Semantic Supply Chain</a></li>
-      <li><a href="{{ '/Spherity-Research-Semantic-Supply-Chain-Article.pdf' | relative_url }}">Research article (PDF, 45 pages)</a></li>
-      <li><a href="https://doi.org/10.5281/zenodo.24293613">Zenodo record with supplements S1–S5</a></li>
-    </ol>
+    <h3><span class="paper-download-kicker">Paper A</span>Securing the Semantic Supply Chain</h3>
+    <p>Why a valid signature is not a valid meaning, and what each role should do. Version 1.0, 16 November 2026, <a href="https://doi.org/10.5281/zenodo.24293613">doi:10.5281/zenodo.24293613</a>.</p>
+    <div class="paper-download-actions">
+      <a class="paper-download-primary" href="{{ '/securing-semantic-supply-chain.html' | relative_url }}">Read Paper A <span aria-hidden="true">→</span></a>
+      <ol class="paper-download-links is-secondary" role="list">
+        <li><a href="{{ '/Spherity-Research-Semantic-Supply-Chain-Executive-Brief.pdf' | relative_url }}">Brief (PDF, 8 pages)</a></li>
+        <li><a href="{{ '/Spherity-Research-Semantic-Supply-Chain-Article.pdf' | relative_url }}">Article (PDF, 45 pages)</a></li>
+      </ol>
+    </div>
+  </div>
+  <div class="paper-download">
+    <h3><span class="paper-download-kicker">Paper B</span>High-Assurance W3C Verifiable Credentials</h3>
+    <p>An independent baseline for high-assurance W3C verifiable credentials: securing, pinned meaning, qualified attestations and evidence levels. Version 1.0, 30 November 2026, <a href="https://doi.org/10.5281/zenodo.24691034">doi:10.5281/zenodo.24691034</a>.</p>
+    <div class="paper-download-actions">
+      <a class="paper-download-primary" href="{{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}">Read Paper B <span aria-hidden="true">→</span></a>
+      <ol class="paper-download-links is-secondary" role="list">
+        <li><a href="{{ '/Spherity-Research-High-Assurance-W3C-VC-Executive-Brief.pdf' | relative_url }}">Brief (PDF, 13 pages)</a></li>
+        <li><a href="{{ '/Spherity-Research-High-Assurance-W3C-VC-Article.pdf' | relative_url }}">Article (PDF, 132 pages)</a></li>
+      </ol>
+    </div>
+  </div>
+  <div class="paper-download">
+    <h3><span class="paper-download-kicker">Paper H</span>Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems</h3>
+    <p>One model for the supply chains of agentic cyber-physical systems: one record, eight primitives, sixteen invariants and mode-of-use classes. Version 1.0, 30 November 2026, <a href="https://doi.org/10.5281/zenodo.24691030">doi:10.5281/zenodo.24691030</a>.</p>
+    <div class="paper-download-actions">
+      <a class="paper-download-primary" href="{{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}">Read Paper H <span aria-hidden="true">→</span></a>
+      <ol class="paper-download-links is-secondary" role="list">
+        <li><a href="{{ '/Spherity-Research-Secure-Supply-Chain-Thinking-Executive-Brief.pdf' | relative_url }}">Brief (PDF, 11 pages)</a></li>
+        <li><a href="{{ '/Spherity-Research-Secure-Supply-Chain-Thinking-Article.pdf' | relative_url }}">Article (PDF, 230 pages)</a></li>
+      </ol>
+    </div>
   </div>
 </section>
+<!-- /downloads -->
 
 <h2 id="the-question">The question</h2>
 
@@ -278,6 +326,18 @@ That meaning comes from elsewhere: JSON-LD contexts, vocabularies, ontologies, v
 
 Its results bind meaning, not its truth. Hardware isolation is simulated, not demonstrated, and the use cases motivate the requirements without having been deployed.
 
+<h2 id="paper-b">Paper B: High-Assurance W3C Verifiable Credentials</h2>
+
+[**High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs**]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), version 1.0, 30 November 2026, [doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034). High-assurance use of W3C verifiable credentials needs three things the W3C suite does not yet fix: agreed choices among its securing options, rules that make a credential's meaning as verifiable as its signature, and a way to keep qualified, signed and unsigned evidence apart in one graph. This independent baseline analysis states them as testable requirements, with the EU as reference case. It turns the 91 requirements of Paper A into requirements per role; its Supplement S6 records which it incorporates, merges, assigns to modules, defers or treats as experimental. It is published with an executive brief and supplements S1–S7.
+
+It is not a draft specification, not a W3C or Community Group deliverable, and no standards body has adopted it. Evidence is partial: three small bounded models and one single-run library measurement; no requirement has been tested against an implementation, and interoperability, field use and legal effect are not shown.
+
+<h2 id="paper-h">Paper H: Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems</h2>
+
+[**Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life**]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), version 1.0, 30 November 2026, [doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030). Agentic cyber-physical systems rely on many supply chains at once, and controls made for one chain do not compose across organisations. The paper proposes one model for all of them: one artefact record, eight primitive operations, sixteen invariants, ten classes by mode of use enforced at the slot, authority as a supply chain on its own plane, and coverage computed on a verifiable evidence graph. It relies on Paper A for securing meaning and extends supply-chain thinking to every class; it uses Paper B's assessment model QEU at its commit points, and Paper B takes its authority and evidence classes from it. It is published with an executive brief and supplements S1–S11.
+
+The model is specified and checked on small finite models; its incident tests are counterfactuals judged by AI coders, and there is no prototype or field trial. Each element is known in some domain; the candidate contribution is a uniform combination of known elements.
+
 <h2 id="software">Software and reproducibility</h2>
 
 The empirical results come from the open **semantic supply chain harness** (Apache-2.0 with third-party notices): worked examples on production libraries, the model checker and the tests. Version 0.4.0 of 16 November 2026 passes 136 tests from a clean extract and is archived at [doi:10.5281/zenodo.24281131](https://doi.org/10.5281/zenodo.24281131); [doi:10.5281/zenodo.24168346](https://doi.org/10.5281/zenodo.24168346) always resolves to the latest version. Source and release: [`ssc-harness-v0.4.0`](https://github.com/cstoecker/spherity-research/releases/tag/ssc-harness-v0.4.0).
@@ -285,6 +345,8 @@ The empirical results come from the open **semantic supply chain harness** (Apac
 <h2 id="standards-work">Standards work</h2>
 
 The 91 requirements of Paper A are offered as a proposed baseline to the W3C [High Assurance Profile for W3C VCDM 2.0 Community Group](https://www.w3.org/community/vc-haip/), which was proposed on 11 November 2026 and launched on 12 November 2026. No W3C group has adopted them. The requirements are available as CSV with the paper's supplements.
+
+Paper B's 146 requirements are offered to the same group as a checklist and as a reference for cross-checking drafts, implementations and tests; the group has not adopted them. In the group's November 2026 discussion, *High Assurance Profile for W3C Verifiable Credentials* (short name VC-HAP) was proposed as the working title of the profile; the group has not yet decided. Paper B is not a W3C or Community Group deliverable.
 
 <h2 id="what-comes-next">What comes next</h2>
 
