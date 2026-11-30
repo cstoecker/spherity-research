@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 593" width="700" height="593" role="img" aria-labelledby="fig1-title fig1-desc" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="10">
+<title id="fig1-title">A physical-AI reference set-up and its supply chains</title>
+<desc id="fig1-desc">Left: ten supply chains, one per class of the taxonomy. Middle: a matrix band in which a dot marks that the chain delivers artefacts to at least one component of a component group, and each chain&#x27;s row ends in an arrow at a vertical delivery boundary. From the boundary one arrow enters the frame of the set-up at its title: the chains deliver into the set-up as a whole, not into the box level with a row. Right, inside that frame: a generic reference set-up of an agentic cyber-physical system that deploys physical AI. At the top, H People: the human operator interface for approvals, overrides and oversight. Below it, A Agent layer, with delegated authority: a planner or orchestrator agent, a foundation or vision-language-action model, system prompts and skills, and tools with their descriptions (MCP). Beside it, B Data and knowledge (knowledge graph, digital twin, product passport), C Compute (edge compute, TEE or GPU) and G Services (cloud APIs, inference services, registries and data spaces). The agent layer reaches the devices only through a commit point that applies QEU and writes a receipt. D Device and control: perception sensors feed a controller (PLC) that drives actuators; firmware and an operating system run in each device; a safety PLC or safety function acts on the actuators without the agent. The actuators act on the physical process (robots, vehicles, machines, grid and building assets), which the sensors perceive. Two bars underlie everything: E Connectivity and time (network, TSN or 5G, time source) and F Identity and keys (HSM, secure element, device and signing keys). A dashed frame inside the frame of the set-up surrounds all component groups: physical protection (§16), that is enclosures, seals, tamper sensors, cameras and access control; an arrow from the frame enters the commit point, because their evidence (EVD) reaches it (PH-1, PH-2), and physical access is an authority grant (AUT, PH-4). The matrix: MAT (hardware and parts: chips, sensors, cells, modules) feeds Compute, Device and control, Connectivity and time, Identity and keys; COD (firmware and software: firmware, OS, PLC logic, agent code) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys; MOD (models: base, adapted, merged, edge models) feeds Agent layer, Data and knowledge, Device and control; EVD (data and evidence: training data, telemetry, attestations) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys, Services, People; DIR (prompts, skills, manuals: system prompts, skills, procedures) feeds Agent layer, Device and control, People; SEM (vocabularies, meaning: ontologies, units, schemas) feeds Agent layer, Data and knowledge, Device and control, Services; NRM (norms, standards, law: standards, grid codes, contracts) feeds Agent layer, Data and knowledge, Device and control, Connectivity and time, Identity and keys, Services, People; AUT (keys, credentials, mandates: keys, certificates, tokens) feeds Agent layer, Data and knowledge, Compute, Device and control, Connectivity and time, Identity and keys, Services, People; SVC (services: cloud, inference, network, GNSS) feeds Agent layer, Data and knowledge, Compute, Connectivity and time, Services; ACT (people and agents: operators, suppliers, agent instances) feeds Agent layer, Device and control, Identity and keys, Services, People.</desc><metadata id="spherity-figure-metadata"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"><rdf:Description rdf:about="https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-1-figure"><dc:title><rdf:Alt><rdf:li xml:lang="x-default">A physical-AI reference set-up and its supply chains</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>Dr. Carsten Stöcker</rdf:li></rdf:Seq></dc:creator><dc:date>2026-11-30</dc:date><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Diagram: ten supply chains, one per class, feed eight component groups of a generic agentic CPS through a matrix band; the agent layer reaches devices only through a commit point, and a safety function acts on the actuators without the agent. A dashed physical-protection frame surrounds all component groups; an arrow from it enters the commit point.</rdf:li></rdf:Alt></dc:description><dc:subject><rdf:Bag><rdf:li>physical AI</rdf:li><rdf:li>agentic cyber-physical systems</rdf:li><rdf:li>supply-chain security</rdf:li><rdf:li>commit point</rdf:li><rdf:li>safety function</rdf:li></rdf:Bag></dc:subject><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">© 2026 Dr. Carsten Stöcker, CC BY 4.0</rdf:li></rdf:Alt></dc:rights><dc:source>https://doi.org/10.5281/zenodo.24691030</dc:source><dc:identifier>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-1-figure</dc:identifier><dc:format>image/svg+xml</dc:format><dc:language>en</dc:language><xmpRights:Marked>True</xmpRights:Marked><xmpRights:WebStatement>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#license-and-citation</xmpRights:WebStatement><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><cc:attributionName>Dr. Carsten Stöcker</cc:attributionName></rdf:Description></rdf:RDF></metadata>
+<style>
+@media (prefers-color-scheme: dark) {
+  .f-bg{fill:#1b1b1a} .s-bg{stroke:#1b1b1a}
+  .f-ink{fill:#ededea} .s-ink{stroke:#ededea}
+  .f-ink2{fill:#cfcec7} .s-ink2{stroke:#cfcec7}
+  .f-mut{fill:#a9a89f} .s-mut{stroke:#a9a89f}
+  .f-fill{fill:#2b2b29} .s-fill{stroke:#2b2b29}
+  .f-fill2{fill:#3a3a37} .s-fill2{stroke:#3a3a37}
+  .f-line{fill:#bdbcb4} .s-line{stroke:#bdbcb4}
+  .f-line2{fill:#9d9c93} .s-line2{stroke:#9d9c93}
+  .f-grid{fill:#4a4a46} .s-grid{stroke:#4a4a46}
+  .f-acc{fill:#3987e5} .s-acc{stroke:#3987e5}
+  .f-acct{fill:#1d3049} .s-acct{stroke:#1d3049}
+  .f-ref{fill:#e06a35} .s-ref{stroke:#e06a35}
+  .f-reft{fill:#4a2618} .s-reft{stroke:#4a2618}
+  .f-dark{fill:#cfcec7} .s-dark{stroke:#cfcec7}
+}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-dark" fill="#333333"/></marker><marker id="arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-acc" fill="#2a78d6"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ref" fill="#c8501c"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut" fill="#595959"/></marker><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" class="s-acc" stroke="#2a78d6" stroke-width="1.4"/></pattern></defs>
+<rect x="0" y="0" width="700" height="593" class="f-bg" fill="#ffffff"/>
+<text x="10.0" y="16.0" font-size="11.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Supply chains, by class</text>
+<text x="10.0" y="30.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">each delivers released artefacts</text>
+<text x="256.5" y="16.0" font-size="10.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">feeds group</text>
+<text x="256.5" y="30.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">● at least one component</text>
+<text x="364.0" y="19.0" font-size="11.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Reference set-up of an agentic CPS</text>
+<text x="364.0" y="33.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">generic; physical AI deployed across devices, systems, owners</text>
+<rect x="364.0" y="58.0" width="323.0" height="34.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="375.0" cy="69.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="375.0" y="72.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">H</text>
+<text x="386.0" y="72.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">People</text>
+<text x="386.0" y="85.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">human operator interface: approvals, overrides, oversight</text>
+<rect x="364.0" y="100.0" width="199.0" height="105.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="375.0" cy="111.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="375.0" y="114.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">A</text>
+<text x="386.0" y="114.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Agent layer</text>
+<text x="557.0" y="114.5" font-size="9" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">delegated authority</text>
+<rect x="370.0" y="122.0" width="187.0" height="17.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="463.5" y="133.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">planner or orchestrator agent</text>
+<rect x="370.0" y="142.0" width="187.0" height="17.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="463.5" y="153.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">foundation or vision-language-action model</text>
+<rect x="370.0" y="162.0" width="187.0" height="17.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="463.5" y="173.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">system prompts and skills</text>
+<rect x="370.0" y="182.0" width="187.0" height="17.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="463.5" y="193.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">tools and tool descriptions (MCP)</text>
+<line x1="463.5" y1="206.0" x2="463.5" y2="214.0" class="s-dark" stroke="#333333" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="375.5" y="215.0" width="176.0" height="20.0" rx="3" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1.2"/>
+<text x="463.5" y="228.5" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">commit point: QEU, receipt (§10)</text>
+<line x1="463.5" y1="236.0" x2="463.5" y2="244.0" class="s-dark" stroke="#333333" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="364.0" y="245.0" width="199.0" height="118.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="375.0" cy="256.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="375.0" y="259.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">D</text>
+<text x="386.0" y="259.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Device and control</text>
+<text x="386.0" y="272.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">firmware and OS run in each device</text>
+<rect x="370.0" y="279.0" width="56.0" height="28.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="398.0" y="290.9" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">perception</text>
+<text x="398.0" y="301.8" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">sensors</text>
+<rect x="436.0" y="279.0" width="56.0" height="28.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="464.0" y="290.9" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">controller</text>
+<text x="464.0" y="301.8" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">(PLC)</text>
+<rect x="502.0" y="279.0" width="56.0" height="28.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="530.0" y="296.3" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">actuators</text>
+<line x1="427.0" y1="293.0" x2="435.0" y2="293.0" class="s-dark" stroke="#333333" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="493.0" y1="293.0" x2="501.0" y2="293.0" class="s-dark" stroke="#333333" stroke-width="1.0" marker-end="url(#arr)"/>
+<rect x="436.0" y="317.0" width="80.0" height="28.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8" stroke-dasharray="3,2"/>
+<text x="476.0" y="328.9" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">safety PLC or</text>
+<text x="476.0" y="339.8" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">safety function</text>
+<line x1="517.0" y1="325.0" x2="514.0" y2="308.0" class="s-dark" stroke="#333333" stroke-width="1.0" marker-end="url(#arr)"/>
+<text x="436.0" y="356.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959" font-style="italic">acts without the agent</text>
+<rect x="569.0" y="100.0" width="118.0" height="79.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="580.0" cy="111.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="580.0" y="114.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">B</text>
+<text x="591.0" y="114.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Data, knowledge</text>
+<rect x="575.0" y="122.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="132.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">knowledge graph</text>
+<rect x="575.0" y="140.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="150.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">digital twin</text>
+<rect x="575.0" y="158.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="168.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">product passport</text>
+<rect x="569.0" y="185.0" width="118.0" height="61.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="580.0" cy="196.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="580.0" y="199.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">C</text>
+<text x="591.0" y="199.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Compute</text>
+<rect x="575.0" y="207.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="217.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">edge compute</text>
+<rect x="575.0" y="225.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="235.7" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">TEE or GPU</text>
+<rect x="569.0" y="252.0" width="118.0" height="111.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="580.0" cy="263.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="580.0" y="266.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">G</text>
+<text x="591.0" y="266.5" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Services</text>
+<rect x="575.0" y="274.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="284.6" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">cloud APIs</text>
+<rect x="575.0" y="292.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="302.6" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">inference services</text>
+<rect x="575.0" y="310.0" width="106.0" height="15.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="628.0" y="320.6" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">registries, data spaces</text>
+<rect x="364.0" y="373.0" width="323.0" height="22.0" rx="3" class="f-fill2 s-line2" fill="#dddddd" stroke="#333333" stroke-width="0.8"/>
+<text x="372.0" y="388.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000" font-style="italic">physical process: robots, vehicles, machines, grid and building assets</text>
+<line x1="398.0" y1="372.0" x2="398.0" y2="308.0" class="s-dark" stroke="#333333" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="544.0" y1="308.0" x2="544.0" y2="372.0" class="s-dark" stroke="#333333" stroke-width="1.0" marker-end="url(#arr)"/>
+<rect x="364.0" y="403.0" width="323.0" height="24.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="375.0" cy="415.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="375.0" y="418.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">E</text>
+<text x="386.0" y="419.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Connectivity and time</text>
+<rect x="507.1" y="407.0" width="43.5" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="528.9" y="418.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">network</text>
+<rect x="555.6" y="407.0" width="55.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="583.1" y="418.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">TSN or 5G</text>
+<rect x="615.6" y="407.0" width="58.5" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="644.9" y="418.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">time source</text>
+<rect x="364.0" y="433.0" width="323.0" height="24.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<circle cx="375.0" cy="445.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="375.0" y="448.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">F</text>
+<text x="386.0" y="449.0" font-size="10.5" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Identity and keys</text>
+<rect x="483.2" y="437.0" width="32.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="499.2" y="448.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">HSM</text>
+<rect x="520.2" y="437.0" width="73.5" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="557.0" y="448.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">secure element</text>
+<rect x="598.7" y="437.0" width="61.5" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="629.5" y="448.1" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">signing keys</text>
+<line x1="190.0" y1="54.0" x2="190.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="190.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="190.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">A</text>
+<line x1="209.0" y1="54.0" x2="209.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="209.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="209.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">B</text>
+<line x1="228.0" y1="54.0" x2="228.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="228.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="228.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">C</text>
+<line x1="247.0" y1="54.0" x2="247.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="247.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="247.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">D</text>
+<line x1="266.0" y1="54.0" x2="266.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="266.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="266.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">E</text>
+<line x1="285.0" y1="54.0" x2="285.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="285.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="285.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">F</text>
+<line x1="304.0" y1="54.0" x2="304.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="304.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="304.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">G</text>
+<line x1="323.0" y1="54.0" x2="323.0" y2="457.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<circle cx="323.0" cy="46.0" r="6.5" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1"/>
+<text x="323.0" y="49.4" font-size="9.5" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">H</text>
+<rect x="10.0" y="58.0" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="72.0" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">MAT  </tspan><tspan class="f-ink" fill="#000000">hardware and parts</tspan></text>
+<text x="16.0" y="85.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">chips, sensors, cells, modules</text>
+<line x1="175.0" y1="75.5" x2="337.5" y2="75.5" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="228.0" cy="75.5" r="4.2" class="f-acc" fill="#2a78d6"><title>MAT feeds Compute</title></circle>
+<circle cx="247.0" cy="75.5" r="4.2" class="f-acc" fill="#2a78d6"><title>MAT feeds Device and control</title></circle>
+<circle cx="266.0" cy="75.5" r="4.2" class="f-acc" fill="#2a78d6"><title>MAT feeds Connectivity and time</title></circle>
+<circle cx="285.0" cy="75.5" r="4.2" class="f-acc" fill="#2a78d6"><title>MAT feeds Identity and keys</title></circle>
+<rect x="10.0" y="97.9" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="111.9" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">COD  </tspan><tspan class="f-ink" fill="#000000">firmware and software</tspan></text>
+<text x="16.0" y="124.9" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">firmware, OS, PLC logic, agent code</text>
+<line x1="175.0" y1="115.4" x2="337.5" y2="115.4" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Agent layer</title></circle>
+<circle cx="209.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Data and knowledge</title></circle>
+<circle cx="228.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Compute</title></circle>
+<circle cx="247.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Device and control</title></circle>
+<circle cx="266.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Connectivity and time</title></circle>
+<circle cx="285.0" cy="115.4" r="4.2" class="f-acc" fill="#2a78d6"><title>COD feeds Identity and keys</title></circle>
+<rect x="10.0" y="137.8" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="151.8" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">MOD  </tspan><tspan class="f-ink" fill="#000000">models</tspan></text>
+<text x="16.0" y="164.8" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">base, adapted, merged, edge models</text>
+<line x1="175.0" y1="155.2" x2="337.5" y2="155.2" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="155.2" r="4.2" class="f-acc" fill="#2a78d6"><title>MOD feeds Agent layer</title></circle>
+<circle cx="209.0" cy="155.2" r="4.2" class="f-acc" fill="#2a78d6"><title>MOD feeds Data and knowledge</title></circle>
+<circle cx="247.0" cy="155.2" r="4.2" class="f-acc" fill="#2a78d6"><title>MOD feeds Device and control</title></circle>
+<rect x="10.0" y="177.7" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="191.7" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">EVD  </tspan><tspan class="f-ink" fill="#000000">data and evidence</tspan></text>
+<text x="16.0" y="204.7" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">training data, telemetry, attestations</text>
+<line x1="175.0" y1="195.1" x2="337.5" y2="195.1" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Agent layer</title></circle>
+<circle cx="209.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Data and knowledge</title></circle>
+<circle cx="228.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Compute</title></circle>
+<circle cx="247.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Device and control</title></circle>
+<circle cx="266.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Connectivity and time</title></circle>
+<circle cx="285.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Identity and keys</title></circle>
+<circle cx="304.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds Services</title></circle>
+<circle cx="323.0" cy="195.1" r="4.2" class="f-acc" fill="#2a78d6"><title>EVD feeds People</title></circle>
+<rect x="10.0" y="217.6" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="231.6" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">DIR  </tspan><tspan class="f-ink" fill="#000000">prompts, skills, manuals</tspan></text>
+<text x="16.0" y="244.6" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">system prompts, skills, procedures</text>
+<line x1="175.0" y1="235.0" x2="337.5" y2="235.0" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="235.0" r="4.2" class="f-acc" fill="#2a78d6"><title>DIR feeds Agent layer</title></circle>
+<circle cx="247.0" cy="235.0" r="4.2" class="f-acc" fill="#2a78d6"><title>DIR feeds Device and control</title></circle>
+<circle cx="323.0" cy="235.0" r="4.2" class="f-acc" fill="#2a78d6"><title>DIR feeds People</title></circle>
+<rect x="10.0" y="257.5" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="271.5" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">SEM  </tspan><tspan class="f-ink" fill="#000000">vocabularies, meaning</tspan></text>
+<text x="16.0" y="284.5" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">ontologies, units, schemas</text>
+<line x1="175.0" y1="274.9" x2="337.5" y2="274.9" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="274.9" r="4.2" class="f-acc" fill="#2a78d6"><title>SEM feeds Agent layer</title></circle>
+<circle cx="209.0" cy="274.9" r="4.2" class="f-acc" fill="#2a78d6"><title>SEM feeds Data and knowledge</title></circle>
+<circle cx="247.0" cy="274.9" r="4.2" class="f-acc" fill="#2a78d6"><title>SEM feeds Device and control</title></circle>
+<circle cx="304.0" cy="274.9" r="4.2" class="f-acc" fill="#2a78d6"><title>SEM feeds Services</title></circle>
+<rect x="10.0" y="297.4" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="311.4" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">NRM  </tspan><tspan class="f-ink" fill="#000000">norms, standards, law</tspan></text>
+<text x="16.0" y="324.4" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">standards, grid codes, contracts</text>
+<line x1="175.0" y1="314.8" x2="337.5" y2="314.8" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Agent layer</title></circle>
+<circle cx="209.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Data and knowledge</title></circle>
+<circle cx="247.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Device and control</title></circle>
+<circle cx="266.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Connectivity and time</title></circle>
+<circle cx="285.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Identity and keys</title></circle>
+<circle cx="304.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds Services</title></circle>
+<circle cx="323.0" cy="314.8" r="4.2" class="f-acc" fill="#2a78d6"><title>NRM feeds People</title></circle>
+<rect x="10.0" y="337.3" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="351.3" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">AUT  </tspan><tspan class="f-ink" fill="#000000">keys, credentials, mandates</tspan></text>
+<text x="16.0" y="364.3" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">keys, certificates, tokens</text>
+<line x1="175.0" y1="354.8" x2="337.5" y2="354.8" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Agent layer</title></circle>
+<circle cx="209.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Data and knowledge</title></circle>
+<circle cx="228.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Compute</title></circle>
+<circle cx="247.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Device and control</title></circle>
+<circle cx="266.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Connectivity and time</title></circle>
+<circle cx="285.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Identity and keys</title></circle>
+<circle cx="304.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds Services</title></circle>
+<circle cx="323.0" cy="354.8" r="4.2" class="f-acc" fill="#2a78d6"><title>AUT feeds People</title></circle>
+<rect x="10.0" y="377.2" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="391.2" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">SVC  </tspan><tspan class="f-ink" fill="#000000">services</tspan></text>
+<text x="16.0" y="404.2" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">cloud, inference, network, GNSS</text>
+<line x1="175.0" y1="394.6" x2="337.5" y2="394.6" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="394.6" r="4.2" class="f-acc" fill="#2a78d6"><title>SVC feeds Agent layer</title></circle>
+<circle cx="209.0" cy="394.6" r="4.2" class="f-acc" fill="#2a78d6"><title>SVC feeds Data and knowledge</title></circle>
+<circle cx="228.0" cy="394.6" r="4.2" class="f-acc" fill="#2a78d6"><title>SVC feeds Compute</title></circle>
+<circle cx="266.0" cy="394.6" r="4.2" class="f-acc" fill="#2a78d6"><title>SVC feeds Connectivity and time</title></circle>
+<circle cx="304.0" cy="394.6" r="4.2" class="f-acc" fill="#2a78d6"><title>SVC feeds Services</title></circle>
+<rect x="10.0" y="417.1" width="164.0" height="34.9" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="16.0" y="431.1" font-size="10"><tspan class="f-ink" fill="#000000" font-weight="bold">ACT  </tspan><tspan class="f-ink" fill="#000000">people and agents</tspan></text>
+<text x="16.0" y="444.1" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">operators, suppliers, agent instances</text>
+<line x1="175.0" y1="434.5" x2="337.5" y2="434.5" class="s-mut" stroke="#595959" stroke-width="0.8" marker-end="url(#arr)"/>
+<circle cx="190.0" cy="434.5" r="4.2" class="f-acc" fill="#2a78d6"><title>ACT feeds Agent layer</title></circle>
+<circle cx="247.0" cy="434.5" r="4.2" class="f-acc" fill="#2a78d6"><title>ACT feeds Device and control</title></circle>
+<circle cx="285.0" cy="434.5" r="4.2" class="f-acc" fill="#2a78d6"><title>ACT feeds Identity and keys</title></circle>
+<circle cx="304.0" cy="434.5" r="4.2" class="f-acc" fill="#2a78d6"><title>ACT feeds Services</title></circle>
+<circle cx="323.0" cy="434.5" r="4.2" class="f-acc" fill="#2a78d6"><title>ACT feeds People</title></circle>
+<rect x="355.0" y="5.0" width="341.0" height="503.5" rx="5" fill="none" class="s-line" stroke="#000000" stroke-width="1.2"/>
+<rect x="359.5" y="40.0" width="332.0" height="463.5" rx="4" fill="none" class="s-acc" stroke="#2a78d6" stroke-width="1.1" stroke-dasharray="5,3"/>
+<text x="685.5" y="51.0" font-size="9" text-anchor="end" font-weight="bold" class="f-ink2" fill="#333333">physical protection (§16)</text>
+<circle cx="359.5" cy="225.0" r="2.2" class="f-acc" fill="#2a78d6"/>
+<line x1="361.5" y1="225.0" x2="374.0" y2="225.0" class="s-acc" stroke="#2a78d6" stroke-width="1.1" marker-end="url(#arra)"/>
+<text x="365.0" y="474.0" font-size="9" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">enclosures, seals, tamper sensors, cameras, access control:</text>
+<text x="365.0" y="485.5" font-size="9" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">their evidence (EVD) reaches the commit point (PH-1, PH-2);</text>
+<text x="365.0" y="497.0" font-size="9" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">physical access is an authority grant (AUT, PH-4)</text>
+<path d="M333.0,457.0 L339.0,457.0 L339.0,15.0 L353.5,15.0" fill="none" class="s-dark" stroke="#333333" stroke-width="2.0" marker-end="url(#arr)"/>
+<text x="341.0" y="471.0" font-size="9" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959" font-style="italic">delivery boundary</text>
+<text x="10.0" y="529.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">● the chain delivers artefacts to at least one component of the group (A–H, keyed on the right). Every chain ends at the delivery boundary and delivers into the</text>
+<text x="10.0" y="542.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">set-up as a whole, not into the box level with its arrow. E and F underlie all other groups; EVD and AUT feed every group. Commands reach devices only through</text>
+<text x="10.0" y="555.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">a commit point (SC-I9); the safety function acts without the agent and without any commit point. The dashed frame is the physical protection of the components</text>
+<text x="10.0" y="568.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">(§16): its evidence reaches the commit point, and physical access is an authority grant. Classes as in S8 and Figure 5; components are generic and drawn from</text>
+<text x="10.0" y="581.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">§2.1, §13, §14, §24.6, S5 and S9.</text>
+</svg>

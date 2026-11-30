@@ -578,3 +578,49 @@
     - "Trusted AI"
   visual: "/assets/securing-semantic-supply-chain/v1.0/article-cover.jpg"
   visual_fit: "contain"
+
+- publication_url: "/high-assurance-w3c-vc-baseline.html"
+  output: "/assets/preview-high-assurance-w3c-vc-baseline.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER B · BRIEF + ARTICLE + S1–S7"
+  title_size: 44
+  title_lines:
+    - "High-Assurance W3C"
+    - "Verifiable Credentials"
+  subtitle_size: 25
+  subtitle_lines:
+    - "An independent baseline analysis"
+  deck_lines:
+    - "Meaning, qualified attestations"
+    - "and evidence graphs."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Identity"
+    - "Evidence graphs"
+    - "European Business Wallet"
+  visual: "/assets/high-assurance-w3c-vc/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/secure-supply-chain-thinking-agentic-cps.html"
+  output: "/assets/preview-secure-supply-chain-thinking-agentic-cps.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER H · BRIEF + ARTICLE + S1–S11"
+  title_size: 44
+  title_lines:
+    - "Secure Supply-Chain"
+    - "Thinking"
+  subtitle_size: 25
+  subtitle_lines:
+    - "For agentic cyber-physical systems"
+  deck_lines:
+    - "One model for every supply chain,"
+    - "from origin to end of life."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Evidence graphs"
+  visual: "/assets/secure-supply-chain-thinking/v1.0/article-cover.jpg"
+  visual_fit: "contain"

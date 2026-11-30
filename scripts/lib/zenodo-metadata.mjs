@@ -55,6 +55,19 @@ export const RELATIONS = Object.freeze([
 const HONORIFICS = /^(?:(?:Prof|Dr|Dipl|Ing|rer|nat|med|Eng|Ling|Mag)\.\s*)+/i;
 const DOI_PATTERN = /^10\.\d{4,9}\/\S+$/;
 
+// Blank lines in a registry description separate paragraphs, and a paragraph made only of "- " lines becomes a
+// list; Zenodo renders the description as HTML.
+function paragraphsHtml(text) {
+  const parts = String(text).trim().split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean);
+  return (parts.length ? parts : [""]).map((part) => {
+    const lines = part.split("\n").map((line) => line.trim());
+    if (lines.length > 1 && lines.every((line) => line.startsWith("- "))) {
+      return `<ul>${lines.map((line) => `<li>${escapeHtml(line.slice(2).trim())}</li>`).join("")}</ul>`;
+    }
+    return `<p>${escapeHtml(lines.join(" "))}</p>`;
+  }).join("");
+}
+
 export function isValidOrcid(value) {
   const match = /^(\d{4})-(\d{4})-(\d{4})-(\d{3}[\dX])$/.exec(value ?? "");
   if (!match) return false;
@@ -167,7 +180,7 @@ export function buildSoftwareDeposit(entry, authorRegistry) {
     upload_type: "software",
     title: entry.title,
     creators,
-    description: `<p>${escapeHtml(String(entry.description ?? "").trim())}</p>`,
+    description: paragraphsHtml(entry.description ?? ""),
     publication_date: entry.publication_date,
     version: String(entry.version ?? ""),
     access_right: "open",
@@ -218,7 +231,7 @@ export function buildDeposit(entry, page, authorRegistry, defaults = {}) {
   }
 
   const keywords = asArray(entry.keywords ?? page.about ?? page.keywords).map(String).slice(0, 15);
-  const descriptionHtml = `<p>${escapeHtml(String(description).trim())}</p>` +
+  const descriptionHtml = paragraphsHtml(description) +
     (canonical ? `<p>Canonical HTML edition: <a href="${escapeHtml(canonical)}">${escapeHtml(canonical)}</a></p>` : "");
 
   const metadata = {

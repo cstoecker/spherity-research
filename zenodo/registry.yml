@@ -394,10 +394,108 @@ entries:
     reason: "Paper A v1.0 after review round 9. Metadata review: approved by the author on 16 Nov 2026. Confidentiality: scanned, public sources and own work only, no third-party project context. Rights: own text and figures; CC BY badge used as licensed; short quotations attributed."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
-  - id: planned-haip-w3c-profile
-    status: hold
-    reason: "Companion profile paper in preparation. Publication policy decided (publish, no patent filing); review by the profile's community contributors pending."
-    gates: { confidentiality: open, disclosure: pass, coauthors: open, rights: open, metadata_review: open }
+  # Paper H v1.0: executive brief, research article, supplements S1–S11 and one ZIP archive (data and scripts),
+  # deposited as one work. Prepared on 30 Nov 2026; not deposited. Reserve the DOI first (--reserve-only), stamp it on
+  # the title pages, then add it to the page front matter as doi.
+  # Mutual link to Paper B, to add as a related identifier once both DOIs are reserved (not yet known):
+  #   - relation: references
+  #     identifier: "<Paper B version DOI>"
+  - id: secure-supply-chain-thinking-agentic-cps
+    page: docs/secure-supply-chain-thinking-agentic-cps.md
+    title: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life"
+    version: "1.0"
+    publication_date: "2026-11-30"
+    publication_type: workingpaper
+    description: "Agentic cyber-physical systems, such as AI-run robots, rely on many supply chains at once: hardware, firmware, models, data, vocabularies, mandates and services. Their controls do not compose across organisations and jurisdictions. Frontier AI already lowers the cost of selected cyber tasks; we assume it can do the same for probing every supply chain, and design for that. We argue four layered theses.\n\n(1) One systemic model applies uniformly to the supply chains an agentic CPS relies on: one record, eight primitive operations and sixteen invariants from origin to end of life; specified, and traced through constructed cases. (2) Class by mode of use, enforced at the slot: ten classes, and class integrity refuses content in another mode's slot unless re-released. On taxonomy v1.6.3, two blind AI coders on two models of one provider agreed on class at κ 0.92 (120 artefacts; 95 % CI 0.86–0.97). That version failed two of its own acceptance criteria (self-containment and the unclear-root gate); the released v1.6.6 only clarifies it and is not blind-tested. (3) Authority is itself a supply chain, on its own plane, from business register to session key; a bounded model check covers the generic chain. (4) Coverage is computed on a verifiable evidence graph that spans organisations; hence the meaning of what it records must be interoperable across organisations and secured. Computed for constructed examples only.\n\nBounded checks of twelve finite models held all 136 properties and killed all 200 mutants. On 96 purposively chosen public incidents, two AI coders on one model both judged 64 prevented or contained under the model as stated (κ 0.71), a counterfactual on the development corpus. On 60 purposively chosen held-out incidents (16 seen during rule writing), two further blind AI coders on one model judge 46 prevented or contained (κ 0.78; 33 of 44 without the seen rows), on a different mix under later rules. A pre-registered random sample of three public databases (60 incidents each; two blind AI coders on two models of one provider; design-weighted; not pooled) gives shares both judged prevented or contained of 7.2 % (95 % CI 2.9–16.6) for cyber incidents, most too thinly recorded to judge, 35.7 % (24.0–49.3) for AI incidents, and 100.0 % (94.0–100.0) for device recalls, where the coding rule counts the recall itself as containment (prevented: 44.0 %, 32.2–56.5). Securing meaning is part of securing every artefact. The contribution is a uniform combination of known elements."
+    keywords: ["supply-chain security", "agentic cyber-physical systems", "physical AI", "agentic AI", "provenance", "class integrity", "prompt injection", "authority chains", "verifiable credentials", "semantic interoperability", "bounded model checking", "threat model"]
+    files:
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-Executive-Brief.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-Article.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S1-Claim-Register.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S2-Prior-Art.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S3-Formal-Model.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S4-Incident-Tests.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S5-Worked-Example.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S6-Class-Instantiation.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S7-Glossary-and-Mappings.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S8-Taxonomy.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S9-Evidence-Graphs-and-Credentials.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S10-Landmark-Incidents.pdf
+      - /Spherity-Research-Secure-Supply-Chain-Thinking-S11-Security-Map.pdf
+      - /downloads/Spherity-Research-Secure-Supply-Chain-Thinking-Supplements.zip
+    related_identifiers:
+      - relation: references
+        identifier: "10.5281/zenodo.24293613"
+      - relation: references
+        identifier: "https://github.com/cstoecker/spherity-research/commit/4780d7b8b1e0cf5fb40431edd6575af270da371b"
+      - relation: references
+        identifier: "10.5281/zenodo.24691034"
+    notes_for_zenodo: >-
+      Research cut-off: external sources checked to 30 November 2026 (final review checks); most sources were accessed
+      earlier, as dated in the references; legal facts are readings as of November 2026. The record holds one work: an executive brief, the research article,
+      supplements S1–S11 and a ZIP archive with the supplements' data and scripts. Defensive publication: no patent has
+      been or will be filed on the model and rules described. The classification testers, incident coders, adjudicator,
+      screeners and pre-publication reviewers were AI tools working under the author's direction; this is not peer
+      review. The HO5 frame snapshot files are not redistributed; see S4/HO5/frames/SNAPSHOTS.md in the ZIP archive.
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.24691030
+      concept_doi: 10.5281/zenodo.24691029
+      record_id: 24691030
+      published: "2026-11-30T16:58Z"
+    reason: "Paper H v1.0 prepared for deposit on 30 Nov 2026 (sole author). Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets; the two registered HO5 files name the coders' provider, documented in S4/HO5/REDACTIONS.md); rights: own text and figures, CC BY badge as licensed, short quotations, no frame data redistributed; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
+
+  # Paper B v1.0: executive brief, research article, supplements S1–S7, the S1a requirements as CSV and one ZIP
+  # archive (supplement sources; the S2-timeseries script is Apache-2.0), deposited as one work. Replaces the earlier
+  # entry planned-haip-w3c-profile. Production draft created on 30 Nov 2026 (DOI reserved); mutual link to Paper H set.
+  - id: high-assurance-w3c-vc-baseline-analysis
+    page: docs/high-assurance-w3c-vc-baseline.md
+    title: "High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs"
+    version: "1.0"
+    publication_date: "2026-11-30"
+    publication_type: workingpaper
+    description: "Verifiable credentials can support decisions with legal and economic effect: company identity, powers of representation, product passports and evidence used by automated agents. W3C Verifiable Credentials Data Model 2.0 suits evidence that many issuers combine into one graph. At high assurance, three things are missing:\n\n- agreed choices among its securing options;\n- rules that make the meaning of a credential as verifiable as its signature;\n- a way to keep qualified, ordinary and unsigned evidence apart in one graph.\n\nOpenID4VC HAIP profiles other formats. ETSI TS 119 472-1 defines W3C qualified attestations, but the EU implementing rules do not yet reference them; Implementing Regulation (EU) 2026/1731 anticipates support \"when the new profiles on the W3C VCDM format are available\".\n\nThis paper is an independent baseline analysis, not a draft specification. It states, as a profile-shaped set of testable requirements, what high-assurance use of the W3C suite needs, with the EU as reference case and a jurisdiction-neutral core. It is meant for three uses:\n\n- a checklist when the W3C Community Group drafts the specification with experts;\n- a dated record of prior art and of candidate novelties, each registered with its closest prior art and evidence level;\n- a reference for cross-checking drafts, implementations and tests.\n\nThe baseline covers:\n\n- Securing: it admits Data Integrity and VC-JOSE-COSE, with Data Integrity recommended for issuers. This baseline selects compact JWS and COSE_Sign1 with one signature each; among the representations it admits, Data Integrity proof sets carry the hybrid transition.\n- Meaning: a testable semantic module with pinned contexts and digests, a processing-aware closure, signed and versioned approved lists, withdrawal, freshness and processing bounds. It turns the responses to threat T7 of the W3C threat model into testable requirements.\n- Qualified attestations: a proposed binding of the qualified certificate to Data Integrity proofs. ETSI clause 7 contemplates embedded proofs but does not specify this binding, and conformity depends on clarification of EAA-7.6.1-02 and -03 (gap G5).\n- Mixed evidence graphs: requirements for graphs that combine qualified (Q), signed (E) and unsigned (U) statements. Verifiers assign levels themselves, no step elevates them, provenance is kept per statement, and every decision record carries a level bound: the level of the best input set that alone suffices for the decision, scored by its weakest member and capped at the grade of the decision method. Corroboration never raises it.\n- Authority and evidence: every credential type maps, through a released mapping, to one of two classes: authority (it grants, attenuates, evidences control of or withdraws a named holder's power) or evidence (it asserts a fact). Verifiers never let one fill the other's place. Withdrawing authority removes power from then on; revoking evidence retracts a claim. An optional module profiles hop credentials that record each operation in a supply chain.\n- Exchange modes: evidence credentials carry their security in the object, so they can travel over any authenticated channel; in the EU, qualified registered delivery can supply evidence of sending and receipt. Presentations depend on protocol security, and the maturity of those protocols for W3C credentials is limited.\n- Conformance: six conformance classes, a test plan with example negative vectors, and a declaration of tested and untested attack classes per module. A bounded formal model checks the level bound, class integrity and the two status semantics, without the compromise case of HW-ST12.\n\nIn single runs with jsonld 9.0.0 and rdf-canonize 5.0.0, list-encoded series with repeated values (four values, 24 hourly values and 365 daily values) exceeded the default work bound, a list of four distinct values completed, and the 24 and 365 values as timestamped observations completed. HW-F9 prohibits list-encoded measurement series on RDFC paths whatever the library result.\n\nNo standards body has adopted the baseline. Its requirement keywords state what the baseline expects, not what any specification requires. Experimental mechanisms are documented separately, with variants, as prior art and for evaluation. Among them are a proof of the meaning in force when a credential was issued, and quality gates for lifting enterprise data into evidence graphs."
+    keywords: ["verifiable credentials", "JSON-LD", "Data Integrity", "qualified electronic attestation of attributes", "eIDAS 2.0", "European Business Wallet", "evidence graphs", "semantic integrity", "authority and evidence credentials", "post-quantum migration", "conformance testing"]
+    files:
+      - /Spherity-Research-High-Assurance-W3C-VC-Executive-Brief.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-Article.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S1-Claim-Register.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S1a-Requirements.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S1a-requirements.csv
+      - /Spherity-Research-High-Assurance-W3C-VC-S2-Test-Vectors.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S3-Formal-Model.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S4-Prior-Art.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S5-Method-and-Review.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S6-Mappings.pdf
+      - /Spherity-Research-High-Assurance-W3C-VC-S7-Glossary.pdf
+      - /downloads/Spherity-Research-High-Assurance-W3C-VC-Supplements.zip
+    related_identifiers:
+      - relation: references
+        identifier: "10.5281/zenodo.24293613"
+      - relation: references
+        identifier: "10.5281/zenodo.24691030"
+    notes_for_zenodo: >-
+      Research cut-off: web sources accessed 17 November 2026 unless stated; sources checked against their primary
+      source on 24 November 2026, editions dated after that read on 27 November 2026, and the final review checks
+      (Article 14, W3C issue status, sources named in the review record) made on 30 November 2026. The record holds one work: an
+      executive brief, the research article, supplements S1–S7 with the S1a requirements also as CSV, and a ZIP archive
+      of the supplements; the time-series measurement script in its folder S2-timeseries is licensed under Apache-2.0,
+      its output under CC BY 4.0. ETSI documents are cited, not redistributed. Defensive publication: no patent has been
+      or will be filed on the mechanisms described. Drafting, research support and the measurement and model-checking
+      scripts used AI tools under the author's direction; the reviews recorded in S5 were made by AI tools and are not
+      peer review. An independent, sole-authored baseline analysis. Its 146 requirements are offered as a baseline
+      example and as input to the W3C Community Group working on a high-assurance profile (proposed working title
+      VC-HAP); it is not a W3C specification or Community Group report. The author's Community Group role is disclosed
+      in the Statements.
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.24691034
+      concept_doi: 10.5281/zenodo.24691033
+      record_id: 24691034
+      published: "2026-11-30T16:58Z"
+    reason: "Sole-authored independent baseline analysis (author decision 30 Nov 2026); replaces the earlier planned co-authored profile entry; co-author gate not applicable. Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets); rights: own text and figures, CC BY badge as licensed, short quotations, ETSI documents cited not redistributed, script Apache-2.0; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
   - id: planned-agent-key-management-safety-kernel
     status: hold
