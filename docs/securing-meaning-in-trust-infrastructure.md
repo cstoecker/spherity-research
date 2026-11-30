@@ -101,7 +101,7 @@ answer_summary: "Verifiable credentials, product passports and AI agents rely on
 key_takeaways:
   - "A valid signature is not a valid meaning: the definitions that give a credential its meaning form a supply chain of their own, protected today only at one verifier at one moment."
   - "Paper A provides the threat model, five findings on production libraries, a formal model, 30 mechanisms and 91 proposed requirements, with an open harness archived on Zenodo."
-  - "The next steps concentrate on a high-assurance profile for W3C VCDM 2.0 across RDF, JSON-LD, CBOR-LD and YAML-LD, verifiable knowledge graphs for AI and key management for AI agents."
+  - "The series now has three papers: A (the semantic supply chain), B (an independent baseline for high-assurance W3C verifiable credentials) and H (one model for every supply chain of agentic cyber-physical systems). Verifiable knowledge graphs for AI and key management for AI agents are next."
 about:
   - "Semantic supply chain security"
   - "Verifiable credentials and JSON-LD"
@@ -214,7 +214,7 @@ questions_answered:
   - question: "What has been published so far?"
     answer: "Paper A, Securing the Semantic Supply Chain: Meaning as a Foundation of Trust Infrastructure, version 1.0 of 16 November 2026, with an executive brief and supplements S1–S5 (doi:10.5281/zenodo.24293613), and the open semantic supply chain harness v0.4.0 (doi:10.5281/zenodo.24281131). On 30 November 2026 followed Paper B, High-Assurance W3C Verifiable Credentials: An Independent Baseline Analysis of Meaning, Qualified Attestations and Evidence Graphs, version 1.0, with an executive brief and supplements S1–S7 (doi:10.5281/zenodo.24691034), and Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems: One Model for Every Supply Chain, from Origin to End of Life, version 1.0, with an executive brief and supplements S1–S11 (doi:10.5281/zenodo.24691030)."
   - question: "What comes next?"
-    answer: "Planned are a high-assurance profile for W3C VCDM 2.0 in which every admitted serialisation (JSON-LD, CBOR-LD, YAML-LD as authoring source) binds to one RDF dataset, verifiable knowledge graphs for AI, and key management for AI agents. None of this planned work is part of Paper A's claims."
+    answer: "Papers A, B and H are published. Next in the series are verifiable knowledge graphs for AI and key management for AI agents. The high-assurance profile itself is drafted in the W3C Community Group, to which Papers A and B are offered as input. None of this planned work is part of the published papers' claims."
   - question: "Has a standards body adopted the proposed requirements?"
     answer: "No. The 91 requirements are a proposal to the W3C Community Group for a High Assurance Profile for W3C VCDM 2.0, which was proposed on 11 November 2026 and launched on 12 November 2026; no W3C group has adopted them. Paper B's 146 requirements are offered to the same group as a checklist and as a reference for cross-checking; the group has not adopted them, and Paper B is not a W3C or Community Group deliverable."
 
@@ -350,13 +350,12 @@ Paper B's 146 requirements are offered to the same group as a checklist and as a
 
 <h2 id="what-comes-next">What comes next</h2>
 
-The following work is planned. It builds on Paper A's formal model, requirements and harness; none of it is part of Paper A's claims.
+The series currently has three published papers: **A**, **B** and **H** (see [Read the papers](#download-series)). More papers will follow. The work below is planned; it builds on the published papers, and none of it is part of their claims.
 
-1. **A high-assurance profile for W3C VCDM 2.0.** Conformance requirements per class, anchored on the credential's RDF dataset: every admitted serialisation binds to that one dataset, with JSON-LD as the form that is exchanged and verified, CBOR-LD for compact, long-lived carriers and YAML-LD as an authoring source only.
-2. **Verifiable knowledge graphs for AI.** Committed graphs with provenance per fact, a pinned semantic closure including the entailment regime, incremental commitments, proofs for single facts and retrieved subgraphs, and withdrawal that reaches derived facts, caches and embeddings.
-3. **Key management for AI agents,** in preparation.
+1. **Verifiable knowledge graphs for AI.** Committed graphs with provenance per fact, a pinned semantic closure including the entailment regime, incremental commitments, proofs for single facts and retrieved subgraphs, and withdrawal that reaches derived facts, caches and embeddings.
+2. **Key management for AI agents,** in preparation.
 
-New papers will appear in this series as they are published.
+The high-assurance profile for W3C VCDM 2.0 itself is drafted in the W3C Community Group; Papers A and B are offered to it as input (see [Standards work](#standards-work)). New papers will appear in this series as they are published.
 
 <h2 id="foundations">Foundations</h2>
 
