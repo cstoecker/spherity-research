@@ -1,29 +1,37 @@
 - title: "Securing Meaning in Trust Infrastructure"
   publication_type: paper
-  type: Research programme · Executive brief, research article, supplements and open harness
-  date_label: Paper A version 1.0 · 16 November 2026
-  date_iso: '2026-11-16'
-  description: How the meaning of verifiable credentials and JSON-LD reaches verifiers, where it fails, and 30 mechanisms and 91 requirements to secure it, with an open test harness.
+  type: Research programme · Three papers with executive briefs, research articles and supplements
+  date_label: Papers B and H version 1.0 · 30 November 2026
+  date_iso: '2026-11-30'
+  description: "Three papers so far: the semantic supply chain of verifiable credentials (A), a high-assurance W3C credential baseline (B) and supply chains of agentic cyber-physical systems (H)."
   byline: Dr. Carsten Stöcker · Spherity GmbH
   topics:
   - Identity
   - Evidence graphs
   - Trusted AI
   filters: identity wallets ai infrastructure dpp
-  search: securing meaning in trust infrastructure securing the semantic supply chain semantic supply chain semantic integrity verifiable credentials w3c verifiable credentials verifiable digital credentials vcdm 2.0 json-ld rdf canonicalisation canonicalization rdfc data integrity cbor-ld yaml-ld context substitution signed is not meant release engineering for meaning high-assurance profile haip w3c community group digital product passport dpp digital product passport eu espr battery passport batteriepass digitaler produktpass eudi wallet business wallet european business wallet know your business kyb beneficial owner knowledge graph graphrag data provenance ai agents software supply chain security formal model model checking defensive publication zenodo carsten stöcker carsten stoecker spherity
+  search: securing meaning in trust infrastructure securing the semantic supply chain semantic supply chain semantic integrity verifiable credentials w3c verifiable credentials verifiable digital credentials vcdm 2.0 json-ld rdf canonicalisation canonicalization rdfc data integrity cbor-ld yaml-ld context substitution signed is not meant release engineering for meaning high-assurance profile haip w3c community group digital product passport dpp digital product passport eu espr battery passport batteriepass digitaler produktpass eudi wallet business wallet european business wallet know your business kyb beneficial owner knowledge graph graphrag data provenance ai agents software supply chain security formal model model checking defensive publication zenodo high-assurance verifiable credentials independent baseline qualified electronic attestation of attributes qeaa eidas 2.0 evidence levels authority and evidence credentials secure supply-chain thinking agentic cyber-physical systems agentic cps physical ai agentic ai class integrity prompt injection authority chains incident tests bounded model checking carsten stöcker carsten stoecker spherity
   image: /assets/preview-securing-meaning-in-trust-infrastructure.webp
   image_alt: Securing Meaning in Trust Infrastructure research programme preview with the executive brief cover.
   image_width: 1200
   image_height: 630
   media_class: card-media-wide
-  format: HTML programme + paper page + 7 PDFs + 2 CSV + open harness
+  format: HTML + 3 papers + PDFs + open harness
   links:
   - label: Explore the programme
     url: /securing-meaning-in-trust-infrastructure.html
     arrow: →
-  - label: Research article PDF
-    url: /Spherity-Research-Semantic-Supply-Chain-Article.pdf
-    arrow: ↓
+  - label: Paper A
+    url: /securing-semantic-supply-chain.html
+    arrow: →
+    secondary: true
+  - label: Paper B
+    url: /high-assurance-w3c-vc-baseline.html
+    arrow: →
+    secondary: true
+  - label: Paper H
+    url: /secure-supply-chain-thinking-agentic-cps.html
+    arrow: →
     secondary: true
 
 - title: "Proofs over Statements: Verifiable Evidence Graphs"

@@ -179,9 +179,25 @@ layout: default
       {% endif %}
     </header>
 
-    {% if page.series_items %}
+    {% if page.series_items and page.hide_series_nav != true %}
     {% include research-series-nav.html %}
     {% endif %}
+
+    {% comment %}
+      Opt-in: a page with downloads_before_summary: true places everything in
+      its content before the marker <!-- /downloads --> above the answer summary,
+      so that the downloads block is reached first. Pages without the flag or
+      the marker render unchanged.
+    {% endcomment %}
+    {% assign downloads_marker = "<!-- /downloads -->" %}
+    {% assign lead_content = "" %}
+    {% assign body_content = content %}
+    {% if page.downloads_before_summary and content contains downloads_marker %}
+      {% assign content_parts = content | split: downloads_marker %}
+      {% assign lead_content = content_parts | first %}
+      {% assign body_content = content | remove_first: lead_content | remove_first: downloads_marker %}
+    {% endif %}
+    {{ lead_content }}
 
     {% if page.answer_summary %}
     <section class="answer-summary" id="answer-summary" aria-labelledby="answer-summary-title">
@@ -201,7 +217,7 @@ layout: default
     </section>
     {% endif %}
 
-    {{ content }}
+    {{ body_content }}
 
     {% include research-license.html %}
 
@@ -291,6 +307,10 @@ layout: default
         {% endif %}
       </aside>
     </section>
+    {% endif %}
+
+    {% if page.series_items %}
+    {% include research-series-nav.html variant="end" %}
     {% endif %}
 
     <footer class="article-footer">
