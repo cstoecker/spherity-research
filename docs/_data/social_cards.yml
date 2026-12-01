@@ -503,3 +503,22 @@
     - "for Germany and Europe."
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   visual_type: "risk-orbits"
+
+- publication_url: "/china-distributed-digital-identity-rules-sino-eu-trust-corridor.html"
+  output: "/assets/preview-china-distributed-identity-rules.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "RESEARCH ARTICLE · OPEN ACCESS"
+  title_size: 44
+  title_lines:
+    - "China's Distributed"
+    - "Identity Rulebook"
+  subtitle_size: 26
+  subtitle_lines:
+    - "Identity in a multipolar world"
+  deck_lines:
+    - "Registers, ledgers, standards and"
+    - "a China–EU trust corridor."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  visual: "/assets/china-distributed-identity/social-visual.jpg"
+  visual_fit: "cover"
