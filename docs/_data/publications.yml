@@ -1,3 +1,27 @@
+- title: "Identity in a Multipolar World, Six Years On: China's Distributed Identity Rulebook"
+  publication_type: paper
+  type: Research article · China–EU digital trust
+  date_label: 1 December 2026
+  date_iso: '2026-12-01'
+  description: "What China's 2026 distributed digital identity provisions establish, which ledgers and standards sit underneath, and six conditions for a China–EU trust corridor."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Identity
+  - European Business Wallet
+  - Trusted AI
+  filters: identity wallets infrastructure ai
+  search: china distributed digital identity provisions cyberspace administration of china cac sino-eu trust corridor china eu trust corridor authoritative register authentic source verifiable credentials decentralized identifiers did w3c vcdm identity chain national blockchain network chainmaker bsn realdid xinghuo bif astron gb/t 47702 gb/z 185 agent identity ai agents sm2 sm9 post-quantum cryptography european business wallet ebw eidas 2.0 digital product passport battery passport mutual recognition cross-border digital trade standards geopolitics multipolar
+  image: /assets/preview-china-distributed-identity-rules.webp
+  image_alt: "Spherity Research preview: China's distributed identity rulebook, with two ring systems for China and the EU joined by a trust corridor."
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + 9 figures
+  links:
+  - label: Read the article
+    url: /china-distributed-digital-identity-rules-sino-eu-trust-corridor.html
+    arrow: →
+
 - title: "Proofs over Statements: Verifiable Evidence Graphs"
   publication_type: paper
   type: Research paper and executive brief · Credential formats for industrial graphs
