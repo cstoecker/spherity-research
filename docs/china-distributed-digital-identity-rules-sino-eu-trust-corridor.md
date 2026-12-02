@@ -346,6 +346,8 @@ toc_items:
     href: "#two-timelines"
   - title: "Six conditions for a corridor"
     href: "#six-conditions"
+  - title: "The agent layer"
+    href: "#the-agent-layer"
   - title: "Asks"
     href: "#asks"
   - title: "Note on sources"
@@ -429,7 +431,7 @@ For identity experts the important question is where trust comes from at each st
 4. Credential issuance. The issuer verifies the attributes, signs the credential and keeps its status current. It answers for authenticity (Arts. 11 and 39). Industries may define their own credential standards (Art. 16).
 5. Presentation and verification. The holder presents a credential or selected claims. The verifier checks authenticity and validity through the chain (Arts. 13 and 43) and may not collect more than the business needs (Art. 40).
 
-Holders can also issue credentials themselves, for data authorisation and delegated business (Art. 12). Read together with GB/Z 185.3, which describes delegation chains from an entrusting party to an agent, this is the beginning of a machine-verifiable authority layer [6].
+Holders can also issue credentials themselves, for data authorisation and delegated business (Art. 12). Service providers must ensure that an applicant's identity or authorisation relationship is genuine and valid when they process an issuance application (Art. 38) [1]. Read together with GB/Z 185.3, which names an entrusting party behind each agent, this is the beginning of a machine-verifiable authority layer [6].
 
 Two observations follow. First, the ledger carries identifiers, the directory and the issuer list. It does not replace the registers, and it does not by itself give a credential legal effect. Second, the text leaves important parameters open: assurance levels, certification of holder software, credential formats and proof suites, the revocation method, and registration of relying parties. Europe has fixed most of these in eIDAS 2.0 and its implementing rules, and does so without requiring a ledger [11].
 
@@ -463,7 +465,7 @@ Figure 6 maps what an implementer has to meet.
 
 GB/T 47702-2026 sets technical requirements for decentralised identity systems and took effect on 1 September 2026 [5]. According to a published interpretation, it defines a four-layer architecture, requires each identifier to map to exactly one identity document, and requires natural persons to be verified through the national online identity service before registration. Its drafting was led by the central bank's Digital Currency Research Institute [22]. That fits Art. 29, which encourages interoperability with digital RMB identity, and it suggests that payments will be an early, large relying party.
 
-The seven-part GB/Z 185 series covers agent interconnection: identity codes, registration, credential lifecycle, delegation and tool invocation [6]. The existing PKI standards remain in place, and licensed electronic certification bodies are encouraged to become service providers (Art. 23).
+The seven-part GB/Z 185 series covers agent interconnection: identity codes, identity management, agent description, discovery, interaction and tool invocation [6]. The existing PKI standards remain in place, and licensed electronic certification bodies are encouraged to become service providers (Art. 23).
 
 Cryptography is where the stack differs most from Europe's. The national algorithms SM2, SM3, SM4 and SM9 are required, and operators of important systems must prepare a cryptography application plan and undergo periodic assessment (Arts. 15 and 22) [23]. These algorithms are published in ISO/IEC standards, so foreign implementations can verify them in principle. They are not part of the cryptographic profiles used for European wallets today.
 
@@ -531,6 +533,16 @@ None of this requires either side to adopt the other's infrastructure. The funct
 
 {% assign research_figure = page.figure_objects[8] %}
 {% include research-figure.html figure=research_figure number=9 %}
+
+<h2 id="the-agent-layer">The agent layer: authority boundaries become policy</h2>
+
+One part of the stack deserves its own look. On 8 May 2026 the cyberspace regulator, the National Development and Reform Commission and the industry ministry issued Implementation Opinions on the standardised application and innovative development of intelligent agents [7]. It is a policy document, not a statute, and it treats agents as a category of their own.
+
+Its core idea is a division of authority. Applications have to make clear which decisions are reserved for the user, which need the user's authorisation and which the agent may take on its own, and which permissions each requires. Around that sit behavioural boundaries, permission management, risk classification, security across the whole lifecycle, and traceable behaviour in important applications. The document names 19 typical application scenarios and promotes standards for agent interconnection, with mandatory standards supported in sectors such as healthcare and transport. Commentators also report a planned registration platform for agent identity and capability declaration; I have not confirmed this in the official text.
+
+Read with the rest of the stack, the pieces fit. The Opinions say who may decide. The GB/Z 185 series describes how an agent is identified, registered and authenticated, and names the party that entrusts it [6]. The Provisions encourage the same distributed identifiers for agents as for companies and machines (Art. 34) [1]. Together they point towards an agent that can show who it is, for whom it acts and within which limits.
+
+Europe has the legal instruments for the same question, in mandates and powers of representation [36], but has not yet bound them to agents at run time [14]. This is where the authority condition of a corridor becomes concrete: the three Chinese decision tiers and European mandate semantics would have to be mapped onto each other.
 
 <h2 id="asks">What I would ask of policymakers and identity experts</h2>
 
