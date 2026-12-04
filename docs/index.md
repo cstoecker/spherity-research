@@ -163,6 +163,7 @@ image_height: 630
     <nav aria-label="Primary navigation">
       <a class="nav-cta contact-spherity" href="https://www.spherity.com/contact" rel="external">Contact Spherity <span aria-hidden="true">↗</span></a>
       <a href="#publications">Publications</a>
+      <a href="{{ '/pqc-checker.html' | relative_url }}">PQC Checker</a>
       <a href="#research-scope">Research scope</a>
       <a href="#faq">FAQ</a>
       <a href="https://www.spherity.com/" rel="external">Spherity.com <span aria-hidden="true">↗</span></a>
@@ -212,6 +213,24 @@ image_height: 630
       <span>Data sharing</span>
       <span>Resilience</span>
       <span>Trusted AI</span>
+    </div>
+  </section>
+
+  <section class="pqc-band" id="pqc-checker" aria-labelledby="pqc-band-title">
+    <div class="portal-shell pqc-band-inner">
+      <div>
+        <p class="eyebrow eyebrow-dark"><span></span>Cryptography under attack · Free tool</p>
+        <h2 id="pqc-band-title">Is your website ready for post-quantum cryptography?</h2>
+        <p>Quantum computers and AI-assisted cryptanalysis put today's public-key cryptography under pressure. The PQC Checker shows whether a website already uses post-quantum key exchange, so traffic recorded today cannot be decrypted later.</p>
+      </div>
+      <form class="pqc-band-form" action="{{ '/pqc-checker.html' | relative_url }}" method="get">
+        <label for="pqc-band-host">Domain to check</label>
+        <div class="pqc-band-row">
+          <input id="pqc-band-host" name="host" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="example.org" maxlength="253" required>
+          <button class="button button-dark" type="submit">Check <span aria-hidden="true">→</span></button>
+        </div>
+        <a href="{{ '/pqc-checker.html' | relative_url }}">Open the PQC Checker <span aria-hidden="true">→</span></a>
+      </form>
     </div>
   </section>
 
@@ -338,6 +357,7 @@ image_height: 630
       <p>Algorithm replacement alone cannot preserve legal reliance when counterparties, trust anchors, status services, lifecycle controls, and evidence do not migrate coherently.</p>
       <a href="{{ '/quantum-resilient-organizational-identity.html' | relative_url }}">Read the PQC Corridor paper <span aria-hidden="true">→</span></a>
     </div>
+    <p class="corridor-tool"><a href="{{ '/pqc-checker.html' | relative_url }}">Test a website with the PQC Checker <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section class="homepage-faq" id="faq" aria-labelledby="faq-title">

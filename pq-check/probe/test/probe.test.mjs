@@ -12,6 +12,7 @@ import tls from "node:tls";
 import { buildClientHello, checkHost, parseServerReply } from "../core.mjs";
 import { createHandler, normaliseHost } from "../handler.mjs";
 import { connectTo, isPublicAddress } from "../node-open.mjs";
+import { createLambdaHandler } from "../lambda.mjs";
 
 const servers = new Map();
 let directory;
@@ -142,4 +143,21 @@ test("the handler enforces origin, method, input and rate limits", async () => {
   assert.equal(ok.headers.get("access-control-allow-origin"), "https://spherity.github.io");
   assert.equal((await ok.json()).verdict, "post-quantum");
   assert.equal((await get("?host=hybrid-alias.org")).status, 429);
+});
+
+test("the Lambda adapter maps a function URL event to the handler", async () => {
+  servers.set("lambda-alias.org", servers.get("classical.test.example"));
+  const handler = createLambdaHandler({ open, allowedOrigins: ["https://spherity.github.io"] });
+  const event = (rawQueryString, origin) => ({
+    rawPath: "/check",
+    rawQueryString,
+    headers: origin ? { origin } : {},
+    requestContext: { http: { method: "GET", sourceIp: "198.51.100.7" } },
+  });
+  const ok = await handler(event("host=lambda-alias.org", "https://spherity.github.io"));
+  assert.equal(ok.statusCode, 200);
+  assert.equal(ok.headers["access-control-allow-origin"], "https://spherity.github.io");
+  assert.equal(JSON.parse(ok.body).verdict, "classical");
+  assert.equal((await handler(event("host=lambda-alias.org", "https://evil.example"))).statusCode, 403);
+  assert.equal((await handler(event("host=10.0.0.1"))).statusCode, 400);
 });

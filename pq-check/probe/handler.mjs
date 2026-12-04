@@ -1,6 +1,6 @@
-// Runtime-neutral HTTP handler for the probe. The adapters (Node, Cloudflare
-// Worker) pass in a socket opener; everything that decides *whether* to connect
-// lives here so that both runtimes apply the same rules.
+// Runtime-neutral HTTP handler for the probe. The adapters (local Node server,
+// AWS Lambda) pass in a socket opener; everything that decides *whether* to
+// connect lives here so that every runtime applies the same rules.
 
 import { checkHost } from "./core.mjs";
 

@@ -1,0 +1,132 @@
+/* PQC Checker page. Uses the tokens defined in site.css. */
+.pqc-page { background: var(--paper); }
+.pqc-hero {
+  padding: 9rem 0 clamp(3rem, 6vw, 5rem);
+  color: var(--white);
+  background:
+    radial-gradient(circle at 80% 20%, rgba(22, 135, 232, 0.18), transparent 23rem),
+    linear-gradient(145deg, var(--navy-950), #071d31 60%, #07304a);
+}
+.pqc-hero h1 {
+  max-width: 52rem;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 5.6vw, 4.6rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+.pqc-lede {
+  max-width: 44rem;
+  margin: 1.5rem 0 0;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.7;
+}
+.pqc-form { max-width: 44rem; margin-top: 2.2rem; }
+.pqc-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--mint-400);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.pqc-form-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.pqc-form input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  min-height: 3.2rem;
+  padding: 0.7rem 1rem;
+  color: var(--ink-950);
+  background: var(--white);
+  border: 1px solid transparent;
+  border-radius: 0.7rem;
+  font: 600 1.05rem ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+.pqc-form button, #pq-own-button { cursor: pointer; font-family: inherit; }
+.pqc-form button[disabled], #pq-own-button[disabled], .pqc-form input[disabled] { opacity: 0.6; cursor: not-allowed; }
+.pqc-form input:focus-visible, .pqc-form button:focus-visible, #pq-own-button:focus-visible {
+  outline: 3px solid var(--mint-400);
+  outline-offset: 2px;
+}
+.pqc-status { min-height: 1.5em; margin: 0.8rem 0 0; color: rgba(255, 255, 255, 0.72); font-size: 0.92rem; line-height: 1.5; }
+.pqc-status.is-error { padding-left: 0.75rem; border-left: 3px solid #ff6b6b; color: var(--white); }
+.pqc-status-light { color: var(--ink-700); }
+.pqc-status-light.is-error { color: var(--ink-950); }
+
+.pqc-result {
+  max-width: 60rem;
+  margin-top: 2rem;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  color: var(--ink-950);
+  background: var(--white);
+  border-left: 0.5rem solid var(--mint-400);
+  border-radius: var(--radius-md);
+}
+.pqc-result[data-verdict="classical"], .pqc-result[data-verdict="no-tls13"] { border-left-color: #ff6b6b; }
+.pqc-result[data-verdict="supported-not-preferred"] { border-left-color: var(--blue-500); }
+.pqc-chip {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.25rem 0.6rem;
+  color: var(--navy-950);
+  background: var(--mint-400);
+  border-radius: 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.pqc-result[data-verdict="classical"] .pqc-chip, .pqc-result[data-verdict="no-tls13"] .pqc-chip { background: #ff6b6b; }
+.pqc-result[data-verdict="supported-not-preferred"] .pqc-chip { color: var(--white); background: var(--blue-600); }
+.pqc-result h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.pqc-result > p { margin: 0.8rem 0 0; color: var(--ink-700); line-height: 1.6; }
+.pqc-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.8rem; margin: 1.2rem 0; }
+.pqc-facts div { padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: 0.7rem; }
+.pqc-facts dt, .pqc-versions th, .pqc-versions caption {
+  color: #0d749f;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pqc-facts dd { margin: 0.3rem 0 0; font: 600 1.05rem ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+.pqc-versions { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.pqc-versions caption { padding-bottom: 0.4rem; text-align: left; }
+.pqc-versions th, .pqc-versions td { padding: 0.55rem 0.8rem 0.55rem 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.pqc-versions td:first-child { white-space: nowrap; font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+
+.pqc-section { padding-block: clamp(3rem, 6vw, 5rem); border-bottom: 1px solid var(--line); }
+.pqc-section h2 {
+  max-width: 40rem;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.8vw, 3.2rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+}
+.pqc-split { display: grid; grid-template-columns: minmax(16rem, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 6vw, 6rem); }
+.pqc-split p { margin: 0 0 1rem; color: var(--ink-700); line-height: 1.7; }
+.pqc-split a { color: #0d749f; font-weight: 700; }
+.pqc-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.pqc-cards article { padding: clamp(1.2rem, 2.5vw, 1.8rem); background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.pqc-cards h3 { margin: 0 0 0.8rem; font-family: var(--font-serif); font-size: 1.4rem; font-weight: 600; letter-spacing: -0.02em; }
+.pqc-cards ul { margin: 0; padding-left: 1.1rem; color: var(--ink-700); font-size: 0.92rem; line-height: 1.6; }
+.pqc-cards li + li { margin-top: 0.55rem; }
+.pqc-disclaimer { max-width: 60rem; margin: 2.5rem 0 0; color: var(--ink-500); font-size: 0.82rem; line-height: 1.6; }
+
+@media (max-width: 860px) {
+  .pqc-split, .pqc-cards { grid-template-columns: 1fr; }
+  .pqc-hero { padding-top: 11rem; }
+}

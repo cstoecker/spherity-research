@@ -25,6 +25,11 @@ image_acquire_license_page: "https://spherity.github.io/spherity-research/#conte
 logo_license_page: "https://spherity.github.io/spherity-research/#content-license"
 logo_copyright_notice: "© 2026 Spherity GmbH. Spherity names and logos are excluded from the site's CC BY 4.0 license."
 
+# Post-quantum TLS checker (docs/pqc-checker.md). HTTPS origin of the hosted
+# probe, without a trailing slash. While empty, the domain check is switched
+# off on the page and only the browser check runs. See pq-check/README.md.
+pq_check_endpoint: ""
+
 exclude:
   - node_modules
   - vendor

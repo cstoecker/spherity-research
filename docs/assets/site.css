@@ -1878,3 +1878,67 @@ a {
 }
 .hero-actions > .share-control {min-width:0;align-items:stretch}
 @media(max-width:379px){.hero-actions{grid-template-columns:1fr}}
+
+/* Homepage band for the PQC Checker (docs/pqc-checker.md). */
+.pqc-band {
+  background: #e9fbf5;
+  border-bottom: 1px solid var(--line);
+}
+.pqc-band-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(18rem, 0.75fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+.pqc-band h2 {
+  max-width: 40rem;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.8vw, 3.2rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+}
+.pqc-band-inner > div > p:last-child {
+  max-width: 42rem;
+  margin: 1rem 0 0;
+  color: var(--ink-700);
+  line-height: 1.7;
+}
+.pqc-band-form {
+  padding: clamp(1.2rem, 2.5vw, 1.6rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+}
+.pqc-band-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #0d749f;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pqc-band-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.pqc-band-row input {
+  flex: 1 1 11rem;
+  min-width: 0;
+  min-height: 3.2rem;
+  padding: 0.7rem 0.9rem;
+  color: var(--ink-950);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  font: 600 1rem ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+.pqc-band-row button { cursor: pointer; font-family: inherit; }
+.pqc-band-row input:focus-visible, .pqc-band-row button:focus-visible { outline: 3px solid var(--blue-600); outline-offset: 2px; }
+.pqc-band-form > a, .corridor-tool a { color: #0d749f; font-size: 0.8rem; font-weight: 800; text-decoration: none; }
+.pqc-band-form > a { display: inline-block; margin-top: 0.9rem; }
+.corridor-tool { margin: 1rem 0 0; }
+@media (max-width: 860px) {
+  .pqc-band-inner { grid-template-columns: 1fr; }
+}
