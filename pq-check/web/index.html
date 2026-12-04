@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post-quantum TLS check | Spherity Research</title>
+  <meta name="description" content="Check whether a public website negotiates post-quantum key exchange over TLS 1.3 and which older TLS versions it still accepts.">
+  <meta name="robots" content="noindex">
+  <!-- Set to the hosted probe, for example https://pq-check.example.workers.dev. Empty means same origin. -->
+  <meta name="pq-check-endpoint" content="">
+  <link rel="stylesheet" href="pq-check.css">
+</head>
+<body>
+  <main class="pq">
+    <p class="eyebrow">Spherity Research · Prototype</p>
+    <h1>Does this website use post-quantum key exchange?</h1>
+    <p class="lead">Enter a public domain. The check opens a TLS 1.3 handshake the way a current browser does, reads which key exchange the server picks, and then asks for TLS 1.2, 1.1 and 1.0.</p>
+
+    <form id="pq-form" class="pq-form" novalidate>
+      <label for="pq-host">Domain</label>
+      <div class="pq-row">
+        <input id="pq-host" name="host" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="example.org" maxlength="253" required>
+        <button type="submit" id="pq-submit">Check</button>
+      </div>
+      <p id="pq-status" class="pq-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <section id="pq-result" class="pq-result" hidden aria-labelledby="pq-verdict">
+      <p class="pq-chip" id="pq-chip"></p>
+      <h2 id="pq-verdict"></h2>
+      <p id="pq-meaning"></p>
+      <dl class="pq-facts">
+        <div><dt>Key exchange a current client gets</dt><dd id="pq-negotiated"></dd></div>
+        <div><dt>Hybrid group X25519MLKEM768</dt><dd id="pq-hybrid"></dd></div>
+      </dl>
+      <table class="pq-versions">
+        <caption>Protocol versions</caption>
+        <thead><tr><th scope="col">Version</th><th scope="col">Server answer</th><th scope="col">Note</th></tr></thead>
+        <tbody id="pq-versions"></tbody>
+      </table>
+      <p class="pq-next" id="pq-next"></p>
+    </section>
+
+    <section class="pq-cols">
+      <div>
+        <h2>What this checks</h2>
+        <ul>
+          <li>The key exchange group the server selects for a TLS 1.3 client that offers both the hybrid group and classical curves, on port 443.</li>
+          <li>Whether the server supports the hybrid group at all, if it selected a classical one.</li>
+          <li>Whether TLS 1.2, 1.1 and 1.0 are still accepted.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it cannot see</h2>
+        <ul>
+          <li>Certificates and signatures. They are classical almost everywhere, so a server that passes here is protected against recorded traffic being decrypted later, not against a forged identity.</li>
+          <li>Anything behind a content delivery network, and other protocols such as email, VPN or SSH.</li>
+          <li>How long your data must stay secret.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="pq-own">
+      <h2>Check your own browser</h2>
+      <p>This asks a Cloudflare research server which key exchange your browser just negotiated with it. The request goes from your browser directly to Cloudflare, which sees your IP address.</p>
+      <button type="button" id="pq-own-button" class="secondary">Check my browser</button>
+      <p id="pq-own-status" class="pq-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <p class="pq-small">Results are a technical indication from one handshake at one point in time. They are not an audit, a certification or a cryptanalysis assessment. No domain names or results are stored.</p>
+  </main>
+  <script src="pq-check.js" defer></script>
+</body>
+</html>
