@@ -1,6 +1,6 @@
 # A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case
 
-Carsten Stöcker, Spherity GmbH. Version 1.0, 7 December 2026. AI-assisted (see the Declarations in the paper).
+Carsten Stöcker, Spherity GmbH. Version 1.0, 8 December 2026. AI-assisted (see the Declarations in the paper).
 
 DOI: https://doi.org/10.5281/zenodo.24966780
 

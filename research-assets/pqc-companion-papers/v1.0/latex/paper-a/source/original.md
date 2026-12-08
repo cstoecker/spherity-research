@@ -2,7 +2,7 @@
 
 **Carsten Stöcker, Spherity GmbH**
 
-Version 1.0, 7 December 2026. AI-assisted (see Declarations). DOI: https://doi.org/10.5281/zenodo.24966778
+Version 1.0, 8 December 2026. AI-assisted (see Declarations). DOI: https://doi.org/10.5281/zenodo.24966778
 
 ---
 
@@ -1207,7 +1207,7 @@ Because of that interest, the proposal should be judged on requirements that any
 
 **Scope.** The paper contains no new cryptanalysis and no attack instructions. It describes capability and dependence and does not attribute intent to any state or company. Nothing in this paper is legal advice. The aim on the title page has a stated limit: the design is built to tolerate the loss of any single algorithm family at an unknown time, has not been exercised, and does not promise security against every future result.
 
-**Companion paper.** C. Stöcker, *A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case*, Spherity GmbH, Version 1.0, 7 December 2026 [@stoecker2026emergency]. DOI: https://doi.org/10.5281/zenodo.24966780.
+**Companion paper.** C. Stöcker, *A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case*, Spherity GmbH, Version 1.0, 8 December 2026 [@stoecker2026emergency]. DOI: https://doi.org/10.5281/zenodo.24966780.
 
 ## References
 
@@ -1228,7 +1228,7 @@ Numbered in order of first citation; the citation key is given in brackets. Gene
 13. Canadian Centre for Cyber Security. *Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats*. Cyber security guidance. https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats. 5 December 2026. Date modified 5 December 2026. Accessed 7 December 2026. (`cccs2026aicrypto`)
 14. European Union Agency for Cybersecurity (ENISA). *Impact of AI on Post Quantum Cryptography*. ENISA news item. https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography. 7 December 2026. Accessed 7 December 2026. (`enisa2026aipqc`)
 15. National Security Agency. *Immediate Actions to Push Toward Post-Quantum*. Cybersecurity Advisory PP-26-4956, Version 1.0. National Security Agency. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF. December 2026. Dated December 2026; announced in the NSA press release of 2 December 2026. Accessed 6 December 2026. (`nsa2026immediateactions`)
-16. Stöcker, Carsten. *A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case*. Companion paper. Version 1.0. Spherity GmbH. DOI 10.5281/zenodo.24966780. https://doi.org/10.5281/zenodo.24966780. 7 December 2026. (`stoecker2026emergency`)
+16. Stöcker, Carsten. *A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case*. Companion paper. Version 1.0. Spherity GmbH. DOI 10.5281/zenodo.24966780. https://doi.org/10.5281/zenodo.24966780. 8 December 2026. (`stoecker2026emergency`)
 17. Carter, Jesse, Latour, Jacques, Glaude, Mathieu and Bouma, Tim. *High Assurance DIDs with DNS*. Internet-Draft draft-carter-high-assurance-dids-with-dns-07 (individual submission). https://datatracker.ietf.org/doc/draft-carter-high-assurance-dids-with-dns/07/. 5 May 2025. Revision 07 of 5 May 2025 (revision 00: 21 March 2024). (`carter2025hadids`)
 18. Decentralized Identity Foundation. *Well Known DID Configuration*. DIF Editor's Draft, repository decentralized-identity/well-known-did-configuration. https://identity.foundation/well-known-did-configuration/resources/did-configuration/. 8 October 2024. Version cited 8 October 2024 (commit 17ac579); bidirectional linkage since 19 September 2019, LinkedDomains since 20 July 2020. (`dif2024wellknown`)
 19. Trust over IP Foundation. *did:webs DID Method Specification v0.9.15*. ToIP Implementors Draft. https://trustoverip.github.io/kswg-did-method-webs-specification/. 28 March 2025. Version at 28 March 2025; rules cited present since 28 July 2023 and 23 January 2024. (`toip2025didwebs`)
