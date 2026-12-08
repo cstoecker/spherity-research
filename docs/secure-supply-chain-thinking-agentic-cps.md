@@ -29,7 +29,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-11-30"
-last_modified_at: "2026-11-30"
+last_modified_at: "2026-12-08"
 research_cutoff: "2026-11-30"
 research_cutoff_label: "External sources checked to this date (final review checks; most sources accessed earlier, as dated in the references); legal facts read as of November 2026"
 lang: "en"
@@ -512,6 +512,9 @@ questions_answered:
     answer: "Each element is known in some domain. The candidate contribution is the uniform combination, in particular classes by mode of use with class integrity enforced at the slot and a fail-safe regime for contested classifications that never gates a safety function. Novelty is a search result, not a proof of absence."
 
 related_publications:
+  - title: "Gate Decisions as Runtime Authority"
+    url: "/gate-decisions-runtime-authority-agentic-cps.html"
+    context: "Paper G builds on this paper: a delivery and governance method that produces the artefacts this model describes and turns gate decisions into permits that commit points check."
   - title: "Securing the Semantic Supply Chain"
     url: "/securing-semantic-supply-chain.html"
     context: "Paper A treats meaning as a supply chain for verifiable credentials and JSON-LD; this paper relies on it for securing meaning and extends supply-chain thinking to every class."
@@ -707,6 +710,8 @@ The HO5 frame snapshot files, and texts built from them, are not redistributed, 
 <h2 id="programme">Related work in the programme</h2>
 
 This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), treats meaning as a supply chain for verifiable credentials and JSON-LD; this paper relies on it and does not repeat it. [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), deposited in parallel in a separate Zenodo record ([doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034)), treats credential-level context integrity and supplies the assessment model QEU used at commit points; Paper B in turn takes its authority and evidence classes from this paper's taxonomy (S8, S9).
+
+This paper is also the first paper of the series [Securing Agentic Cyber-Physical Systems]({{ '/securing-agentic-cyber-physical-systems.html' | relative_url }}). [Paper G, Gate Decisions as Runtime Authority]({{ '/gate-decisions-runtime-authority-agentic-cps.html' | relative_url }}), version 1.0 of 8 December 2026 ([doi:10.5281/zenodo.24979016](https://doi.org/10.5281/zenodo.24979016)), builds on it with the delivery and governance method that produces the artefacts this model describes.
 
 <h2 id="references">Selected references</h2>
 

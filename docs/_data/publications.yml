@@ -1,3 +1,35 @@
+- title: "Securing Agentic Cyber-Physical Systems"
+  publication_type: paper
+  type: Research series · Papers H and G with research articles, supplements and data
+  date_label: Paper G version 1.0 · 8 December 2026
+  date_iso: '2026-12-08'
+  description: "Two papers on AI-run robots and other agentic cyber-physical systems: one model for every supply chain (H), and gate decisions as runtime authority with crypto agility (G)."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Trusted AI
+  - Resilience
+  - Physical AI
+  filters: ai infrastructure identity
+  search: securing agentic cyber-physical systems agentic cps physical ai agentic ai ai agents ai agent security robots robotics secure supply-chain thinking supply-chain security class integrity prompt injection authority chains gate decisions as runtime authority delivery method governance crypto agility post-quantum cryptography post-quantum migration pqc cbom cryptographic bill of materials human oversight emergency stop functional safety safety functions key management key custody trust domains permits withdrawal mutation testing design science method engineering nist bsi ncsc anssi quantum-safe kryptoagilität post-quanten-kryptografie physische ki carsten stöcker carsten stoecker spherity
+  image: /assets/preview-securing-agentic-cyber-physical-systems.webp
+  image_alt: Securing Agentic Cyber-Physical Systems research series preview with the cover of the Paper G research article.
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + 2 papers + PDFs + data and tools
+  links:
+  - label: Explore the series
+    url: /securing-agentic-cyber-physical-systems.html
+    arrow: →
+  - label: Paper H
+    url: /secure-supply-chain-thinking-agentic-cps.html
+    arrow: →
+    secondary: true
+  - label: Paper G
+    url: /gate-decisions-runtime-authority-agentic-cps.html
+    arrow: →
+    secondary: true
+
 - title: "Securing Meaning in Trust Infrastructure"
   publication_type: paper
   type: Research programme · Three papers with executive briefs, research articles and supplements

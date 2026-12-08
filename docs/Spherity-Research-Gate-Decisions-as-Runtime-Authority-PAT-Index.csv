@@ -1,0 +1,439 @@
+pattern_id,name,family,chains,primitives,invariants,phases,related
+AGT-01,"Mandate issued from the organisational wallet, presented per action",AGT,C9b;C12;C2;C9a,P5;P7;P8,SC-I4;SC-I9;SC-I12;SC-I5,0;3;6;9,AGT-02;AGT-04;AGT-12;AGT-14;AIF-14;AIF-19
+AGT-02,Attenuation over complete request tuples,AGT,C9b;C6,P5,SC-I12;SC-I4,3;5;8,AGT-01;AGT-03;AGT-06;AGT-08
+AGT-03,Requester-bound derivation and audience-sealed relay,AGT,C9b;C2;C9a;C7,P5;P4;P6,SC-I12;SC-I4;SC-I9,3;5,AGT-02;AGT-05;AGT-06;AGT-19;PRV-05;PRV-08;SHR-35;IDN-28
+AGT-04,"Agent identity bound to legal person, service passport and per-action-class evaluation",AGT,C9a;C12;C8;C9b,P4;P5;P7,SC-I4;SC-I2;SC-I1,2;4;6;8,AGT-05;AIS-13;AIS-19;AIS-24
+AGT-05,"Agent card with a composition commitment, selective opening and receipt match",AGT,C9a;C8;C12;C2,P4;P2 (project);P8,SC-I14;SC-I4;SC-I3;SC-I7,3;5;7,AGT-04;AGT-08;AIS-13;AIS-24;TRU-11;IDN-33
+AGT-06,Orchestrator–worker with spawn certificates,AGT,C9a;C9b;C2,P1;P5;P7,SC-I12;SC-I5;SC-I10,3;5;7,AGT-02;AGT-07;AGT-08;AGT-09;AGT-10;AGT-11
+AGT-07,Dynamic agents from approved blueprints only,AGT,C9a;C8;C6,P1;P5,SC-I2;SC-I3;SC-I12,2;4;5,AGT-06;AGT-08;AIS-13;PRV-01;PRV-03
+AGT-08,Supply-chain vector inheritance along delegation,AGT,C9a;C8;C9b,P5;P4,SC-I3;SC-I12;SC-I4,3;5,AGT-05;AGT-06;AIS-19;AIS-26
+AGT-09,Zone-bound spawning,AGT,C9a;C9b;C10,P5;P7,SC-I6;SC-I12,1;3;5,AGT-06;AGT-10;OTX-01
+AGT-10,Agent inventory as a population root,AGT,C9a;C10,P1;P8,SC-I5;SC-I1;SC-I10,6;7,AGT-06;AGT-11;AGT-17;AIS-32
+AGT-11,Retirement record with closure dominance,AGT,C9a;C9b;C2,P8;P7;P5,SC-I10,7;9,AGT-06;AGT-10;AIS-32
+AGT-12,Deterministic kernel at the commit point,AGT,C9b;C6;C7;C11,P4;P5,SC-I9;SC-I3;SC-I13,2;4;5;7,AGT-13;AGT-14;AGT-15;AIS-26
+AGT-13,Tool gateway with pinned tool schemas and schema closure,AGT,C6;C5;C9b,P4;P5,SC-I2;SC-I14;SC-I4,4;5;8,AGT-03;AGT-12;AIS-13;PRV-07;CEI-12
+AGT-14,"Action-bound, capacity-accounted human approval",AGT,C12;C9b,P5;P4,SC-I9;SC-I4;SC-I7,3;6;7,AGT-01;AGT-12;TRU-06;PRV-25
+AGT-15,Agent request bank in the PLC,AGT,C9a;C9b;C5,P5;P4,SC-I9;SC-I12,3;5;6,AGT-12;AGT-21;OTX-04
+AGT-16,Hierarchical supervisors with scoped stop and resume,AGT,C9b;C9a;C2,P8;P5,SC-I9;SC-I5,3;7,AGT-06;AIF-18
+AGT-17,Agent incident effect ledger,AGT,C9a;C7;C3,P4;P8,SC-I1;SC-I5,7,AGT-10;OTX-34
+AGT-19,Cross-company contract-net with readiness and budget,AGT,C9a;C9b;C12;C7,P5;P4,SC-I9;SC-I14,3;5;7,AGT-03;AGT-05;AGT-21;VEH-17;RSF-17
+AGT-20,Shared memory with origin roots,AGT,C7;C9a,P2;P8,SC-I7;SC-I5;SC-I3,2;5,AIS-05;AIS-18;OTX-12
+AGT-21,"Swarm, fleet and cross-company aggregate budgets that never refuse protection",AGT,C9a;C9b;C3;C10,P5,SC-I9;SC-I12,3;5;7,AGT-19;AIF-14;AIF-21;OTX-19;SSC-19;VEH-44
+AIF-01,"Accelerator evidence as separate slots: coverage, verifier independence and debug status",AIF,C1;C10;C8;C12,P4;P7;P8,SC-I4;SC-I2;SC-I6;SC-I7,3;5;6;8,AIF-02;AIF-03;AIF-09;AIF-24;AIS-26
+AIF-02,Relay-proof composite attestation with a chassis placement map,AIF,C1;C10,P4;P7,SC-I6;SC-I7;SC-I14,3;5,AIF-01;AIF-09;DEV-28
+AIF-03,Topology and fabric-partition statement as a containment premise,AIF,C10;C1,P4;P3,SC-I2;SC-I6;SC-I3,3;5;7,AIF-09;AIF-13;AIF-14
+AIF-05,"Operator device credential over DICE identities, with RMA closure",AIF,C1;C2,P1;P5;P8,SC-I8;SC-I10,6;9,AIF-08;AIF-24;DEV-28
+AIF-06,Physical-assurance class evidenced by access windows,AIF,C1;C10;C3,P4,SC-I3;SC-I6,1;7,AIF-09;AIF-23
+AIF-08,Weight-copy ledger with attested erase and mass balance,AIF,C8;C1;C2,P1;P6;P8,SC-I10;SC-I15;SC-I1,7;9,AIF-09;AIF-12;AIF-05;DEV-28
+AIF-09,Weight-key release to an attested device set matching a containment certificate,AIF,C2;C1;C10;C8,P5;P7,SC-I6;SC-I9;SC-I3,3;5;7,AIF-01;AIF-02;AIF-03;AIF-08;AIF-11;AIF-28
+AIF-10,"Egress budget proportional to weight size, with output verification",AIF,C8;C10,P5;P4,SC-I9;SC-I12,3;7,AIF-09;AIF-13
+AIF-11,"Threshold weight access across independence classes, including tenant-held shares",AIF,C2;C12;C1,P5;P2 (split),SC-I7;SC-I4,3;7,AIF-09;AGT-14
+AIF-12,Training checkpoints as authority-stamped weight copies,AIF,C8;C9b;C2,P1;P5;P8,SC-I12;SC-I10;SC-I5,7;8,AIF-08;AIF-18;AIS-07;AIS-24
+AIF-13,Multi-plane containment context,AIF,C10;C1;C9a,P4;P7,SC-I9;SC-I6,3;5,AIF-03;AIF-10;AIF-14;AIF-18
+AIF-14,Accelerator-scoped agent job capability with an aggregate compute budget,AIF,C9b;C9a;C10;C11,P5;P7,SC-I12;SC-I9;SC-I15,3;5;7,AGT-01;AGT-06;AGT-21;AIF-03;AIF-27;AIF-29
+AIF-18,Cluster-level stop at the NIC/DPU with coverage receipts,AIF,C10;C1;C9b,P8;P5,SC-I9;SC-I5,7,AGT-16;AIF-12;AIF-13;AIF-21
+AIF-19,Tenant admission to a shared AI facility by legal-person credential,AIF,C12;C9b;C10,P5;P7,SC-I4;SC-I5,0;6,AGT-01;IDN-07;IDN-31
+AIF-21,"Training-job power envelope, ramped stop and flexibility requests",AIF,C10;C3;C9b,P5;P8,SC-I9,1;3;7,AIF-18;AGT-21;OTX-10
+AIF-23,Facility OT state as an admission and custody input,AIF,C10;C3;C7,P4,SC-I9;SC-I6,1;5;7,AIF-06;AIF-21;OTX-06
+AIF-24,"Accelerator onboarding against HBOM, firmware review and mirrored reference values, with a server passport",AIF,C1;C4;C3,P4;P7;P1;P8,SC-I1;SC-I3;SC-I14;SC-I10,4;7;9,AIF-01;AIF-05;AIF-08;AIF-25;SSC-28;IDN-03
+AIF-25,"Owner co-signature for accelerator firmware, gated by the change gate and rollout budget",AIF,C4;C1;C9b,P5,SC-I4;SC-I8,8,AIF-24;SSC-19
+AIF-27,Compute-provenance credential for training runs,AIF,C8;C10;C7;C3,P2 (compose;project);P4,SC-I3;SC-I1;SC-I15,4;7;9,AIS-07;AIF-14;AIF-28;AIF-29
+AIF-28,Graded location evidence and placement lease,AIF,C10;C1;C11,P4;P5,SC-I6;SC-I8,3;7,AIF-09;AIF-29;DEV-28
+AIF-29,Compute licence as a leased mandate,AIF,C9b;C11;C1,P5;P8,SC-I12;SC-I8,3;7,AIF-14;AIF-28
+AIF-31,Accelerator-bound decision receipts,AIF,C1;C8;C9a,P4,SC-I1;SC-I14,5;7,AIF-01;AIF-09;AIS-26;DEV-28
+AIS-01,Dataset release as one closure,AIS,C7;C6;C11,P1;P2 (compose);P5,SC-I1;SC-I2;SC-I3;SC-I14,2;4;8,AIS-02;AIS-03;AIS-04;AIS-07;DAT-17
+AIS-02,Training-data rights ledger,AIS,C7;C11,P4;P8,SC-I1;SC-I5,1;4;7,AIS-01;AIS-06;AIS-23
+AIS-03,Labelling as an attributed derivation hop,AIS,C7;C12;C8,P2 (derive);P4,SC-I3;SC-I7,4;5,AIS-01;AIS-06
+AIS-04,"Contamination and poison screening as bounded negative claims, with leak leases",AIS,C7;C8,P4;P8,SC-I1;SC-I5,4;7;8,AIS-01;AIS-19
+AIS-05,Teacher lineage for generated data and a re-ingestion firewall,AIS,C7;C8,P2 (derive);P4,SC-I3;SC-I7;SC-I5,4;5,AIS-10;AIS-30;AGT-20;OTX-12;PRV-20
+AIS-06,Data withdrawal reaching trained models through row lineage,AIS,C7;C8,P8,SC-I5;SC-I2,4;7;8,AIS-02;AIS-32;AIS-33;DAT-17;DAT-24;STS-04
+AIS-07,Training-run attestation,AIS,C8;C7;C10;C1,P1;P2;P4,SC-I1;SC-I2,4;5,AIS-01;AIS-08;AIS-23;AIF-12;AIF-27
+AIS-08,Typed derivation hops with a transfer table and differential certificates,AIS,C8;C11,P2 (derive;compose;translate),SC-I3;SC-I2,4;5;8,AIS-09;AIS-10;AIS-13;AIS-15
+AIS-09,Adapter composition as the evaluated unit,AIS,C8,P2 (compose),SC-I3;SC-I2,4;5,AIS-08;AIS-13
+AIS-10,"Defeater inheritance along derivation edges, and inferred lineage",AIS,C8,P8;P4,SC-I5;SC-I11,5;7,AIS-08;AIS-20;AIS-32
+AIS-11,Cross-company federated learning with attested robust aggregation,AIS,C8;C7;C12,P2 (compose);P4,SC-I3;SC-I7;SC-I1,3;5,AIS-07;SHR-24
+AIS-13,"Model composition closure (MCC) with typed, partially matching leaves",AIS,C8;C6;C5;C7,P2 (compose);P7;P4,SC-I2;SC-I4;SC-I14;SC-I3,2;4;8,AIS-14;AIS-19;AIS-26;AGT-04;PRV-01;PRV-24
+AIS-14,Chat templates and tokenizers as executable meaning releases,AIS,C6;C8,P5;P7,SC-I2;SC-I14,4;5,AIS-13;AIS-15
+AIS-15,Safe serialisation and format-conversion equivalence,AIS,C8;C5,P2 (translate);P4,SC-I3;SC-I2,4;5,AIS-08;AIS-14;AIS-23
+AIS-18,"Retrieval leaf: permission-aware retrieval, mixed-input summaries and embedding generations",AIS,C7;C6;C8,P2 (derive;project);P8,SC-I3;SC-I2;SC-I5,2;5,AIS-13;AGT-20;PRV-12;PRV-13
+AIS-19,TEVV credential chain,AIS,C8;C7;C12,P4,SC-I4;SC-I7;SC-I3,4;5;7,AIS-04;AIS-13;AIS-20;AGT-04;PRV-22
+AIS-20,Red-team findings as defeaters with committed reproduction and replay discharge,AIS,C8;C7,P4;P8,SC-I4;SC-I5,4;7,AIS-10;AIS-19
+AIS-21,Capability-evaluation thresholds as status,AIS,C8;C11,P4;P8,SC-I5,7;8,AIS-19;AIS-23
+AIS-23,Release credential with four separate slots and a status entry,AIS,C8;C2;C12;C11,P5;P4;P8,SC-I4;SC-I5;SC-I14,4;6;9,AIS-07;AIS-24;AIS-32
+AIS-24,"Registry alias moves as commit actions, with resolution receipts",AIS,C8;C9b,P5;P7,SC-I9;SC-I14;SC-I4,5;6;8,AIS-23;AIS-25;AGT-04;AGT-05
+AIS-25,"Shadow and challenger models without an effect path, and promotion credentials",AIS,C8;C7;C9b,P4;P5,SC-I9;SC-I7,7;8,AIS-24;RSF-17
+AIS-26,Serving admission against the loaded composition,AIS,C8;C1;C10,P7;P4,SC-I2;SC-I4;SC-I6,3;5;7,AIS-13;AIS-27;AIF-01;AIF-31
+AIS-27,Edge model distribution bound to device configuration,AIS,C8;C3;C5,P7;P6,SC-I6;SC-I2,4;8,AIS-19;AIS-26;SSC-19
+AIS-29,Deployer modification envelope and role-transition record,AIS,C8;C12;C11,P6 (legal role);P2,SC-I4;SC-I3,1;8,AIS-08;AIS-13
+AIS-30,"Content credentials bound to the composition, and content–action cross-binding",AIS,C8;C7;C9b,P4,SC-I4;SC-I3,3;5,AIS-05;AGT-12
+AIS-32,Recall credential with derivation-graph and deployment propagation,AIS,C8;C9a,P8,SC-I5;SC-I10;SC-I11,7;9,AIS-10;AIS-33;AGT-10;AGT-11;OTX-34
+AIS-33,"Rollback to a last-good composition, and retraining closure",AIS,C8,P8;P2;P5,SC-I5;SC-I10,8;9,AIS-06;AIS-32;PRV-01
+CCX-01,TEE trust closure: the platform's own supply chain as a pinned and leased closure,CCX,C1;C4;C5;C7;C10;C12,P1;P5;P7;P8,SC-I1;SC-I2;SC-I8;SC-I13,2;3;4;7;8,CCX-05;CCX-09;AIF-24;OTX-21;CRY-02
+CCX-02,Execution-assurance element on hop records and claims,CCX,C7;C8;C10,P2;P4,SC-I2;SC-I3;SC-I4,2;3;5,CCX-06;CCX-10;CCX-19;AIS-07;DAT-19
+CCX-03,"Attestation results as credentials from recognised, independence-classed verifiers",CCX,C7;C10;C12,P4;P5,SC-I4;SC-I7;SC-I13,0;3;5;7,AIF-01;CCX-05;TRU-07;TRU-18
+CCX-04,"Session-, key-, audience- and operator-bound evidence",CCX,C7;C2;C10,P4;P7,SC-I6;SC-I14,3;5,AIF-02;AIF-05;AIF-28;CCX-13
+CCX-05,Reference-value and endorsement supply chain with transparency and mirrors,CCX,C7;C4;C10,P1;P5;P8,SC-I1;SC-I5;SC-I14,3;4;7;8,AIF-24;IDN-14;SSC-01;CCX-01
+CCX-06,TCB-status propagation to attestation-dependent claims and decisions,CCX,C1;C4;C7,P8;P4 (rely),SC-I3;SC-I5;SC-I11,2;3;7;8,STS-03;STS-04;CCX-07;AGT-06
+CCX-07,Archived attestation bundle with collateral version and two-time appraisal,CCX,C7;C2;C10,P4 (timestamp and renew),SC-I8;SC-I10;SC-I13,3;7;9,DAT-27;CCX-06;SHR-23
+CCX-08,"Key broker in the data owner's trust domain with a released, status-bearing release policy",CCX,C2;C10;C12,P5;P8,SC-I4;SC-I9;SC-I12,0;3;5;7,AIF-09;AIF-11;SHR-14;CCX-19
+CCX-09,Guest policy as a released and measured artefact,CCX,C5;C10,P5;P7,SC-I2;SC-I4,3;4;5;8,CCX-01;AIF-13;OTX-21
+CCX-10,Sealed processing receipt for confidential compute-to-data,CCX,C7;C5;C11,P2;P4,SC-I1;SC-I3;SC-I9,3;5;7,SHR-24;SHR-25;SHR-29;CCX-11
+CCX-11,Attested private derivation over withheld evidence-graph parts,CCX,C7;C6,P2 (derive),SC-I1;SC-I3,3;5;9,SHR-10;SHR-26;CCX-10
+CCX-12,"Commit point in its own TEE, separated from the agent's TCB, with attested receipt chains",CCX,C9a;C10;C11,P7;P4,SC-I7;SC-I9,3;5;6,AGT-12;AIF-31;CCX-06
+CCX-13,Attestation-gated tool and MCP-server admission,CCX,C5;C6;C9a;C10,P4;P5;P7,SC-I4;SC-I6;SC-I9,3;5;7,AGT-13;PRV-07;PRV-08;CCX-04
+CCX-14,Confidential inference and retrieval with client-verified serving releases,CCX,C8;C7;C10;C9a,P4;P7;P2 (project),SC-I3;SC-I9;SC-I14,3;5;7,AIS-18;AIS-26;AIF-31;PRV-12;PRV-19
+CCX-16,Trusted device-assignment evidence in the composite (TDISP state and I/O boundary),CCX,C1;C4;C10,P7;P4,SC-I2;SC-I6,3;5;8,AIF-03;AIF-13;CCX-02
+CCX-17,"Edge TEE profile: authority plane inside, control loop outside",CCX,C1;C5;C10,P7;P5,SC-I5;SC-I9,1;3;6;7,CEI-02;CEI-03;OTX-01;STS-06
+CCX-18,Attestation outcomes on physical assets: protection never gated,CCX,C10;C2;C3,P8;P5,SC-I5;SC-I9,1;5;7,OTX-10;STS-06;AGT-21;CCX-17
+CCX-19,Attested data-space connector with execution-assurance terms that meet through derivations,CCX,C7;C11;C2;C12,P5;P6;P2,SC-I4;SC-I9;SC-I12,0;3;5;7,SHR-32;SHR-33;CCX-08;CCX-10
+CCX-20,TEE attack-class register with slot caps,CCX,C1;C7;C11,P4;P8,SC-I3;SC-I5;SC-I7,1;3;7,AIF-06;STS-03;TRU-03;TRU-04
+CCX-21,Sovereignty control-point declaration for confidential computing,CCX,C10;C12;C11;C1,P4,SC-I7;SC-I13,0;3;7,IDN-31;IDN-33;CCX-03;CCX-08
+CEI-01,Advisory proposals across the edge–cloud split,CEI,C9b;C7;C10,P4;P5,SC-I2;SC-I9;SC-I12,2;3;5;7,OTX-04;CEI-02;CEI-03;AGT-15;DEV-11
+CEI-02,Edge workload lease with a declared degraded profile,CEI,C5;C10;C2;C1,P5;P7;P8,SC-I5;SC-I9;SC-I10,3;5;6;7,OTX-23;CEI-03;STS-03;SSC-09
+CEI-03,"Island mode, local autonomy and re-join reconciliation",CEI,C9b;C10;C2;C7,P4;P5;P8,SC-I5;SC-I9;SC-I13,3;5;7,OTX-10;OTX-31;OTX-32;CEI-04;TEL-25
+CEI-04,"Evidence windows with bidirectional store-and-forward: chained windows up, expiring commands down",CEI,C7;C9b;C10t,P1;P3;P5,SC-I1;SC-I9,3;4;5;7,CEI-03;CEI-08;OTX-03;SHR-03;DEV-03;DEV-30;TEL-01;DAT-08
+CEI-07,OPC UA sessions bound to mandate tuples,CEI,C9b;C2;C10,P5;P8,SC-I4;SC-I12,3;5;6,CEI-12;OTX-14;DAT-14
+CEI-08,"Publisher attribution over OPC UA PubSub and Sparkplug, with birth-bound metric aliases",CEI,C7;C6;C2,P1;P4,SC-I1;SC-I2;SC-I14,2;3;5,CEI-04;CEI-09;CEI-14;OTX-03;DAT-08;DAT-10;DAT-15
+CEI-09,OPC UA FX controller-to-controller links in the configuration root,CEI,C5;C7;C2,P7;P4,SC-I2;SC-I7,4;6;8,CEI-08;TEL-25;OTX-01
+CEI-10,Authority-bearing ERP→MES job orders with exactly-once commit,CEI,C9b;C6;C5,P5;P8,SC-I4;SC-I5;SC-I9,3;5,CEI-11;AGT-12;DAT-13
+CEI-11,Durable workflows that re-admit every step,CEI,C9b;C5,P5,SC-I5;SC-I9,3;5,CEI-10;OTX-26
+CEI-12,OT agent gateway with argument-level authority,CEI,C9a;C9b;C6;C10,P5,SC-I4;SC-I9;SC-I12,3;5;7,CEI-07;OTX-03;OTX-04;AGT-13
+CEI-14,Declared intermediaries with per-claim caps,CEI,C10;C7;C6;C2,P4;P5,SC-I3;SC-I6;SC-I13,0;3,OTX-03;OTX-06;CEI-08;TEL-29
+CPB-01,Binding profile per product group,CPB,C3;C1;C6;C11,P1;P4;P7,SC-I1;SC-I6;SC-I11,2;5;7,IDN-11;IDN-12;DAT-02;CPB-04
+CPB-02,Namespace control at registration,CPB,C12;C3;C11,P5;P4,SC-I1;SC-I12,0;3;7,IDN-01;IDN-03;TRU-15;CPB-10
+CPB-03,Unpredictable serials and a batch-committed serial set with a spent set,CPB,C3;C7,P1;P4;P8,SC-I1;SC-I11;SC-I15,3;5;7,CPB-08;CPB-16;DEV-28
+CPB-04,Carrier security profile above EN 18220,CPB,C3;C1;C2,P1;P7,SC-I6;SC-I7;SC-I8,3;4;7,IDN-12;IDN-14;CPB-01;CPB-10
+CPB-06,Feature enrolment and phone-reader capture with a challenge,CPB,C3;C7;C1,P4,SC-I3;SC-I7,4;5;7,DEV-26;DEV-27;CPB-08
+CPB-07,Assembly fingerprint measured by the device,CPB,C1;C3;C7,P4;P7,SC-I3;SC-I6,4;6;7,IDN-13;IDN-14;DEV-01;CPB-12
+CPB-08,Closed authenticity verdict set,CPB,C7;C3,P4;P8,SC-I4;SC-I5,2;5;7,IDN-12;DEV-27;CPB-06;CPB-09
+CPB-09,Verification events without global tracking,CPB,C7;C12,P4,SC-I7;SC-I14,3;7,DEV-28;IDN-12;TRU-11
+CPB-10,Registry-anchored resolution against quishing and redirection,CPB,C10;C3;C12,P4,SC-I1;SC-I14,5;7,CPB-02;CPB-04;IDN-12
+CPB-11,Custody events with binding re-proof at crossings,CPB,C3;C7;C12,P6;P4,SC-I5;SC-I6,3;7,DEV-29;DAT-19;IDN-24;CPB-14
+CPB-12,Repair-neutral part re-binding with origin grade and theft receipt,CPB,C3;C12;C11,P7;P4,SC-I4;SC-I6,7;8,OTX-29;SSC-20;DEV-01;CPB-14
+CPB-13,"Carrier succession at remanufacture, repurposing and split",CPB,C3;C12;C11,P2;P5;P7;P8,SC-I1;SC-I14;SC-I15,7;9,IDN-01;IDN-24;CPB-08;CPB-16
+CPB-14,Theft status consulted at commit points only,CPB,C3;C12,P8;P6;P7,SC-I5;SC-I9,3;7,IDN-24;TRU-03;CPB-11;CPB-12
+CPB-15,Taggant assay checked against conservation,CPB,C3;C7;C7m,P4;P2,SC-I3;SC-I6;SC-I15,4;7,DEV-04;DEV-27;RSF-15
+CPB-16,Retirement register that outlives the passport,CPB,C3;C2;C10,P8,SC-I10;SC-I14,7;9,DEV-28;OTX-29;TRU-11;CPB-13
+CRY-01,"Three-authority module update admission (vendor, owner, certifier)",CRY,C1;C2;C12;C11,P5;P7;P4,SC-I4;SC-I7;SC-I9,3;8,CRY-02;CRY-06;SSC-09;TRU-07;TRU-09;AIF-25
+CRY-02,"Certification-continuity value carried in signatures, with a patch-in-parallel lease",CRY,C1;C2;C11,P4;P8,SC-I3;SC-I4;SC-I5;SC-I8;SC-I13,3;7,CRY-01;CRY-05;CRY-07;IDN-18;STS-03
+CRY-04,Certified and PQC-bearing firmware lines as separate hybrid legs,CRY,C1;C2,P2;P4,SC-I3;SC-I4;SC-I8,3,CRY-02;CRY-22;SSC-29
+CRY-05,Signing-time qualified status bound to remote-QSCD configuration,CRY,C1;C2;C11;C12,P4,SC-I3;SC-I4,3;7,CRY-01;CRY-02;IDN-09
+CRY-06,Tenant acceptance of provider-driven cloud-HSM updates,CRY,C1;C10;C2,P7;P4,SC-I4;SC-I9,3;7,CRY-01;CRY-10;CEI-02
+CRY-07,WSCD/WSCA change visible in the wallet unit attestation,CRY,C1;C2;C12,P4;P7,SC-I3;SC-I5,3;7,CRY-02;CRY-09;IDN-07
+CRY-08,Two update authorities in eUICCs,CRY,C1;C2;C12,P5;P7,SC-I4;SC-I1,1;3,CRY-16;TEL-19
+CRY-09,Key taint by birth implementation,CRY,C2;C1,P1;P8;P4,SC-I1;SC-I5;SC-I11,3;7,CRY-10;DEV-30;DEV-33;SSC-32
+CRY-10,Level-monotone key migration with attested birth and destruction closure,CRY,C2;C1,P6;P1;P8,SC-I3;SC-I10;SC-I8,8;9,CRY-06;CRY-09;SSC-31;DEV-30
+CRY-15,Update-root revocation-capacity accounting,CRY,C1;C2,P4;P8,SC-I8;SC-I10,3;7,SSC-15;SSC-28;SSC-30;SSC-32;AIF-05
+CRY-16,Symmetric-first PQ re-anchoring of secure-element fleets,CRY,C1;C2,P5;P8;P1,SC-I8;SC-I1,3;8,CRY-08;SSC-30;TEL-19
+CRY-17,Crypto-agility through a certified crypto service provider applet,CRY,C1;C2,P7;P2,SC-I2;SC-I7,3,CRY-16;SSC-28
+CRY-18,TPM attestation-key migration to post-quantum,CRY,C1;C2,P1;P4,SC-I3;SC-I8,8,CRY-19;SSC-28;OTX-14
+CRY-19,Dual-bank challenge for devices without hybrid negotiation,CRY,C1;C2,P4,SC-I3;SC-I14,5;7,CRY-04;CRY-18;SSC-29;AIF-01
+CRY-20,Threshold committee rotation without reconstruction,CRY,C2;C1;C12,P6;P2;P8,SC-I7;SC-I14,8,CRY-21;CRY-22;DEV-33;TRU-08
+CRY-21,Rolling library update bound for threshold nodes,CRY,C2;C5,P7,SC-I7,7;8,CRY-20;TRU-07;TRU-08
+CRY-22,"Post-quantum migration of threshold custody as re-key, with an interim PQ leg",CRY,C2;C12;C10t,P1;P4;P5;P8,SC-I7;SC-I8;SC-I12,3;8,CRY-04;CRY-20;SSC-29;STS-19;TRU-08
+DAT-01,Evidence-graded twin class,DAT,C7;C3;C6;C10t,P1;P2 (compose);P3;P4;P7,SC-I1;SC-I3;SC-I6;SC-I7;SC-I9,2;5;7;8,DAT-02;DAT-04;DAT-09;OTX-04;STS-03
+DAT-02,Seven-subject digital thread with hold-on-break,DAT,C3;C5;C8;C9a;C9b;C12,P5;P7;P8,SC-I1;SC-I5;SC-I6;SC-I11,2;6;7;9,DAT-01;DAT-25;DAT-30;IDN-11;IDN-14;STS-04
+DAT-04,Twin write-back with expected-observation closure,DAT,C7;C3;C9a,P4;P7,SC-I6;SC-I9,3;5;7,DAT-01;DAT-25;OTX-04;OTX-10
+DAT-05,Simulation output as counterfactual evidence,DAT,C7;C8,P1;P4,SC-I3;SC-I4,2;5,DAT-07;DAT-08;OTX-24;RSF-13
+DAT-07,Sim-to-real and demonstration gate,DAT,C7;C8;C12,P2;P4;P5,SC-I3;SC-I4,4;5;6,DAT-05;DAT-08;AIS-25;RSF-19
+DAT-08,Origin type and provenance kind that cannot be laundered,DAT,C7;C8,P1;P2,SC-I1;SC-I3;SC-I7,2;5,DAT-05;CEI-08;AIS-01;AIS-05;TRU-18
+DAT-09,"Asset Administration Shell: signed objects, bound elements, attested asset binding",DAT,C7;C3;C6;C12,P4;P7,SC-I1;SC-I3;SC-I6,3;5,DAT-01;DAT-02;DEV-01;SHR-01
+DAT-10,Unified Namespace topic tree as a meaning release,DAT,C6;C7,P1;P2 (translate),SC-I2;SC-I14,2;8,DAT-13;DAT-15;CEI-08
+DAT-12,Lossy reduction as a declared transformation,DAT,C7;C7m,P2 (derive),SC-I2;SC-I3,3;5,DAT-15;DAT-19;SHR-03;CEI-04
+DAT-13,ISA-95 hierarchy as scope vocabulary,DAT,C6;C9b,P2 (translate);P5,SC-I12;SC-I5,2;8,DAT-10;AGT-02
+DAT-14,OPC UA typed observations,DAT,C7;C6,P1;P2 (translate),SC-I2;SC-I3,2;5,DAT-30;CEI-07;CEI-09
+DAT-15,Sealed stream segments with schema closure and compaction receipts,DAT,C7;C6;C10,P1;P3;P8,SC-I1;SC-I2;SC-I14,3;5;7,DAT-10;DAT-12;DAT-16;SHR-03;CEI-04;CEI-14
+DAT-16,Projections and CDC replicas carry their source position,DAT,C7;C10,P2 (derive),SC-I5;SC-I9,3;5;7,DAT-15;STS-05
+DAT-17,Snapshot-pinned lake premises with retention lease and erasure supersession,DAT,C7;C10;C11,P1;P2;P8,SC-I1;SC-I8;SC-I10;SC-I14,3;9,DAT-27;SHR-20;AIS-06
+DAT-19,Lineage events as hop credentials,DAT,C7;C5;C12,P2,SC-I1;SC-I3,4;5,DAT-12;DAT-20
+DAT-20,Data contract and data product as an owned meaning release,DAT,C6;C7;C12,P1;P5;P8,SC-I4;SC-I14,2;8,DAT-19;DAT-22;SHR-38
+DAT-21,Vended storage tokens issued from custody,DAT,C2;C9b;C10,P5,SC-I9;SC-I12,3;7,SHR-14;STS-08
+DAT-22,Verified queries and semantic layers as signed derivations,DAT,C6;C7;C12,P2;P4,SC-I3;SC-I4,4;5,DAT-20;SHR-10;PRV-16
+DAT-24,Bitemporal point-in-time features,DAT,C7;C8;C10t,P2,SC-I2;SC-I3,4;5,DAT-17;AIS-01;AIS-06
+DAT-25,Gate credentials consumed at runtime,DAT,C7;C11;C12,P4;P5;P8,SC-I4;SC-I5;SC-I9,0;1;2;3;4;5;6;7;8;9,DAT-02;DAT-26;OTX-10;OTX-24;STS-08
+DAT-26,Runtime assurance case with cross-company defeaters,DAT,C7;C3;C12,P4;P8,SC-I5;SC-I11,4;5;7,DAT-25;RSF-17;RSF-25;TRU-03
+DAT-27,Long-term verification context,DAT,C7;C2;C6;C11,P4 (renew),SC-I8;SC-I10;SC-I13,9,DAT-17;SHR-23;STS-19
+DAT-29,Property-graph evidence through a released LPG→RDF view,DAT,C7;C6;C10,P2 (translate);P4;P5,SC-I2;SC-I3;SC-I5,2;3;5;8,DAT-10;DAT-14;DAT-20;DAT-30;PRV-27;SHR-01
+DAT-30,"Entity resolution by equivalence assertions, with a budget and review queue",DAT,C7;C6;C12,P2 (compose);P4;P5,SC-I3;SC-I4;SC-I5;SC-I14,2;5;7,DAT-14;DAT-29;IDN-07;PRV-20;SSC-21;TRU-17
+DEV-01,Device-born key and attested identity binding,DEV,C1;C2;C3;C12,P1;P7;P4,SC-I1;SC-I6;SC-I11,3;4;6;8,DEV-03;DEV-19;DEV-24;VEH-05;IDN-14
+DEV-02,Claim-type signing templates in the edge wallet,DEV,C2;C7;C9b,P4;P5,SC-I4;SC-I3,3;4,DEV-03;DEV-04;VEH-04;AGT-04
+DEV-03,Grading by signing position with nested object signatures,DEV,C7;C2;C1,P4;P2,SC-I3;SC-I1;SC-I6,2;3;5,DEV-01;CEI-04;VEH-02;VEH-08;RSF-06
+DEV-04,Calibration status and parameter set enforced at capture,DEV,C7m;C7;C3,P4;P8,SC-I3;SC-I5,4;7;8,DEV-07;VEH-09;SHR-03;DEV-16
+DEV-05,Injection-aware sensing with challenge-coded probes,DEV,C7;C3;C1,P1;P4,SC-I7;SC-I3,1;3;5,DEV-08;DEV-09;DEV-30;VEH-08;VEH-12;RSF-24
+DEV-07,"Sector-PKI observations: legal metrology, recording OBUs and coexistence with business wallets",DEV,C7m;C2;C11;C12,P1;P4,SC-I3;SC-I1,0;3;7,VEH-10;VEH-31;TRU-19;IDN-07
+DEV-08,Capture time and position with stated uncertainty,DEV,C10t;C7,P1;P4,SC-I7;SC-I3,3;5;7,DEV-05;VEH-10;TEL-24;TEL-25
+DEV-09,Sensor fusion as a declared derivation,DEV,C7;C8,P2,SC-I3;SC-I7,2;5,DEV-05;VEH-08;VEH-12;RSF-05;OTX-12
+DEV-11,"Mandate to local capability, verified at the actuator",DEV,C9b;C2;C1,P5;P7,SC-I9;SC-I12,3;6;7,DEV-12;DEV-14;VEH-13;AGT-02
+DEV-12,Safety limits held in the drive,DEV,C4;C5;C9b,P2;P7,SC-I9;SC-I12,4;6;8,DEV-11;RSF-09;VEH-13
+DEV-13,Interlocks dominate commands,DEV,C9b;C11,P5,SC-I9;SC-I12,1;3;6,RSF-10;OTX-10
+DEV-14,Commanded-versus-achieved feedback signed by the actuator,DEV,C7;C1,P1;P4,SC-I3;SC-I5,4;6;7,DEV-11;VEH-09;VEH-13;RSF-17
+DEV-15,Absolute setpoints with single-use permits,DEV,C9b;C2,P5,SC-I9;SC-I14,3;5,DEV-11;CEI-10
+DEV-16,Safety bus over a secured transport,DEV,C10;C5;C1,P7;P4,SC-I6;SC-I9,3;6;8,DEV-17;OTX-01
+DEV-17,Declared physical default per actuator,DEV,C3;C11,P4,SC-I9,1;4;6,DEV-16;RSF-11;VEH-14;OTX-10
+DEV-19,Ownership voucher closed by a legal-person mandate,DEV,C2;C12;C9b;C3,P6;P7;P5,SC-I6;SC-I4,6;9,DEV-01;IDN-07;IDN-14
+DEV-20,Constrained-device update state with credential-gated rollback,DEV,C4;C5;C1,P2;P7;P8,SC-I2;SC-I14,4;8,SSC-07;SSC-08;SSC-15;VEH-05;SSC-08;DEV-20
+DEV-22,Support-horizon lease in device custody,DEV,C2;C4;C11,P5;P8,SC-I8;SC-I10,3;9,STS-07;SSC-26;SSC-27
+DEV-24,"Weak PUF as the DICE root, with authenticated helper data and PQ seeds",DEV,C1;C2,P1,SC-I8;SC-I1,3;4,DEV-01;DEV-28;CRY-09
+DEV-26,Two-factor carrier binding: secure tag plus extrinsic fingerprint,DEV,C3;C1;C7,P7;P4,SC-I6,4;7,DEV-27;DEV-28;IDN-12;IDN-13
+DEV-27,"PUF evidence in graphs: protected forms only, CRP accounting, level normally E",DEV,C1;C3;C7,P4;P2,SC-I3;SC-I4,2;3;5,DEV-24;DEV-26;DEV-28;SHR-01;RSF-15
+DEV-28,Non-rotatable PUF roots: DICE-layer rotation and clone detection,DEV,C1;C2,P8;P1,SC-I8;SC-I14,3;7;9,DEV-24;DEV-26;SSC-32;STS-17
+DEV-29,Fingerprint at the collection point with custody continuity,DEV,C3;C7;C12,P6;P4,SC-I6,4;7,DEV-27;DAT-08
+DEV-30,Key-birth record with an entropy witness; RNG class as a level dimension,DEV,C1;C2,P1,SC-I3;SC-I1,3;4;7,CEI-04;DEV-33;VEH-04;CRY-09
+DEV-31,Beacon-committed selection for audits and canaries,DEV,C7;C2,P4,SC-I14,5;7,DEV-30;STS-13;AGT-14
+DEV-33,Hedged signing and nonce hygiene in custody,DEV,C2;C1,P1,SC-I3;SC-I8,3;4;7,DEV-30;CRY-20;TRU-08
+IDN-01,Economic-operator role chain with role-switch events,IDN,C12;C9b;C11;C3,P5;P6;P2,SC-I4;SC-I12;SC-I1,0;8,IDN-03;IDN-04;IDN-18
+IDN-03,Registry-anchored product-responsibility credential,IDN,C12;C3;C9b,P5;P4,SC-I4;SC-I3,0;3,IDN-01;IDN-04;IDN-18;TRU-19
+IDN-04,Evidence-issuance mandate with requirement scope and role segregation,IDN,C9b;C12;C11,P5,SC-I12;SC-I4,3;6,IDN-03;IDN-05;IDN-09;AGT-01;AGT-02
+IDN-05,Claim-origin labelling for automated issuers and AI-drafted meaning,IDN,C9a;C9b;C7;C6;C8,P4;P5,SC-I3;SC-I4,4;7,IDN-04;IDN-29;PRV-01;PRV-20
+IDN-06,Role-first attribution for device and maintenance data,IDN,C12;C7,P4;P2,SC-I3,2,IDN-21;SHR-06;SHR-18
+IDN-07,Business-wallet presentation for onboarding and registry actions,IDN,C12;C9b;C2,P4;P5,SC-I3;SC-I5,0;6,IDN-08;IDN-09;DAT-30;TRU-14;TRU-17;AIF-19
+IDN-08,Holder-pushed change notices from the wallet's presentation log,IDN,C12;C2,P8;P4,SC-I5,7,IDN-07;TRU-03;TRU-15
+IDN-09,"Representation-bound signing, including tender bids",IDN,C12;C9b;C2;C11,P4;P5,SC-I3;SC-I4,0;3,IDN-04;IDN-07;CRY-05;TRU-16
+IDN-11,Statutory-granularity anchor with linked cyber subjects,IDN,C3;C4;C11,P3;P4,SC-I11;SC-I1,2,IDN-14;IDN-19;DAT-02;SSC-33
+IDN-12,Carrier binding ladder with named residuals,IDN,C3;C1,P7;P4,SC-I6;SC-I3,2;3,IDN-13;IDN-14;DEV-26
+IDN-13,Device-assisted carrier resolution receipt,IDN,C3;C1,P4;P7,SC-I6,3;5,IDN-12;IDN-14
+IDN-14,Two-sided IDevID ↔ passport item binding with shipped reference values,IDN,C1;C3;C2;C4;C5,P7;P4,SC-I1;SC-I3;SC-I6;SC-I14,3;4;6,IDN-13;IDN-24;SSC-09;SSC-13;SSC-16;OTX-14;OTX-16
+IDN-15,"Declared, observed and configured state with a mismatch credential",IDN,C7;C4;C12,P4;P8,SC-I3;SC-I5,7,IDN-23;SSC-11;SSC-20;OTX-16
+IDN-16,Remote-service passport bound to its operating legal person,IDN,C10;C12;C11,P4;P6,SC-I6;SC-I4,2;8,IDN-19;IDN-31;OTX-07
+IDN-17,Supplier root-of-trust evidence with manufacturer stance,IDN,C1;C3;C12,P4;P3,SC-I3;SC-I7,4;7,CRY-02;SSC-02;SSC-32
+IDN-18,"Release-scoped, status-bearing certificates and a claim-type recognition matrix",IDN,C11;C12;C4,P4;P5;P8,SC-I4;SC-I5;SC-I11,0;3,IDN-01;IDN-03;SSC-34;CRY-02;STS-20
+IDN-19,Regulatory-scope node and cross-regime fact reuse,IDN,C11;C3,P4,SC-I3;SC-I4,1,IDN-11;IDN-16;SSC-34
+IDN-21,Purpose-typed evidence views,IDN,C7;C11;C12,P2 (project),SC-I4,2;3,IDN-06;IDN-28;SSC-33;SHR-04;SHR-36
+IDN-23,Affected-population package from the identity graph,IDN,C12;C3;C11,P4,SC-I5;SC-I3,7,IDN-15;SSC-21;SSC-24;SHR-36
+IDN-24,Ownership-transfer handshake with reset attestation and revocation ordering,IDN,C12;C1;C2,P6;P8;P7;P1,SC-I6;SC-I10,9,IDN-14;DEV-19;AIF-05;OTX-29;SHR-36
+IDN-28,Authority agent with role credential and case-bound purpose,IDN,C9a;C9b;C12,P5,SC-I12,6,IDN-21;AGT-03;PRV-25
+IDN-29,Fleet completeness checks pinned to a released requirement,IDN,C6;C11;C3,P4,SC-I2;SC-I3,7,IDN-05;SSC-34;PRV-18
+IDN-31,Jurisdiction-annotated dependency bill with a weakest-link sovereignty posture,IDN,C10;C11;C12;C2,P4;P8,SC-I3;SC-I4;SC-I7,0;1;3;7,IDN-16;IDN-33;TRU-08;AIF-06;AIF-19;STS-03
+IDN-33,Decoupling drill with recorded evidence,IDN,C10;C2,P4,SC-I7,7,IDN-31;STS-06;OTX-31;OTX-32
+OTX-01,"Zones and conduits as commit-point placement, with zone security level as a level dimension",OTX,C10;C9b;C7;C12,P4;P5,SC-I3;SC-I6;SC-I9,1;3;5;7,OTX-02;OTX-03;OTX-04;SSC-32;TEL-14;AGT-09
+OTX-02,"Declared level-crossing register, checked against observed flows",OTX,C10;C7;C5,P4;P5;P8,SC-I1;SC-I2;SC-I5,3;5;7;8,OTX-01;OTX-07;OTX-19;AGT-10
+OTX-03,"One-way evidence path: diode, NOA second channel and DMZ re-publication with stapled provenance",OTX,C7;C10,P1;P3;P4,SC-I1;SC-I3;SC-I6;SC-I14,2;3;5;7,OTX-04;OTX-06;CEI-01;CEI-08;DAT-01
+OTX-04,Verification of Request as the credentialed write-back commit point,OTX,C9b;C7;C6,P4;P5,SC-I4;SC-I9,2;3;5;6,OTX-01;OTX-03;CEI-01;CEI-12;AGT-15
+OTX-05,Credentialed MTP modules in the Process Orchestration Layer,OTX,C3;C5;C6;C9b,P5;P7,SC-I2;SC-I4;SC-I6,3;5;6;9,OTX-14;OTX-21;CEI-07;DEV-01
+OTX-06,Legacy protocol gateway with a register-map release,OTX,C6;C7;C3,P2 (translate);P4,SC-I2;SC-I3;SC-I6,2;4;5;8,OTX-03;OTX-07;CEI-14;DAT-08
+OTX-07,Graded OT asset inventory with counted unknowns,OTX,C3;C5;C1,P1;P4,SC-I1;SC-I5;SC-I11,0;1;7,OTX-02;OTX-16;OTX-29;STS-03
+OTX-08,Security-environment assumption as a safety-case premise,OTX,C11;C7;C10,P4;P8,SC-I5;SC-I9,1;4;7;8,OTX-01;OTX-02;OTX-10;RSF-23;RSF-20
+OTX-09,Simplex run-time assurance with switching as defeater evidence,OTX,C8;C7;C9b,P4;P8,SC-I4;SC-I9,3;4;5;7,OTX-10;OTX-12;RSF-17;RSF-04
+OTX-10,Hazard-indexed safe reactions and an operating-mode ladder,OTX,C11;C9b;C10,P5;P8,SC-I9;SC-I12,1;3;5;7,OTX-09;OTX-19;OTX-31;CEI-03;RSF-10;RSF-12;RSF-11;AGT-21;VEH-14
+OTX-11,Worst-case timing budget for outside-in safety channels,OTX,C7;C10t;C1,P4,SC-I3;SC-I8,1;4;5;7,TEL-24;TEL-25;RSF-10
+OTX-12,"Redundancy and voting with counted independence, for sensors and AI channels",OTX,C8;C1;C10,P4,SC-I7,1;3;4;5;7,OTX-09;TRU-07;AGT-12;AIS-10;PRV-21;DEV-09;VEH-12;RSF-05
+OTX-13,Session-scoped vendor remote access with a recording root,OTX,C9b;C12;C2;C7,P5;P8,SC-I4;SC-I9;SC-I12,3;6;7;9,OTX-01;OTX-28;TEL-02;IDN-04
+OTX-14,Mandate-gated LDevID and application-certificate issuance,OTX,C2;C1;C12,P5;P7,SC-I4;SC-I6;SC-I8,3;6;8,OTX-05;OTX-29;CEI-07;DEV-01;IDN-14
+OTX-16,Two-party VEX: product plus deployment,OTX,C5;C7;C12,P4;P8,SC-I3;SC-I5,7;8,OTX-17;OTX-07;SSC-23;STS-04
+OTX-17,Patch window as a compensating-control lease,OTX,C5;C10;C9b,P5;P8,SC-I5;SC-I9,8,OTX-16;OTX-02;SSC-22
+OTX-18,Decoy credentials beside the control path,OTX,C2;C9b,P1;P8,SC-I5;SC-I9,3;5;7,OTX-19
+OTX-19,Hazard-precleared containment catalogue for the IT/OT SOC,OTX,C10;C9b;C7,P5;P8,SC-I5;SC-I9,1;3;7,OTX-10;OTX-18;TEL-30;AGT-17;AGT-21
+OTX-20,Restore admitted against the last assessed configuration,OTX,C5;C7;C10,P4;P7,SC-I1;SC-I9,7;8,OTX-21;OTX-31;OTX-32
+OTX-21,Configuration root with provenance for everything in it,OTX,C5;C4;C8,P2;P4,SC-I1;SC-I2;SC-I3,2;4;5;6;8,OTX-05;OTX-20;OTX-24;TEL-03;DEV-01;VEH-05;RSF-01;SSC-01
+OTX-23,GitOps reconciliation as a commit point,OTX,C5;C10,P5;P7,SC-I9,3;8,OTX-27;CEI-02
+OTX-24,PLC CI/CD with virtual commissioning as a gate credential,OTX,C5;C7,P2;P4,SC-I3;SC-I4,4;5;6,OTX-21;OTX-27;DAT-05;DAT-25
+OTX-25,Cohort-verdict rollout,OTX,C4;C5;C7,P4;P5,SC-I5;SC-I9,8,SSC-19;DEV-20
+OTX-26,Observability traces joined to decision receipts,OTX,C7;C10,P4,SC-I13,7,AGT-17;CEI-11
+OTX-27,Management of change with a replacement-in-kind slot and targeted revalidation,OTX,C9b;C12;C5;C3,P4;P5,SC-I4;SC-I9,8,OTX-23;OTX-24;AGT-14
+OTX-28,Predictive maintenance with graded downstream authority,OTX,C8;C7;C9b,P4;P5,SC-I3;SC-I4,3;7,OTX-13;AIS-32
+OTX-29,"Repair, spare parts and decommissioning that close trust",OTX,C3;C2;C1,P7;P8;P6,SC-I10;SC-I6,9,OTX-14;OTX-07;STS-03;DAT-02;IDN-24
+OTX-30,Alarm-aware agents,OTX,C9a;C9b,P5,SC-I9,3;7,AGT-14;OTX-10
+OTX-31,Black-start trust kit,OTX,C2;C10;C10t,P5,SC-I8;SC-I9,3;7,OTX-10;STS-06;CEI-03;TEL-25
+OTX-32,"Split-brain fencing for redundant, multi-cloud and DR authority",OTX,C10;C2;C1,P5,SC-I14,3;5;7,CEI-03;OTX-31
+OTX-34,Multi-regime reporting clocks from one incident record,OTX,C11;C7;C12,P1;P4,SC-I9;SC-I13,1;7,OTX-19;AIS-13;AIS-32;AGT-17
+PRV-01,Layered prompt stack as releases inside the composition closure,PRV,C6;C8;C12,P1;P5;P7;P2 (compose),SC-I2;SC-I4;SC-I14,2;3;4;8,PRV-02;PRV-03;PRV-24;AIS-13;AIS-14;AIS-33
+PRV-02,"Prompt registry with release, status and transparency",PRV,C6;C8,P5;P8,SC-I5;SC-I13;SC-I14,4;7;8,PRV-01;PRV-12;STS-04
+PRV-03,Typed template parameters and blueprint-only dynamic prompts,PRV,C6;C7;C9a,P2;P7,SC-I2;SC-I3,3;4;5,PRV-01;PRV-08;AGT-07
+PRV-04,System-prompt leakage containment: no secret and no authority in a prompt,PRV,C6;C8;C2,P4;P8,SC-I4;SC-I9,3;5,PRV-01;PRV-19
+PRV-05,Authenticated user-prompt envelope,PRV,C7;C12;C9b;C2,P1;P7,SC-I1;SC-I4;SC-I9,3;5;6,PRV-06;AGT-03;IDN-07
+PRV-06,Intent binding: from request text to a confirmed action descriptor,PRV,C7;C9b;C12,P5;P4,SC-I9;SC-I12,3;5,PRV-05;PRV-09;PRV-25
+PRV-07,Mandate-derived tool exposure set,PRV,C6;C9b;C10,P5;P7,SC-I2;SC-I12,3;5;7,PRV-06;PRV-12;AGT-13;VEH-43
+PRV-08,Instruction and data separation by provenance channel,PRV,C6;C7;C8,P2;P4,SC-I3;SC-I9,2;3,PRV-09;PRV-12;PRV-14
+PRV-09,Provenance-labelled action arguments checked at the commit point,PRV,C7;C9b,P4,SC-I3;SC-I9,3;4;5,PRV-06;PRV-08;PRV-12
+PRV-10,"Detectors as tighten-only signals, evaluated against adaptive attacks",PRV,C7;C8,P4,SC-I5;SC-I7,4;5,PRV-24;TRU-03;RSF-17
+PRV-12,Context-assembly manifest and seal,PRV,C7;C6;C8,P2;P4,SC-I1;SC-I2;SC-I3,2;5;7,PRV-08;PRV-09;PRV-13;PRV-19;AIS-18;SHR-10
+PRV-13,"Citable lanes: facts, evidence, summaries and memory",PRV,C7;C6,P2,SC-I3;SC-I1,2;4,PRV-12;PRV-19;PRV-20;AIS-18
+PRV-14,Level-partitioned dual context,PRV,C7;C8,P2,SC-I3,3;5,PRV-08;PRV-12;PRV-19
+PRV-15,Reasoning trace as U-level advisory evidence,PRV,C7;C8,P1;P4,SC-I3;SC-I4,3;7,PRV-17;PRV-25
+PRV-16,"Template-bound formal queries: the model picks, the solver answers",PRV,C6;C7,P2;P4,SC-I3;SC-I2,3;4;5,PRV-17;PRV-19
+PRV-17,Proof-carrying answers,PRV,C6;C7,P4,SC-I3;SC-I7,4;5,PRV-16;PRV-19
+PRV-18,"Structured-output gate: schema and SHACL, and validity is not truth",PRV,C6;C7,P4,SC-I2;SC-I4,4;5,PRV-19;PRV-20
+PRV-19,Grounded-answer credential,PRV,C7;C6,P4,SC-I3;SC-I4,4;5;7,PRV-13;PRV-17;PRV-23
+PRV-20,"Output-to-KG write gate: model-proposed triples enter as candidates, never as facts",PRV,C7;C6;C8,P1;P4;P5,SC-I1;SC-I3;SC-I5,2;4;7,PRV-13;PRV-18;AIS-05;DAT-26
+PRV-21,Verifier diversity and independence classes,PRV,C8;C7,P4,SC-I7,4;5,PRV-22;PRV-24;OTX-12;TRU-07;RSF-05
+PRV-22,"LLM judges as pinned, calibrated graders that are U by default",PRV,C8;C7,P4,SC-I4;SC-I7,4,PRV-21;PRV-24;AIS-19
+PRV-23,Abstention gate with epistemic reason codes,PRV,C7,P4,SC-I3;SC-I9,4;7,PRV-19;PRV-21;RSF-17
+PRV-24,"Verification modules as attested, evaluated and recallable services, with a required set per action class",PRV,C8;C10;C6,P4;P5;P8,SC-I2;SC-I5;SC-I9,3;4;5;7,PRV-10;PRV-22;AIS-13;AGT-12
+PRV-25,What-you-see-is-what-you-sign approval and verified-value rendering,PRV,C12;C9b;C7;C6,P5;P4;P2,SC-I4;SC-I9;SC-I3,3;4;5;7,PRV-06;PRV-15;PRV-19;AGT-14
+PRV-27,Retrieval rung per action class,PRV,C7;C6;C11,P4;P5,SC-I2;SC-I3;SC-I9,3;5;7,PRV-19;PRV-20;PRV-24;DAT-29;DAT-30;SHR-10
+RSF-01,Layered safety stack with per-layer credentials,RSF,C1;C4;C5;C8,P3;P4,SC-I2;SC-I11;SC-I3,2;4;8,RSF-02;RSF-03;RSF-19;VEH-05
+RSF-02,Assumptions-of-use discharge ledger across layers,RSF,C5;C12;C11,P4;P5,SC-I4;SC-I1,4;5;8,RSF-01;IDN-17
+RSF-03,Freedom-from-interference premise for mixed criticality,RSF,C5;C8;C1,P4,SC-I2;SC-I7,4;8,RSF-01;RSF-04;VEH-12
+RSF-04,Arbiter hosted on a safety island,RSF,C1;C4;C2,P7,SC-I9;SC-I4,3;4,RSF-05;DEV-12;OTX-09
+RSF-05,Asymmetric arbitration between AI and classical channels,RSF,C8;C6,P4,SC-I3;SC-I7,3;5;7,RSF-04;RSF-17;DEV-09;VEH-12;OTX-12;PRV-24;PRV-25
+RSF-06,Certification boundary in middleware,RSF,C5;C7,P4,SC-I3;SC-I6,2;3,DEV-03;CEI-08
+RSF-07,ODD release with monitor binding and exit-to-reaction mapping,RSF,C6;C8;C7,P1;P5,SC-I2;SC-I9,2;4;7,VEH-17;RSF-13;DEV-17
+RSF-08,Formal envelope with released assumption parameters,RSF,C6;C7,P4;P8,SC-I5,4;7,RSF-11;RSF-17
+RSF-09,Collaborative-mode admission for AI planners,RSF,C9b;C3;C8,P5,SC-I9;SC-I12,4;6;8,DEV-11;DEV-12
+RSF-10,Outside-in loosening only through a qualified muting function,RSF,C7;C9b;C8,P5;P4,SC-I9;SC-I7,1;4;6,DEV-13;RSF-23;VEH-20;OTX-11
+RSF-11,Stability-aware reactions with per-gait stopping credentials,RSF,C3;C7;C11,P4,SC-I9,1;4;6,DEV-17;VEH-14;RSF-08;OTX-10
+RSF-12,Remote-assist mode with latency-bounded downgrade,RSF,C12;C9b;C10,P5,SC-I9;SC-I12,3;6,VEH-15;VEH-18;RSF-10;OTX-10
+RSF-13,"Scenario-coverage credential per ODD cell, with simulator credibility",RSF,C7;C6;C8,P4,SC-I3;SC-I1,4;5,RSF-07;VEH-17;DAT-05;DAT-07
+RSF-15,"Accreditation-scoped inspection credential: E, not certification",RSF,C12;C11;C7,P4,SC-I3;SC-I4;SC-I7,4;5,DEV-27;TRU-02;OTX-01;SSC-34
+RSF-17,SPI registry with pre-registered thresholds as a defeater issuer: one autonomy-budget rule,RSF,C7;C6;C11,P4;P8,SC-I5;SC-I3,4;7;8,RSF-05;DEV-14;VEH-08;OTX-09;AGT-19;DAT-26;AIS-25;AIS-32
+RSF-19,Fleet-learning update re-opens the safety case,RSF,C8;C5;C11,P2;P8,SC-I3;SC-I5,8,RSF-01;AIS-32;OTX-25
+RSF-20,Concern-split graphs with a fixed kernel read rule,RSF,C6;C7;C11,P2 (project);P5,SC-I4;SC-I13,2;3,RSF-21;RSF-23;SHR-01
+RSF-21,Committed projection certificate with adverse-state counters and audience projections,RSF,C7;C6,P2 (project);P4,SC-I3;SC-I14;SC-I1,3;5;7,RSF-20;SHR-01;SHR-08;SHR-09;TRU-06
+RSF-23,Typed cross-concern edges with a single owner,RSF,C6;C7,P4;P8,SC-I5;SC-I13,2;4;8,RSF-20;RSF-24;RSF-25;OTX-08;DAT-26
+RSF-24,Adversarial threat as a SOTIF triggering condition with a robustness envelope,RSF,C8;C7;C6,P4,SC-I3;SC-I5,1;4;8,DEV-05;RSF-23;AIS-19
+RSF-25,Vulnerability in a safety function's dependency closure as a defeater,RSF,C5;C7,P8;P4,SC-I5;SC-I2,7;8,RSF-23;SSC-23;OTX-16
+RSF-26,Authority-tier opening of self-evolving-behaviour logs,RSF,C7;C11;C12,P1;P2 (project),SC-I1;SC-I10,3;7;9,VEH-27;RSF-19;SHR-18;OTX-34
+SHR-01,Committed evidence graph,SHR,C7;C6,P2 (project);P4,SC-I1;SC-I2;SC-I3,3;5,SHR-03;SHR-04;SHR-08;SHR-11;SHR-12;DAT-02;DAT-09
+SHR-03,Merkle-anchored measurement windows with split timestamp and value leaves,SHR,C7;C10t,P1;P2 (project),SC-I1;SC-I14,3;5,DAT-12;DAT-15;CEI-04;DEV-03
+SHR-04,"Units aligned with sensitivity labels, with coarse types and committed counts",SHR,C7;C6;C11,P2 (split;project),SC-I2;SC-I4,2;5,SHR-01;SHR-11;SHR-29;IDN-21
+SHR-06,Statement-level selective disclosure for single credentials,SHR,C2;C12,P2 (project),SC-I3,3,SHR-07;SHR-08;IDN-06
+SHR-07,Post-quantum selective disclosure by salted hashes plus a hybrid signature,SHR,C2;C7,P4 (re-sign),SC-I8,3;9,SHR-06;SHR-23;CRY-04
+SHR-08,Per-audience view cores with an escrowed master link,SHR,C7;C12,P2 (project);P4,SC-I14,3;5,SHR-01;SHR-22;SHR-29
+SHR-09,Level-capped predicate credentials,SHR,C7;C7m,P2 (derive);P4,SC-I3,4;5,SHR-26;SHR-29;STS-18
+SHR-10,"Verifiable answers over a committed graph, with a signing boundary",SHR,C7;C8;C10,P2 (project);P4,SC-I2;SC-I3;SC-I14,0;2;3;5,DAT-22;AIS-18;PRV-19
+SHR-11,Blinded cross-unit references,SHR,C7;C6,P2 (project),SC-I2,3;5,SHR-01;SHR-04
+SHR-12,Opening under an archived closure with a per-unit canonicalisation class,SHR,C7;C6,P4,SC-I2;SC-I8,4;5,SHR-01;SHR-18
+SHR-13,Tiered key-encryption keys per audience,SHR,C2;C7,P5;P2 (project),SC-I4;SC-I8,3;9,SHR-14;SHR-20
+SHR-14,Commitment-bound key release on a decision receipt,SHR,C2;C7;C9b,P5,SC-I9;SC-I12,3;7,SHR-13;SHR-22;SHR-30;DAT-21
+SHR-16,Proxy re-encryption for re-sharing,SHR,C2;C9b,P5;P6,SC-I12,3,SHR-14
+SHR-18,Scope-limited threshold court opening,SHR,C2;C11;C12,P5,SC-I7;SC-I12,3;9,SHR-12;SHR-23;TRU-08
+SHR-19,"Time-locked release declared in the core, with a quantum horizon",SHR,C2;C10t;C11,P5;P8,SC-I8,3;5,SHR-07;SSC-24
+SHR-20,"Crypto-shredding with a wrap inventory and an ""erased"" state",SHR,C2;C7;C11,P8,SC-I10,9,SHR-13;SHR-32;DAT-17
+SHR-21,Designated-verifier openings for the shared tier,SHR,C7;C12,P2 (project),SC-I3,3,SHR-22
+SHR-22,Recipient-attributable openings,SHR,C7;C12,P2 (project);P6,SC-I14,7,SHR-08;SHR-14;SHR-21
+SHR-23,Post-quantum migration of commitments and signatures,SHR,C2;C7,P4 (re-sign;renew),SC-I8;SC-I3,9,SHR-07;DAT-27;STS-19;CRY-22
+SHR-24,Compute-to-data job credential with a per-principal ε ledger,SHR,C7;C5;C9b;C10;C11,P2 (derive;project);P4;P5,SC-I2;SC-I9;SC-I12;SC-I15,3;5;7,SHR-25;SHR-26;SHR-29;DAT-17;AIS-11
+SHR-25,Clean room with co-signed query templates,SHR,C7;C12,P2 (compose);P5,SC-I4;SC-I9,3,SHR-24;SHR-26;SHR-29
+SHR-26,PSI over committed sets with a level-capped receipt,SHR,C7;C12;C3,P2 (compose);P4,SC-I3;SC-I7,5,SHR-24;SHR-25;SHR-29
+SHR-29,Predicate-leakage ledger across views,SHR,C7;C12,P2 (project);P4,SC-I4,7,SHR-08;SHR-09;SHR-24;SHR-26
+SHR-30,Sticky policy bound into the AEAD,SHR,C7;C11,P2;P6,SC-I2,3,SHR-14;SHR-32;SHR-33
+SHR-32,ODRL duties with discharge evidence,SHR,C11;C7,P4;P8,SC-I5;SC-I10,7,SHR-20;SHR-33
+SHR-33,Consumer-side usage-control attestation,SHR,C5;C10;C11,P4;P7,SC-I6,6;7,SHR-30;SHR-32
+SHR-35,Cross-protocol transaction context with bilateral receipts,SHR,C9b;C7;C6;C11,P2 (translate);P5;P6,SC-I9;SC-I14,0;1;4;5;8,SHR-37;AGT-03;AGT-13;CEI-10;CEI-14;IDN-07
+SHR-36,Data-access credentials bound to the instance and a typed legal basis,SHR,C11;C12;C3;C7,P5;P6;P4,SC-I4;SC-I6,0;1;5;7,SHR-37;DAT-02;IDN-21;IDN-23;IDN-24;VEH-06;VEH-27
+SHR-37,Article 36 interruptible sharing contract,SHR,C11;C5,P5;P8,SC-I9;SC-I10,9,SHR-35;SHR-36
+SHR-38,Marketplace listing integrity,SHR,C7;C11,P4,SC-I3,5,SHR-01;DAT-20;AIS-02
+SSC-01,Hermetic build with release-bound provenance and a verification summary,SSC,C5;C4;C2,P2;P4;P5,SC-I1;SC-I2;SC-I3,4;5,SSC-03;SSC-09;SSC-13;OTX-21;CEI-02
+SSC-02,Source integrity and an upstream maintainer-change epoch,SSC,C5;C12;C2,P5;P6;P8,SC-I4;SC-I5;SC-I7;SC-I12,4;8,SSC-03;SSC-04;SSC-23;IDN-17
+SSC-03,Independent-rebuild quorum with toolchain-lineage disjointness,SSC,C5;C4,P2;P4,SC-I3;SC-I7,4,SSC-01;SSC-09;TRU-07;TRU-10
+SSC-04,Dependency admission against confusion and typosquatting,SSC,C5;C2,P5;P7,SC-I1;SC-I14,4,SSC-02;SSC-23;TRU-04
+SSC-05,"Signing services: keyless for attestations, custody for device roots",SSC,C2;C1;C10t,P4;P5,SC-I4;SC-I8,3;4,SSC-07;SSC-31;CRY-01;TRU-08
+SSC-06,Binary composition analysis against the declared SBOM,SSC,C5;C4;C3,P4;P8,SC-I2;SC-I3,4;5,SSC-20;SSC-23;DEV-03;DAT-09
+SSC-07,Two-repository update metadata with threshold roles and freshness,SSC,C4;C5;C2,P5;P7,SC-I4;SC-I14;SC-I8,3;4;5,SSC-09;SSC-13;SSC-30;STS-07;VEH-05
+SSC-08,SUIT manifests on constrained devices,SSC,C4;C10t,P5;P7;P4,SC-I3;SC-I8,3;4,SSC-15;STS-07;DEV-20
+SSC-09,Update admission credential checked on the device,SSC,C4;C5;C2;C11,P5;P4;P7,SC-I2;SC-I3;SC-I4;SC-I9,4;5;6;7;8,SSC-01;SSC-10;SSC-13;SSC-33;STS-07;IDN-14
+SSC-10,Typed security-only and functional updates (CRA Annex I Part II(2)),SSC,C4;C5;C11,P2;P4;P5,SC-I4;SC-I9;SC-I3,4;8,SSC-09;SSC-17;SSC-18;SSC-22
+SSC-11,Offline and technician delivery with later reconciliation,SSC,C4;C7;C10t,P7;P4;P6,SC-I6;SC-I5,7;8,SSC-13;STS-07;IDN-15;CEI-03
+SSC-13,The device verifier's ordered update checks with A/B trial boot,SSC,C4;C2;C1,P7;P4;P8,SC-I3;SC-I4;SC-I8;SC-I9;SC-I14,4;5;7,SSC-29;SSC-30;STS-07
+SSC-15,Anti-rollback counter separate from the release version,SSC,C4;C1,P8;P7,SC-I8;SC-I14,4,SSC-13;CRY-15
+SSC-16,Measured install and an attested installer,SSC,C4;C1,P7;P4,SC-I1;SC-I6,4;5,SSC-13;SSC-17;DEV-03;DEV-28;IDN-14
+SSC-17,Post-install health check and attested return to service,SSC,C4;C7,P4;P8,SC-I9,4;7,SSC-10;SSC-13;OTX-25
+SSC-18,Install and reboot as a hazard-indexed action class,SSC,C4;C3;C11,P7;P5,SC-I9,1,SSC-10;SSC-13;SSC-19;OTX-10;RSF-11
+SSC-19,Rollout budget with the reboot effect and a security-update time bound,SSC,C4;C10;C3,P7;P5,SC-I9;SC-I5,3;7,SSC-13;SSC-18;SSC-22;AGT-21;OTX-25
+SSC-20,Repair-aware update targeting from passport HBOM events,SSC,C3;C4,P7;P3,SC-I6;SC-I11,7;8,SSC-06;SSC-13;IDN-15;DEV-03;OTX-29
+SSC-21,Release withdrawal and recall,SSC,C4;C5,P8;P2,SC-I5;SC-I10;SC-I11,7;8,SSC-22;SSC-24;STS-04;IDN-23
+SSC-22,Postponement and opt-out as a counted fleet partition,SSC,C4;C11;C12,P5;P8,SC-I5;SC-I9,7,SSC-10;SSC-19;SSC-21;OTX-17
+SSC-23,Release-bound SBOM profile and VEX lifecycle,SSC,C5;C6;C7,P4;P8,SC-I2;SC-I3,4;7,SSC-06;SSC-09;SSC-33;OTX-16
+SSC-24,CVD intake with Art. 14 and Art. 24 clocks and fix-availability records,SSC,C5;C11;C12,P4;P8,SC-I1;SC-I5,7,SSC-10;SSC-21;OTX-34;SHR-19
+SSC-26,"Support period derived from component end-of-support, with a statutory support state",SSC,C5;C11;C3;C4,P2;P4;P8,SC-I3;SC-I5;SC-I8,1;7;8;9,SSC-27;SSC-32;DEV-22
+SSC-27,Archived security updates after key retirement and end of support (Art. 13(9)),SSC,C4;C2;C10t;C11,P4;P7,SC-I8;SC-I10,8;9,SSC-26;SSC-30;SSC-31;DEV-22
+SSC-28,Device and module CBOM with rotatability class and typed PQ capability,SSC,C2;C1;C4,P4,SC-I8,1;3,SSC-30;SSC-32;CRY-15;CRY-17
+SSC-29,Dual-signed update bundles,SSC,C2;C4,P5;P4,SC-I3;SC-I8,4,SSC-13;SSC-30;CRY-04;CRY-19
+SSC-30,Trust-anchor rotation under a crypto-epoch migration plan,SSC,C2;C1;C4,P5;P8;P1,SC-I8;SC-I12;SC-I14,3;8,SSC-28;SSC-29;SSC-32;CRY-15;CRY-16;DEV-28
+SSC-31,Stateful hash-based firmware signing with leaf-index transparency,SSC,C2;C1,P4;P7;P8;P2,SC-I14;SC-I8,3;4;8,SSC-29;CRY-10
+SSC-32,Crypto-stranded devices and non-updatable modules,SSC,C1;C4;C2;C10,P8;P4;P7;P2,SC-I8;SC-I3;SC-I10;SC-I11,1;3;7;9,SSC-28;SSC-30;CRY-09;OTX-07;TEL-27
+SSC-33,CRA update-evidence profile in the passport,SSC,C4;C5;C7;C11,P4;P7,SC-I1;SC-I13,2;7,SSC-09;SSC-23;IDN-11;IDN-21
+SSC-34,"Standards status and conformity route as a slot, not a flag",SSC,C11;C6,P4;P8,SC-I3;SC-I4,1;4;5;8,IDN-18;IDN-19;RSF-15
+STS-01,Status mechanism chosen per credential class and bound into the credential,STS,C2;C9b;C11,P5;P8,SC-I5;SC-I13,3;5,STS-02;STS-06;IDN-18
+STS-02,Separate status purposes and dimensions,STS,C2;C3;C9b,P8,SC-I4;SC-I11,2,STS-01;STS-03;DAT-26
+STS-03,"Status for non-person subjects, including TEE TCB status",STS,C1;C2;C6;C8;C9a;C10;C11,P8,SC-I5;SC-I8;SC-I11;SC-I13,2;3;7,STS-04;DAT-01;DEV-28;CEI-02;AIF-01;CRY-02
+STS-04,Status for derived artefacts through dependency generations,STS,C7;C8;C6,P8;P2,SC-I5;SC-I11,7,STS-03;DAT-02;AIS-06
+STS-05,"Completeness watermark, not retrieval time",STS,C2;C10t,P8;P4,SC-I5,3;5,STS-06;STS-07;DAT-16
+STS-06,Three-valued status and outage classes,STS,C2;C9b;C10,P8,SC-I5;SC-I8;SC-I9,1;3;5;7,STS-01;STS-07;OTX-31;CEI-03
+STS-07,Stapled status for offline and edge use,STS,C2;C4;C10;C10t,P6;P8;P4,SC-I5;SC-I6;SC-I8,3;5;6,STS-05;STS-06;SSC-09;SSC-13;RSF-12
+STS-08,Multi-path withdrawal with bounded propagation and containment,STS,C2;C9a;C9b;C10,P8,SC-I5;SC-I9,7,STS-12;DAT-25;AGT-11;AGT-21;OTX-19
+STS-09,Asymmetric pre-finality on ledgers,STS,C2;C10,P8;P5,SC-I5;SC-I8,3,STS-10
+STS-10,"Status-list encoding hygiene: monotone writers, pinned decoding, masks off by default",STS,C2;C6;C10,P8;P4,SC-I2;SC-I5;SC-I14,5,STS-09;STS-12
+STS-12,One observable path and a publication-path manifest with a private fast path,STS,C2;C10,P8,SC-I5;SC-I14,5;7,STS-08;STS-13
+STS-13,"Decoy cohorts with committed coins, reserve sizing and audit gated on retirement",STS,C2;C10t,P1;P8,SC-I5;SC-I10;SC-I14,3;5;9,STS-12;STS-14;DEV-30;DEV-31
+STS-14,Zero-knowledge conformance proof for each cover publication,STS,C2,P4;P8,SC-I5;SC-I14,4;7,STS-13
+STS-17,Transparency and anti-equivocation for status lists,STS,C2;C10,P4,SC-I14;SC-I7,3;7,STS-05;STS-20;TRU-11
+STS-18,Hidden-index proofs and epoch invalidation,STS,C2;C9b,P8;P4,SC-I5;SC-I8,3;5,SHR-09
+STS-19,Post-quantum migration of status signers with sunset asymmetry,STS,C2;C1,P4 (re-sign);P5,SC-I8,8;9,DAT-27;SHR-23;CRY-22
+STS-20,Demotion of a status publisher that preserves withdrawals,STS,C2;C12,P8;P5,SC-I5;SC-I13,3;5,STS-17;IDN-18
+STS-21,Lookup privacy by scheduled shared retrieval,STS,C2;C10,P6,SC-I5,3,STS-07
+TEL-01,"Attested network element on the command path, with a path-attestation slot",TEL,C10;C1;C5,P4;P7,SC-I3;SC-I6;SC-I7,1;3;5;7,TEL-03;TEL-29;OTX-01
+TEL-02,Out-of-band management with credentialed administrators and chained accounting,TEL,C12;C2;C9b;C7,P5;P8,SC-I4;SC-I7;SC-I12,3;6;7;9,TEL-04;TEL-08;OTX-13
+TEL-03,Signed configuration and a configuration root for network elements,TEL,C5;C6;C10,P1;P7;P4,SC-I2;SC-I14,4;6;8,TEL-01;TEL-06;OTX-21
+TEL-04,"Capture, mirror and tunnel features as leased high-consequence action classes",TEL,C5;C9b;C7;C11,P5;P8,SC-I4;SC-I9;SC-I10,1;3;7,TEL-02;TEL-05;TEL-06
+TEL-05,Lawful-interception provisioning as a separated commit point (proposal),TEL,C11;C12;C2;C7,P5;P4,SC-I4;SC-I9,0;3,TEL-04;TEL-02
+TEL-06,Authorised network automation and SDN controllers with path-scoped capabilities,TEL,C9a;C9b;C6,P5,SC-I4;SC-I12,3;6,TEL-07;TEL-04;CEI-12
+TEL-07,Intent-based change with twin pre-validation and a rollback lease,TEL,C9b;C5;C7,P5;P4,SC-I9,5;8,TEL-06;DAT-01
+TEL-08,Discovery-safe AAA and management endpoints,TEL,C10;C2,P5,SC-I14,3;8,TEL-02;CEI-14
+TEL-10,"Attested network-function images, an NF passport and MANO separation of duties",TEL,C5;C4;C1,P4;P7,SC-I1;SC-I3;SC-I5,4;6;7,TRU-08;SSC-01
+TEL-12,Slice admission bound to credential status through NSSAA,TEL,C9b;C2;C10,P5;P7;P8,SC-I5;SC-I9,3;5;7,TEL-13;TEL-14;TEL-30
+TEL-13,Agent-ordered slices and exposure calls for industrial customers,TEL,C9a;C9b;C6,P5,SC-I9;SC-I12,3;7,TEL-12;TEL-18;TEL-21
+TEL-14,Private 5G (NPN) as zone and conduit,TEL,C10;C2;C1,P5;P7,SC-I6,1;3;6,OTX-01;TEL-12
+TEL-17,"Operators as trust domains for roaming, with a roaming-context credential",TEL,C10;C12;C11,P4;P5,SC-I3;SC-I6,0;3,TEL-21;TEL-29;VEH-40
+TEL-18,RAN apps are agents: RIC admission with a RAN-effect budget,TEL,C9a;C8;C10,P5,SC-I4;SC-I9,3;4;7,TEL-12;AGT-12
+TEL-19,"SIM, eSIM and iSIM as a key store, bound to device and legal person, with eIM as a management path",TEL,C1;C2;C12,P7,SC-I6;SC-I14,3;6;8,DEV-01;IDN-12;TEL-17
+TEL-21,Network APIs as tighten-only signals,TEL,C7;C12,P4,SC-I3;SC-I5,3;5,TEL-19;TRU-03
+TEL-24,Time provenance by upstream reference class,TEL,C10t;C10,P4,SC-I7;SC-I8,1;3;5,TEL-25;TEL-26;OTX-11
+TEL-25,Graded time with a holdover budget,TEL,C10t;C1;C7,P4,SC-I3;SC-I8,3;5;7,TEL-24;TEL-26;OTX-11;CEI-03;CEI-09
+TEL-26,Time-anomaly response without an unsafe stop,TEL,C10t;C9b,P8,SC-I9,1;5,TEL-24;TEL-25;OTX-10
+TEL-27,"QKD key as a parallel input, with a key-provenance manifest and trusted-node accounting",TEL,C2;C1;C10,P2 (compose);P4,SC-I3;SC-I7;SC-I8,1;3;5,TEL-29;CRY-16;SSC-32
+TEL-29,Carrier-independent evidence and application-layer end-to-end encryption,TEL,C7;C2;C10,P4,SC-I3;SC-I6,3;5,TEL-17;CEI-14
+TEL-30,"Containment executed by the operator, with a protective-flow set",TEL,C10;C9b;C12,P8,SC-I5;SC-I9,3;7,OTX-19;TEL-12;TEL-31
+TEL-31,Signed flow evidence and effect receipts,TEL,C7;C10;C1,P4,SC-I1;SC-I5,5;7,TEL-30;TEL-01;OTX-19
+TRU-01,Plane-separated trust algorithms meeting at the commit point,TRU,C9b;C12;C7;C2,P5;P4,SC-I4;SC-I9;SC-I13,3;4,TRU-02;TRU-05;AGT-01;AGT-12
+TRU-02,Gate-then-vector decisions with a post-gate scalar,TRU,C7;C2;C12,P4,SC-I3;SC-I4,3;4,TRU-01;TRU-05;TRU-10;IDN-12
+TRU-03,Tighten-only signal feeds typed to one plane dimension,TRU,C2;C12;C9b,P8,SC-I5,7,TRU-06;TRU-15;IDN-08;STS-06;RSF-17
+TRU-04,Vulnerability feeds as source-pinned gate inputs,TRU,C5;C4;C7,P4,SC-I3;SC-I5,4;7,SSC-04;SSC-09;SSC-19;SSC-23
+TRU-05,Non-compensation certificate and a probing budget,TRU,C6;C7,P4,SC-I3;SC-I13,4,TRU-01;TRU-02;TRU-06
+TRU-06,"Coverage-qualified, calibrated score credentials that only restrict",TRU,C7;C12;C9a;C8,P4;P2,SC-I3;SC-I2;SC-I5,4;7,TRU-02;TRU-03;TRU-05;AGT-14;IDN-21;VEH-27
+TRU-07,"One threshold policy Θ for both planes, counted by independence classes",TRU,C2;C1;C7;C12,P5;P4,SC-I7;SC-I3;SC-I4,3;5,TRU-08;TRU-09;TRU-10;TRU-11;OTX-12;CRY-01;CRY-20;CRY-21;CRY-22;SSC-03
+TRU-08,Custody share manifest with declared independence classes,TRU,C2;C1;C12,P5;P6,SC-I7;SC-I13,3;8,TRU-07;CRY-20;CRY-22;SSC-05;IDN-31
+TRU-09,Segregation of planes inside the quorum,TRU,C2;C7;C12,P5,SC-I4;SC-I7,3,TRU-07;CRY-01;IDN-04
+TRU-10,Data-plane quorum compiled from the assurance target,TRU,C7;C12,P4,SC-I7;SC-I3,3;4,TRU-07;TRU-18;SSC-03;IDN-17
+TRU-11,Multi-operator transparency for status and trust lists,TRU,C2;C10,P8;P4,SC-I14;SC-I5,3;7,TRU-07;AGT-05;STS-07
+TRU-14,Authentic-source binding proof inside the attestation,TRU,C12;C2,P4,SC-I1;SC-I3,0;3,TRU-15;TRU-16;TRU-17;IDN-07;IDN-09
+TRU-15,Source-driven status propagation through dependency handles,TRU,C12;C2;C9b,P8,SC-I5,7,TRU-03;IDN-08;IDN-03
+TRU-16,Holder-mediated re-verification at the commit point,TRU,C12;C9b,P4,SC-I9;SC-I5,3;7,TRU-14;IDN-09
+TRU-17,Authentic sources as typed context slots,TRU,C12;C11;C3,P4,SC-I3;SC-I2,2;3,TRU-14;TRU-19;DAT-30;IDN-03
+TRU-18,Origin-aware independence for register-sourced attributes,TRU,C12;C7,P4,SC-I7,3,TRU-10;TRU-19
+TRU-19,Source authority profiles for sector and non-EU registers,TRU,C12;C11,P5;P4,SC-I3;SC-I13,0,TRU-17;IDN-03;IDN-18
+VEH-01,Zonal gateway as a placed commit point,VEH,C5;C10;C9b,P5,SC-I9;SC-I6,1;3;5,VEH-02;VEH-05;OTX-01
+VEH-02,"Link protection is not attribution, including key validation on the bus",VEH,C2;C7,P4,SC-I3;SC-I7,2;5,DEV-03;VEH-03;VEH-27;CEI-08
+VEH-03,Intrusion-detection events as tighten-only evidence,VEH,C7;C10,P4;P8,SC-I5;SC-I9,1;7,VEH-14;VEH-02;TRU-03
+VEH-04,HSM custody partitions with key-birth records,VEH,C1;C2,P1;P5,SC-I4;SC-I8,3;4,DEV-30;DEV-33;VEH-26;CRY-09
+VEH-05,"Vehicle configuration root over ECU images, RxSWIN and calibrations",VEH,C4;C5;C6;C11,P7;P3,SC-I2;SC-I11,4;6;8,DEV-20;VEH-09;VEH-17;OTX-21;SSC-07;SSC-13;IDN-31
+VEH-06,Diagnostics and OBD access as mandate-scoped sessions,VEH,C9b;C12;C11,P5;P4,SC-I4;SC-I12,6;7,OTX-13;TEL-02;SHR-36
+VEH-07,CSMS and SUMS approvals as status-bearing gates,VEH,C11;C12;C5,P4;P8,SC-I5;SC-I11,1;7;8,VEH-03;DAT-25;SSC-21
+VEH-08,Perception derivation receipt with ODD validity per hop,VEH,C7;C8;C6,P2,SC-I3;SC-I2,2;5;7,DEV-09;VEH-12;RSF-07;RSF-17
+VEH-09,Extrinsic calibration credential with drift defeater,VEH,C7m;C3;C12,P4;P8,SC-I3;SC-I6,7;8,DEV-04;DEV-14;VEH-05
+VEH-10,Authenticated-position grade for regulated and contractual slots,VEH,C10t;C7,P4,SC-I7;SC-I3,3;5,DEV-08;DEV-07;TEL-24;TEL-25
+VEH-12,Fusion and collective perception with independence classes,VEH,C7;C8,P2,SC-I7;SC-I3,2;5,DEV-09;VEH-08;VEH-20;RSF-05
+VEH-13,The by-wire actuator holds the envelope by mode and principal and signs feedback,VEH,C9b;C1;C7,P5;P4,SC-I9;SC-I12,3;4;6,DEV-11;DEV-12;DEV-14;VEH-10;VEH-15;VEH-34
+VEH-14,Minimal-risk manoeuvre as the vehicle's safe reaction,VEH,C9b;C11;C6,P5;P8,SC-I9;SC-I10,1;4;6,DEV-17;RSF-07;RSF-11;VEH-26;VEH-41
+VEH-15,Driving-authority token with guarded transitions,VEH,C9b;C12,P5;P6,SC-I12;SC-I14,3;5;7,VEH-13;VEH-17;VEH-18;RSF-12;OTX-32
+VEH-17,ODD-bound capability lease,VEH,C6;C9b;C7,P5,SC-I2;SC-I9,2;6;7,RSF-07;VEH-05;VEH-14;VEH-15
+VEH-18,Remote operation and technical supervision with capacity,VEH,C12;C9b;C10,P5;P4,SC-I4;SC-I9,6;7,VEH-15;VEH-41;RSF-12;AGT-14
+VEH-19,Pseudonymous authorization tickets under a trust-list configuration,VEH,C2;C10;C11,P5;P4,SC-I3,0;3,VEH-20;VEH-21;VEH-22;TRU-11;TRU-19
+VEH-20,V2X verification budgets and use classes,VEH,C2;C7,P4,SC-I3;SC-I9,2;5,VEH-12;VEH-19;VEH-21
+VEH-21,Misbehaviour reports counted by enrolment-domain independence,VEH,C2;C7;C12,P4;P8,SC-I5;SC-I7,3;7,VEH-19;TRU-03;STS-08
+VEH-22,Threshold-opened pseudonym linkage for liability,VEH,C2;C11;C12,P2 (project);P5,SC-I14,0;3,VEH-27;SHR-18
+VEH-23,Manoeuvre coordination as a bilateral commitment,VEH,C9b;C7,P5;P8,SC-I9,2;5,VEH-24;AGT-19
+VEH-24,Platoon membership with a leader authority lease,VEH,C9b,P5,SC-I12,3;6,VEH-15;VEH-13;VEH-23
+VEH-26,eCall as a protective path,VEH,C10;C2,P5,SC-I9,3;5,VEH-04;VEH-14;TEL-30
+VEH-27,EDR and DSSAD as triggered windows with role-compiled openings and a location unit class,VEH,C7;C11;C12,P1;P2 (project),SC-I1;SC-I14,3;7,CEI-04;VEH-22;RSF-26;SHR-04;SHR-36;TRU-06
+VEH-28,Plug & Charge contract certificate bound to a payer mandate,VEH,C2;C9b;C12,P5;P8,SC-I4;SC-I12,6;7,VEH-31;IDN-07
+VEH-29,Charging station management system as a command commit point,VEH,C10;C2,P5,SC-I9,3;6,CEI-03;OTX-07;VEH-30;AGT-21
+VEH-30,V2G discharge admitted in vehicle custody,VEH,C9b;C3;C11,P5,SC-I4;SC-I9,3;6;7,VEH-29;VEH-32;AGT-21
+VEH-31,Billing-grade charging meter evidence,VEH,C7m;C7,P1;P4,SC-I3,4;7,DEV-07;VEH-28
+VEH-32,Battery state of health as a model-derived predicate,VEH,C7;C8;C3,P2,SC-I3,4;7,VEH-30;DAT-08;IDN-12
+VEH-33,UWB-ranged unlock evidence,VEH,C2;C7,P4,SC-I3,3;5,VEH-34;DEV-05
+VEH-34,Key share as an attenuated mandate with an offline revocation horizon,VEH,C9b;C2;C12,P5;P8,SC-I12;SC-I5,3;7,VEH-13;VEH-33;AGT-02
+VEH-40,Fleet back end as a command gateway,VEH,C10;C9b,P5,SC-I9,3;7,CEI-03;VEH-14;VEH-41;TEL-17
+VEH-41,Road-segment budget for simultaneous minimal-risk manoeuvres,VEH,C10;C11;C9b,P5,SC-I9;SC-I15,0;3;7,VEH-14;VEH-18;VEH-40;AGT-21;OTX-10
+VEH-43,In-car assistant tools gated by vehicle state and occupant principal,VEH,C8;C9b;C6,P5,SC-I9;SC-I4,2;4;5,VEH-13;VEH-34;AGT-13
+VEH-44,Site and field mandates for implements and yard vehicles,VEH,C9b;C12;C3,P5,SC-I12;SC-I10,0;6;9,VEH-13;VEH-41;RSF-07

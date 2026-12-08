@@ -624,3 +624,49 @@
     - "Evidence graphs"
   visual: "/assets/secure-supply-chain-thinking/v1.0/article-cover.jpg"
   visual_fit: "contain"
+
+- publication_url: "/securing-agentic-cyber-physical-systems.html"
+  output: "/assets/preview-securing-agentic-cyber-physical-systems.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "RESEARCH SERIES · PAPERS H AND G"
+  title_size: 44
+  title_lines:
+    - "Securing Agentic"
+    - "Cyber-Physical Systems"
+  subtitle_size: 25
+  subtitle_lines:
+    - "Physical AI, agents and safety"
+  deck_lines:
+    - "Every supply chain, every gate"
+    - "decision, over the system's life."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Physical AI"
+  visual: "/assets/gate-decisions-runtime-authority/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/gate-decisions-runtime-authority-agentic-cps.html"
+  output: "/assets/preview-gate-decisions-runtime-authority-agentic-cps.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER G · ARTICLE + S-MF, S-AP, S-CR + PAT"
+  title_size: 44
+  title_lines:
+    - "Gate Decisions as"
+    - "Runtime Authority"
+  subtitle_size: 25
+  subtitle_lines:
+    - "For agentic cyber-physical systems"
+  deck_lines:
+    - "Delivery method, governance"
+    - "and crypto agility."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Physical AI"
+  visual: "/assets/gate-decisions-runtime-authority/v1.0/article-cover.jpg"
+  visual_fit: "contain"

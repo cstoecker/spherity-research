@@ -430,6 +430,9 @@ entries:
         identifier: "https://github.com/cstoecker/spherity-research/commit/4780d7b8b1e0cf5fb40431edd6575af270da371b"
       - relation: references
         identifier: "10.5281/zenodo.24691034"
+      # Added to the published record on 8 Dec 2026 (metadata edit, author's go): Paper H opens this second series.
+      - relation: isPartOf
+        identifier: "https://spherity.github.io/spherity-research/securing-agentic-cyber-physical-systems.html"
     notes_for_zenodo: >-
       Research cut-off: external sources checked to 30 November 2026 (final review checks); most sources were accessed
       earlier, as dated in the references; legal facts are readings as of November 2026. The record holds one work: an executive brief, the research article,
@@ -495,6 +498,54 @@ entries:
       record_id: 24691034
       published: "2026-11-30T16:58Z"
     reason: "Sole-authored independent baseline analysis (author decision 30 Nov 2026); replaces the earlier planned co-authored profile entry; co-author gate not applicable. Confidentiality: every PDF and every ZIP file scanned (no client or confidential material, internal paths or secrets); rights: own text and figures, CC BY badge as licensed, short quotations, ETSI documents cited not redistributed, script Apache-2.0; both gates confirmed by the author on 30 Nov 2026. Metadata review: generated metadata approved by the author on 30 Nov 2026 (sandbox preview to follow)."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
+
+  # Paper G v1.0: research article, supplements S-MF, S-AP and S-CR, the PAT pattern handbook with its index (CSV) and
+  # one ZIP archive (method data, claim register, build, figure generators and mutation tests; tools Apache-2.0),
+  # deposited as one work. Prepared on 8 Dec 2026; not deposited. Reserve the DOI first (--reserve-only), stamp it on
+  # the title pages, then add it to the page front matter as doi.
+  - id: gate-decisions-runtime-authority-agentic-cps
+    page: docs/gate-decisions-runtime-authority-agentic-cps.md
+    title: "Delivery Method, Governance and Crypto Agility for Trustworthy and Secure Agentic Cyber-Physical Systems: Gate Decisions as Runtime Authority"
+    version: "1.0"
+    publication_date: "2026-12-08"
+    publication_type: workingpaper
+    description: "Agentic cyber-physical systems are delivered like other critical systems: in phases that end in reviews, with safety and security evidence collected along the way. Two gaps open once such a system runs. Gate decisions do not reach runtime: nobody can withdraw a decision with an effect where effects happen. And the premises of a decision age: cryptography, trust recognition and meaning change while the decision is still relied on. The agency statements of 2 to 7 December 2026, which ask organisations to move to post-quantum cryptography faster, make the second gap urgent.\n\nThis paper proposes a delivery method that closes both gaps. Every runtime-relevant gate decision is issued as a permit: a status-bearing authority artefact, prepared, assessed and issued by three distinct roles, that commit points check before they admit an effect and that withdrawers named in advance can withdraw. Standing governance functions keep the permits' premises valid, with crypto agility designed in at design time and operated as a six-step swap protocol. One named withdrawer can stop an agent; resuming it takes a new decision by two other people named in advance. Local safety functions never wait for a key, a status service or connectivity, and a protective command consumes no permit. Narrowing trust or meaning takes effect through status; widening needs a release adopted under a change permit. The paper turns the December 2026 agency positions into method steps, including a governed planning-date register and a 30-, 90- and 365-day plan.\n\nThe method is held as checked data. A build refuses data that break its rules, and mutation tests show that it refuses each change tried. One constructed grid-flexibility example traces thirteen scenarios through the method. The evidence is design-level: five claims are specified and argued (E1) and five are also traced in part through the example (E2). Nothing is model-checked, measured or used on a real project."
+    keywords: ["delivery methodology", "agentic cyber-physical systems", "physical AI", "AI agents", "runtime authority", "gate decisions", "human oversight", "functional safety", "crypto agility", "post-quantum migration", "key management", "trust domains", "design-science research", "mutation testing"]
+    files:
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-Management-Summary.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-Article.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-S-MF-Method-Framework.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-S-AP-Architecture-Patterns.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-S-CR-Claim-Register.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-PAT-Pattern-Handbook.pdf
+      - /Spherity-Research-Gate-Decisions-as-Runtime-Authority-PAT-Index.csv
+      - /downloads/Spherity-Research-Gate-Decisions-as-Runtime-Authority-Data-and-Tools.zip
+    related_identifiers:
+      - relation: references
+        identifier: "10.5281/zenodo.24691030"
+      - relation: references
+        identifier: "10.5281/zenodo.24691034"
+      - relation: references
+        identifier: "10.5281/zenodo.24293613"
+    notes_for_zenodo: >-
+      Research cut-off: external sources checked to 8 December 2026; agency positions as of 7 December 2026 and
+      planning dates as of 8 December 2026; items dated after 8 December 2026 are not covered. The record holds one
+      work: a management summary for decision makers, the research article, supplements S-MF (method framework), S-AP (architecture pattern types and use cases)
+      and S-CR (claim register), the PAT pattern handbook for agentic cyber-physical systems with its index as CSV, and
+      a ZIP archive with the method data, the claim register, the build, the figure generators, the mutation tests and
+      their recorded results (tools under Apache-2.0, text and data under CC BY 4.0). The worked example CX-GRID is
+      constructed; its people are synthetic and pseudonymous. Defensive publication: no patent has been or will be
+      filed on the method described. Drafting, research support, the build and the reviews used AI tools under the
+      author's direction; the reviews were made by AI agents and are not peer review. The author reviewed the claims
+      and is responsible for the content.
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.24979016
+      concept_doi: 10.5281/zenodo.24979015
+      record_id: 24979016
+      published: "2026-12-08T15:39Z"
+    reason: "Paper G v1.0 (sole author). DOI reserved and record published on 8 Dec 2026 on the author's explicit go. On 8 Dec 2026 the author confirmed the confidentiality, rights and metadata gates and the claim register 0.5 review, accepted the open points as stated limits, and asked for the DOI reservation; a management summary is added to the record."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
   - id: planned-agent-key-management-safety-kernel
