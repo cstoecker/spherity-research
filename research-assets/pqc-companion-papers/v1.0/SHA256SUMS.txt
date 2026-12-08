@@ -1,2 +1,2 @@
 83d942f9c86906e4e0e63747a0ae64d8d8f29a339f607abb161b0b691370537a  Spherity-PQC-Paper-A-v1.0.pdf
-ad8809900df9137d6815023fd21aa76e6fda5db76cd1981c7d19a9fddcf41602  Spherity-PQC-Paper-B-v1.0.pdf
+85faee10a9725e8c65cb7e1beac5e5f141700fca322974db2bd376fdb1fc93d0  Spherity-PQC-Paper-B-v1.0.pdf
