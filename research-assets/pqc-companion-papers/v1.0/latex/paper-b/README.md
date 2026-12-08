@@ -35,7 +35,7 @@ Check: this folder was rebuilt with latexmk 4.83 and pdfTeX 1.40.25 (TeX Live 20
 ## Notes on the LaTeX source
 
 - Citations are numeric (`\cite`, `unsrt`). URLs sit in the `howpublished` field as `\url{...}`, because `unsrt` has no URL field.
-- All fourteen tables are `longtable` with `booktabs`, with repeated headings on continuation pages.
+- All sixteen tables are `longtable` with `booktabs`, with repeated headings on continuation pages.
 - Every section, subsection and table has a label; cross-references in the text use `\ref`.
 - `hyperxmp` writes the licence into the XMP metadata. Because some `hyperref` versions then drop Author and Keywords from the PDF Info dictionary, a `\pdfinfo` line after `\begin{document}` writes them back.
 - The title page carries no page number (`\thispagestyle{empty}`). By design the abstract starts on page 1 and may continue on page 2, the keywords follow it on page 2, and the table of contents starts on page 3.

@@ -1,3 +1,31 @@
+- title: "Cryptographic Resilience for Critical Infrastructure"
+  publication_type: paper
+  type: Research topic · Two papers and a management summary
+  date_label: Version 1.0 · 8 December 2026
+  date_iso: '2026-12-08'
+  description: "What operators of critical infrastructure should do when cryptography can fail faster than hardware can be replaced: crypto agility and a five-phase emergency plan."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Crypto agility
+  - Critical infrastructure
+  - Post-quantum cryptography
+  filters: infrastructure resilience identity wallets
+  search: cryptographic resilience critical infrastructure crypto agility cryptographic emergency plan post-quantum cryptography pqc migration quantum-safe cryptography kryptoagilität quantensichere kryptografie ai-assisted cryptanalysis trust stack business wallets organisational wallets german electricity sector energy as4 smart meter gateway brainpoolp256r1 256-bit curves exposure classes update channels time rule management summary carsten stöcker carsten stoecker spherity
+  image: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
+  image_alt: Cryptographic resilience for critical infrastructure, with the cover of the management summary.
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + PDF
+  links:
+  - label: Explore the topic
+    url: /cryptographic-resilience-critical-infrastructure.html
+    arrow: →
+  - label: Management summary (PDF)
+    url: /Spherity-Research-Cryptography-Can-Now-Fail-Faster-Than-Critical-Infrastructure-Can-Replace-It-Management-Summary-v1.0.pdf
+    arrow: →
+    secondary: true
+
 - title: "Securing Agentic Cyber-Physical Systems"
   publication_type: paper
   type: Research series · Papers H and G with research articles, supplements and data

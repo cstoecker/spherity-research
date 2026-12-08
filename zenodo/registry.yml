@@ -180,6 +180,44 @@ entries:
     reason: "HTML edition only. Produce a dated PDF version of record before depositing."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
 
+  # ---- Cryptographic resilience for critical infrastructure (topic page) ---
+  # Three documents share one topic page, so each entry names its file and title.
+  - id: pqc-management-summary
+    page: docs/cryptographic-resilience-critical-infrastructure.md
+    files: [/Spherity-Research-Cryptography-Can-Now-Fail-Faster-Than-Critical-Infrastructure-Can-Replace-It-Management-Summary-v1.0.pdf]
+    title: "Cryptography can now fail faster than critical infrastructure can replace it"
+    status: existing-record
+    reason: "Version 1.0 dated 8 December 2026, published on Zenodo by the author outside this script. The website copy is a byte-identical renamed copy of the deposited PDF. Concept DOI and record id read from the live Zenodo record on 8 December 2026."
+    zenodo:
+      doi: 10.5281/zenodo.24979075
+      concept_doi: 10.5281/zenodo.24979074
+      record_id: 24979075
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
+
+  - id: pqc-trust-stack-paper
+    page: docs/cryptographic-resilience-critical-infrastructure.md
+    files: [/Spherity-Research-Cryptanalytic-Power-Is-Concentrating-v1.0.pdf]
+    title: "Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure"
+    status: existing-record
+    reason: "Version 1.0 dated 8 December 2026, published on Zenodo by the author outside this script. The website copy is a byte-identical renamed copy of the deposited PDF. Concept DOI and record id read from the live Zenodo record on 8 December 2026."
+    zenodo:
+      doi: 10.5281/zenodo.24966778
+      concept_doi: 10.5281/zenodo.24966777
+      record_id: 24966778
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
+
+  - id: pqc-emergency-plan-paper
+    page: docs/cryptographic-resilience-critical-infrastructure.md
+    files: [/Spherity-Research-A-Cryptographic-Emergency-Plan-for-Critical-Infrastructure-v1.0.pdf]
+    title: "A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case"
+    status: existing-record
+    reason: "Version 1.0 dated 8 December 2026, published on Zenodo by the author outside this script. The website copy is a byte-identical renamed copy of the deposited PDF. Concept DOI and record id read from the live Zenodo record on 8 December 2026."
+    zenodo:
+      doi: 10.5281/zenodo.24966780
+      concept_doi: 10.5281/zenodo.24966779
+      record_id: 24966780
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
+
   # ---- Strategy, market and briefing material ------------------------------
   - id: spherity-dpp-strategy-market-positioning
     page: docs/spherity-dpp-dbp-strategy-market-positioning.md

@@ -9,6 +9,29 @@
   deck_lines: [Building trust in the, digital economy.]
   topics: [Trusted AI, Digital identity, Product passports, Data spaces]
 
+- publication_url: /cryptographic-resilience-critical-infrastructure.html
+  output: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
+  style: research-grid-v1
+  mode: generated
+  format_label: TWO PAPERS + MANAGEMENT SUMMARY · VERSION 1.0
+  title_size: 44
+  title_lines:
+  - Cryptographic resilience
+  - for critical infrastructure
+  subtitle_size: 25
+  subtitle_lines:
+  - Crypto agility and an emergency plan
+  deck_lines:
+  - When cryptography can fail faster
+  - than field hardware can be replaced.
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Crypto agility
+  - Critical infrastructure
+  - Post-quantum cryptography
+  visual: /assets/cryptographic-resilience/v1.0/management-summary-cover.jpg
+  visual_fit: contain
+
 - publication_url: /top-10-global-ai-safety-companies-2026.html
   output: /assets/preview-global-ai-safety-2026.webp
   style: research-grid-v1
