@@ -6,6 +6,7 @@ Licence:    Creative Commons Attribution 4.0 International (CC BY 4.0),
             https://creativecommons.org/licenses/by/4.0/ (approved by the author).
             Quotations and third-party material remain the property of their owners.
 Status:     Version 1.0. AI-assisted; see the Declarations of the paper.
+DOI:        https://doi.org/10.5281/zenodo.24966778
 
 Main file:  main.tex
 Compiler:   pdfLaTeX + BibTeX (TeX Live; packages: geometry, fontenc, inputenc,
