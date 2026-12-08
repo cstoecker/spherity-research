@@ -6,7 +6,7 @@
 
 Both title pages carry the line "How to become cryptographically resilient, regardless of what comes next".
 
-Author: Carsten Stöcker, Spherity GmbH. Papers: version 1.0, 7 December 2026. Management summary: version 1.0, December 2026. AI-assisted (see the Declarations in each paper and section 10 of the summary).
+Author: Carsten Stöcker, Spherity GmbH. Papers: version 1.0, 8 December 2026. Management summary: version 1.0, December 2026. AI-assisted (see the Declarations in each paper and section 10 of the summary).
 
 ## Contents
 

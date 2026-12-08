@@ -1,4 +1,4 @@
-Paper A: Cryptanalytic power is concentrating (version 1.0, 7 December 2026)
+Paper A: Cryptanalytic power is concentrating (version 1.0, 8 December 2026)
 ===========================================================================
 
 Author:     Carsten Stöcker, Spherity GmbH
