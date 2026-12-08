@@ -2,7 +2,7 @@
 
 **Carsten Stöcker, Spherity GmbH**
 
-Version 1.0, 7 December 2026. AI-assisted (see Declarations). DOI: https://doi.org/10.5281/zenodo.24966780
+Version 1.0, 8 December 2026. AI-assisted (see Declarations). DOI: https://doi.org/10.5281/zenodo.24966780
 
 ---
 
@@ -685,7 +685,7 @@ The sector already knows how to run without its normal systems. The public rules
 
 **Scope.** The paper contains no new cryptanalysis and no attack instructions. It describes consequences at the level of processes. It does not describe individual installations. Nothing in this paper is legal advice. Readings of laws and regulatory decisions are the author's and have had no legal review. The plan is a proposal for discussion. It does not replace an operator's own procedures or the guidance of the national authorities. The aim on the title page has a stated limit: the design is built to tolerate the loss of any single algorithm family at an unknown time, has not been exercised, and does not promise security against every future result.
 
-**Companion paper.** C. Stöcker, *Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure*, Spherity GmbH, Version 1.0, 7 December 2026 [@paperA]. DOI: https://doi.org/10.5281/zenodo.24966778.
+**Companion paper.** C. Stöcker, *Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure*, Spherity GmbH, Version 1.0, 8 December 2026 [@paperA]. DOI: https://doi.org/10.5281/zenodo.24966778.
 
 **Licence.** Except where otherwise noted, this work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. © 2026 Carsten Stöcker, Spherity GmbH. Quotations and third-party material remain the property of their owners.
 
@@ -717,7 +717,7 @@ Numbered in order of first citation; the citation key is given in brackets. Gene
 22. Canadian Centre for Cyber Security. *Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats*. Cyber security guidance. https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats. 5 December 2026. Date modified 5 December 2026. Accessed 7 December 2026. (`cccs-ai-2026`)
 23. European Commission. *Commission Regulation (EU) 2017/2196 of 24 November 2017 establishing a network code on electricity emergency and restoration*. Official Journal of the European Union, L 312, p. 54. https://eur-lex.europa.eu/eli/reg/2017/2196/oj. 28 November 2017. Also at http://publications.europa.eu/resource/celex/32017R2196. Accessed 7 December 2026. (`ncer`)
 24. BDEW and VKU. *Leitfaden für die Zusammenarbeit der Stromnetzbetreiber im Rahmen der Kaskade*. Version 6.0. https://www.bdew.de/media/documents/BDEW-VKU-Kaskaden-Leitfaden_6.0.pdf. 23 March 2026. Accessed 6 December 2026. (`kaskade-lf6`)
-25. Carsten Stöcker. *Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure*. Spherity GmbH. Companion paper. Version 1.0. DOI 10.5281/zenodo.24966778. https://doi.org/10.5281/zenodo.24966778. 7 December 2026. (`paperA`)
+25. Carsten Stöcker. *Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure*. Spherity GmbH. Companion paper. Version 1.0. DOI 10.5281/zenodo.24966778. https://doi.org/10.5281/zenodo.24966778. 8 December 2026. (`paperA`)
 26. European Union Agency for Cybersecurity (ENISA). *Public review of ACMv3.0 Report*. https://certification.enisa.europa.eu/document/download/179447ae-e18a-4be3-ac06-c6b6340d7741_en?filename=Public%20review%20of%20ACMv3_1.0.docx. December 2026. Posted 3 December 2026. Accessed 7 December 2026. (`enisa-acm-review-2026`)
 27. European Union Agency for Cybersecurity (ENISA). *EUCC Guidelines on Cryptography*. European Union Cybersecurity Certification website. https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en. December 2026. Publication date 3 December 2026. Accessed 7 December 2026. (`enisa-eucc-crypto`)
 28. European Cybersecurity Certification Group, Sub-group on Cryptography. *Agreed Cryptographic Mechanisms*. Version 2.0. Archived on the EU cybersecurity certification website. https://certification.enisa.europa.eu/document/download/a845662b-aee0-484e-9191-890c4cfa7aaa_en?filename=ECCG%20Agreed%20Cryptographic%20Mechanisms%20version%202.pdf. April 2025. Posted 6 May 2025. Accessed 7 December 2026. (`eccg-acm2`)
