@@ -5,14 +5,14 @@ css: "/assets/spherity-research-respec.css"
 
 title: "Delivery Method, Governance and Crypto Agility for Trustworthy and Secure Agentic Cyber-Physical Systems"
 citation_title: "Delivery Method, Governance and Crypto Agility for Trustworthy and Secure Agentic Cyber-Physical Systems: Gate Decisions as Runtime Authority"
-seo_title: "Gate Decisions as Runtime Authority for Agentic CPS and Physical AI"
-og_title: "Gate Decisions as Runtime Authority for Agentic Cyber-Physical Systems"
-og_description: "A delivery method for AI-run robots and other agentic cyber-physical systems: gate decisions become withdrawable permits that commit points check, with crypto agility designed in and operated."
+seo_title: "Agentic CPS Delivery Method: Gate Decisions as Runtime Authority"
+og_title: "The Agentic CPS Delivery Method: Gate Decisions as Runtime Authority"
+og_description: "The Agentic CPS Delivery Method for AI-run robots and other agentic cyber-physical systems: gate decisions become withdrawable permits that commit points check, with crypto agility designed in and operated."
 subtitle: "Gate Decisions as Runtime Authority"
-description: "A delivery method for agentic cyber-physical systems: gate decisions as withdrawable permits, agent stop and resumption, crypto agility and post-quantum migration."
+description: "The Agentic CPS Delivery Method: gate decisions as withdrawable permits, agent stop and resumption, crypto agility and post-quantum migration for agentic cyber-physical systems."
 abstract: "Agentic cyber-physical systems are delivered like other critical systems: in phases that end in reviews, with safety and security evidence collected along the way. Two gaps open once such a system runs. Gate decisions do not reach runtime: nobody can withdraw a decision with an effect where effects happen. And the premises of a decision age: cryptography, trust recognition and meaning change while the decision is still relied on. The agency statements of 2 to 7 December 2026, which ask organisations to move to post-quantum cryptography faster, make the second gap urgent.\n\nThis paper proposes a delivery method that closes both gaps. Every runtime-relevant gate decision is issued as a permit: a status-bearing authority artefact, prepared, assessed and issued by three distinct roles, that commit points check before they admit an effect and that withdrawers named in advance can withdraw. Standing governance functions keep the permits' premises valid, with crypto agility designed in at design time and operated as a six-step swap protocol. One named withdrawer can stop an agent; resuming it takes a new decision by two other people named in advance. Local safety functions never wait for a key, a status service or connectivity, and a protective command consumes no permit. Narrowing trust or meaning takes effect through status; widening needs a release adopted under a change permit. The paper turns the December 2026 agency positions into method steps, including a governed planning-date register and a 30-, 90- and 365-day plan.\n\nThe method is held as checked data. A build refuses data that break its rules, and mutation tests show that it refuses each change tried. One constructed grid-flexibility example traces thirteen scenarios through the method. The evidence is design-level: five claims are specified and argued (E1) and five are also traced in part through the example (E2). Nothing is model-checked, measured or used on a real project."
 
-paper_status: "Spherity Research · Management Summary + Research Article + Supplements · Version 1.0"
+paper_status: "Spherity Research · Agentic CPS Delivery Method · Management Summary + Research Article + Supplements · Version 1.0"
 paper_version: "1.0"
 doi: "10.5281/zenodo.24979016"
 authors:
@@ -233,12 +233,13 @@ license: "https://creativecommons.org/licenses/by/4.0/"
 license_scope: "This research page, the management summary, the research article, supplements S-MF, S-AP and S-CR, the PAT handbook and the figures on this page; the tools in the ZIP archive are licensed under Apache-2.0"
 
 image: "/assets/preview-gate-decisions-runtime-authority-agentic-cps.webp"
-image_alt: "Gate Decisions as Runtime Authority research preview with the research article cover."
+image_alt: "The Agentic CPS Delivery Method: Gate Decisions as Runtime Authority research preview with the research article cover."
 image_mime: "image/webp"
 image_width: 1200
 image_height: 630
 
 keywords:
+  - "Agentic CPS Delivery Method"
   - "gate decisions as runtime authority"
   - "agentic cyber-physical systems"
   - "delivery method"
@@ -255,7 +256,7 @@ keywords:
   - "design-science research"
   - "Dr. Carsten Stöcker"
 
-answer_summary: "Agentic cyber-physical systems are delivered in phases that end in reviews, but the running system never asks about those decisions again, and their premises, from cryptography to trust recognition and meaning, age while they are relied on. The paper proposes a delivery method in which every runtime-relevant gate decision is issued as a withdrawable permit that commit points check, and standing governance functions keep its premises valid, with crypto agility designed in and operated. The evidence is design-level: the method is held as checked data and traced through one constructed example; it has not been used on a real project."
+answer_summary: "Agentic cyber-physical systems are delivered in phases that end in reviews, but the running system never asks about those decisions again, and their premises, from cryptography to trust recognition and meaning, age while they are relied on. The paper proposes the Agentic CPS Delivery Method, a delivery method in which every runtime-relevant gate decision is issued as a withdrawable permit that commit points check, and standing governance functions keep its premises valid, with crypto agility designed in and operated. The evidence is design-level: the method is held as checked data and traced through one constructed example; it has not been used on a real project."
 key_takeaways:
   - "Every gate decision that the running system relies on becomes a status-bearing permit, prepared, assessed and issued by three distinct roles, that commit points check and named withdrawers can withdraw."
   - "One named withdrawer can stop an agent; resuming it is a new decision by two other named people. Local safety functions never wait for a key, a status service or connectivity."
@@ -306,7 +307,7 @@ series_items:
     url: "/secure-supply-chain-thinking-agentic-cps.html"
   - position: 2
     label: "Paper G"
-    title: "Gate Decisions as Runtime Authority"
+    title: "Agentic CPS Delivery Method: Gate Decisions as Runtime Authority"
     url: "/gate-decisions-runtime-authority-agentic-cps.html"
 
 search_research:
@@ -322,6 +323,7 @@ search_research:
   search_types:
     - "Web Search"
   authority_terms:
+    - "Agentic CPS Delivery Method"
     - "gate decisions as runtime authority"
     - "agentic cyber-physical systems"
     - "crypto agility"
@@ -357,11 +359,14 @@ search_research:
       result: "Recorded in the M-Trust review of 16 September 2026 and reused here, not re-queried: AI agents led in Germany, followed by agentic AI; zero trust remained visible; the specialist terms had limited or insufficient data."
   editorial_decisions:
     - "No new Google Trends comparison was run for this page. This review reuses the recorded comparisons above with their original dates; the authority terms (gate decisions as runtime authority, agentic cyber-physical systems, crypto agility) and post-quantum migration have not been compared and should be checked in a later review."
+    - "Position the method under the name Agentic CPS Delivery Method, chosen by the author on 8 December 2026 after publication, so that it can be found and cited as a method; the deposited title, the PDFs and the Zenodo record are unchanged. The name has not been compared in Google Trends and should be checked in a later review."
     - "Keep the paper's own terms, gate decisions as runtime authority and agentic cyber-physical systems, as authority terms, because they name the contribution accurately; use the shorter subtitle in the search title."
     - "Use physical AI, AI agent security and agentic AI as discovery language, because they carry recorded interest and the paper addresses AI agents that act on physical equipment; do not imply results for any product or deployed system."
     - "Use post-quantum cryptography and post-quantum migration only as the paper treats them: agency positions as of 7 December 2026 and planning dates as of 8 December 2026, which are expected to change."
 
 questions_answered:
+  - question: "What is the Agentic CPS Delivery Method?"
+    answer: "It is the name used on this site for the delivery and governance method that Paper G proposes for agentic cyber-physical systems: ten phases that end in gate decisions, eight workstreams and four standing governance functions, in which every runtime-relevant gate decision becomes a withdrawable permit that commit points check, with crypto agility designed in and operated. The paper itself calls it a delivery method; its title and its Zenodo record are unchanged. It is design-level work and has not been used on a real project."
   - question: "What does it mean to treat a gate decision as runtime authority?"
     answer: "A gate decision, such as the approval to commission or to operate, is issued as a permit: a status-bearing authority artefact that binds one configuration digest, names the slot where it is checked, names who may withdraw it and says how operations under way react. Three distinct roles prepare, assess and issue it. Commit points of the running system admit an effect only under a valid permit that nobody has withdrawn, so withdrawing the decision takes effect where effects happen."
   - question: "How does the method stop and resume an AI agent next to safety functions?"
@@ -472,6 +477,8 @@ Two gaps open once such a system runs. **Gate decisions do not reach runtime:** 
 The second gap became urgent in the first week of December 2026. Agencies in the United States, the United Kingdom, Germany, France, Canada, the European Union and Israel asked organisations to move to modern and post-quantum cryptography faster, and some expect their own deadlines to move earlier. None reported an immediate, widespread break. Systems delivered now will outlive the dates being set, and those dates are moving.
 
 The paper asks: how must a delivery method for agentic cyber-physical systems be built so that its decisions are enforceable at runtime and stay valid over the system's life?
+
+Its answer is the **Agentic CPS Delivery Method**: phases that end in gate decisions, workstreams across all phases and standing governance functions, in which the decisions that the running system relies on are enforced and withdrawable at runtime.
 
 <h2 id="runtime-authority">Gate decisions as runtime authority</h2>
 

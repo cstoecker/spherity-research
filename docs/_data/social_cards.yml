@@ -678,14 +678,14 @@
   format_label: "PAPER G · ARTICLE + S-MF, S-AP, S-CR + PAT"
   title_size: 44
   title_lines:
-    - "Gate Decisions as"
-    - "Runtime Authority"
+    - "The Agentic CPS"
+    - "Delivery Method"
   subtitle_size: 25
   subtitle_lines:
-    - "For agentic cyber-physical systems"
+    - "Gate Decisions as Runtime Authority"
   deck_lines:
-    - "Delivery method, governance"
-    - "and crypto agility."
+    - "Governance and crypto agility for"
+    - "agentic cyber-physical systems."
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   topics:
     - "Trusted AI"
