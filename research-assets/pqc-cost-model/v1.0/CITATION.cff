@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: >-
+  If you use this cost model, please cite the paper it accompanies
+  (preferred-citation) and, once deposited, this software by its DOI.
+type: software
+title: "PQC cost model: factoring and elliptic-curve cost estimates for Paper A"
+version: "1.0"
+license: MIT
+authors:
+  - family-names: Stöcker
+    given-names: Carsten
+    affiliation: Spherity GmbH
+    orcid: "https://orcid.org/0009-0003-7417-8872"
+abstract: >-
+  Dependency-free Python reproduction of Tables 6, 6b and 7 and Figure 3 of
+  "Cryptanalytic power is concentrating: a crypto-agile trust stack for those
+  outside the first circle of disclosure" (version 1.0, December 2026). An
+  order-of-magnitude cost model for discussing exposure and migration
+  priority: number field sieve cost calibrated on RSA-896 at 30 GPU-years,
+  a generic elliptic-curve attack at an assumed rate, and budgets per fleet
+  size. It contains no attack code and no cryptanalytic implementation.
+keywords:
+  - post-quantum cryptography
+  - crypto agility
+  - RSA
+  - elliptic curves
+  - number field sieve
+  - cost model
+  - GPU compute
+# TO BE FILLED after deposit: software DOI reserved on Zenodo.
+# doi: 10.5281/zenodo.XXXXXXX
+repository-code: "https://github.com/spherity/spherity-research"
+preferred-citation:
+  type: report
+  title: >-
+    Cryptanalytic power is concentrating: a crypto-agile trust stack for
+    those outside the first circle of disclosure
+  authors:
+    - family-names: Stöcker
+      given-names: Carsten
+      affiliation: Spherity GmbH
+      orcid: "https://orcid.org/0009-0003-7417-8872"
+  institution:
+    name: Spherity GmbH
+  version: "1.0"
+  year: 2026
+  month: 12
+  # TO BE FILLED after deposit: DOI of Paper A.
+  # doi: 10.5281/zenodo.XXXXXXX
+references:
+  - type: report
+    title: >-
+      A cryptographic emergency plan for critical infrastructure: the German
+      electricity sector as the worked case
+    authors:
+      - family-names: Stöcker
+        given-names: Carsten
+        affiliation: Spherity GmbH
+        orcid: "https://orcid.org/0009-0003-7417-8872"
+    institution:
+      name: Spherity GmbH
+    version: "1.0"
+    year: 2026
+    month: 12
+    # TO BE FILLED after deposit: DOI of Paper B (companion paper).
+    # doi: 10.5281/zenodo.XXXXXXX
