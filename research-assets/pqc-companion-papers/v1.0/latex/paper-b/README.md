@@ -2,6 +2,8 @@
 
 Carsten Stöcker, Spherity GmbH. Version 1.0, 7 December 2026. AI-assisted (see the Declarations in the paper).
 
+DOI: https://doi.org/10.5281/zenodo.24966780
+
 ## Licence
 
 The paper is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0),

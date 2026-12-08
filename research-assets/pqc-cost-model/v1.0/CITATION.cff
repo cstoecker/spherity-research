@@ -45,8 +45,7 @@ preferred-citation:
   version: "1.0"
   year: 2026
   month: 12
-  # TO BE FILLED after deposit: DOI of Paper A.
-  # doi: 10.5281/zenodo.XXXXXXX
+  doi: 10.5281/zenodo.24966778
 references:
   - type: report
     title: >-
@@ -62,5 +61,4 @@ references:
     version: "1.0"
     year: 2026
     month: 12
-    # TO BE FILLED after deposit: DOI of Paper B (companion paper).
-    # doi: 10.5281/zenodo.XXXXXXX
+    doi: 10.5281/zenodo.24966780

@@ -19,4 +19,4 @@ Except where otherwise noted, the papers are licensed under CC BY 4.0. Quotation
 
 ## Status
 
-These files are outside the published site (`docs/`). DOIs will be added when the papers are deposited on Zenodo.
+These files are outside the published site (`docs/`). Reserved Zenodo DOIs, registered when the papers are published there: Paper A https://doi.org/10.5281/zenodo.24966778, Paper B https://doi.org/10.5281/zenodo.24966780.
