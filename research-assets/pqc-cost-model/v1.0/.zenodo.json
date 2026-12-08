@@ -1,0 +1,39 @@
+{
+  "upload_type": "software",
+  "title": "PQC cost model: factoring and elliptic-curve cost estimates for Paper A",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Stöcker, Carsten",
+      "affiliation": "Spherity GmbH"
+    }
+  ],
+  "description": "<p>Dependency-free Python reproduction of Tables 6, 6b and 7 and Figure 3 of the paper <em>Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure</em> (Carsten Stöcker, Spherity GmbH, version 1.0, December 2026).</p><p>An order-of-magnitude cost model for discussing exposure and migration priority: number field sieve cost calibrated on RSA-896 at 30 GPU-years, a generic elliptic-curve attack at an assumed 10^10 operations per GPU-second, US$3.50 per GPU-hour, and budgets per fleet size at 50% of the fleet for one year. Rows up to 1,024 bits are good to a factor of about three; above, the model is an extrapolation to an order of magnitude. It contains no attack code and no cryptanalytic implementation.</p>",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "post-quantum cryptography",
+    "crypto agility",
+    "RSA",
+    "elliptic curves",
+    "number field sieve",
+    "cost model",
+    "GPU compute"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "TO-BE-FILLED: DOI of Paper A (reserved on Zenodo), e.g. 10.5281/zenodo.XXXXXXX",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "TO-BE-FILLED: DOI of Paper B (companion paper, reserved on Zenodo), e.g. 10.5281/zenodo.XXXXXXX",
+      "relation": "references",
+      "resource_type": "publication-report",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "DRAFT. Replace both TO-BE-FILLED identifiers with the reserved DOIs before upload; Zenodo rejects invalid DOIs."
+}

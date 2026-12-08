@@ -1,0 +1,1023 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{ragged2e}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage{cite}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{hyperxmp}% licence metadata (pdfcopyright, pdflicenseurl) in XMP
+% hyperxmp with some hyperref versions drops Author and Keywords from the PDF Info
+% dictionary; a \pdfinfo line after \begin{document} writes them back.
+\usepackage{bookmark}
+\usepackage{needspace}
+\usepackage{enumitem}
+\setlist{itemsep=0.2em,parsep=0pt,topsep=0pt}
+
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\emergencystretch}{3em}
+\urlstyle{same}
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{\medskipamount}
+\setlength{\LTpost}{0.4em}
+
+\newcommand{\PaperTitle}{A cryptographic emergency plan for critical infrastructure}
+\newcommand{\PaperSubtitle}{the German electricity sector as the worked case}
+\newcommand{\PdfAuthors}{Carsten Stöcker}
+\newcommand{\PaperTagline}{How to become cryptographically resilient, regardless of what comes next}
+\newcommand{\PaperSubject}{Research paper. \PaperTagline}
+\newcommand{\PaperKeywords}{critical infrastructure; electricity sector; crypto agility; emergency planning; smart metering; post-quantum cryptography; operational technology; business wallets}
+\newcommand{\PaperPrepared}{December 2026}
+\newcommand{\PaperYear}{2026}
+\newcommand{\PaperRightsHolders}{Carsten Stöcker, Spherity GmbH}
+\newcommand{\LicenseURL}{https://creativecommons.org/licenses/by/4.0/}
+
+\hypersetup{
+  pdftitle={\PaperTitle: \PaperSubtitle},
+  pdfauthor={\PdfAuthors},
+  pdfsubject={\PaperSubject},
+  pdfkeywords={\PaperKeywords},
+  pdfcopyright={Copyright \PaperYear\space \PaperRightsHolders. Except where otherwise noted, this work is licensed under CC BY 4.0.},
+  pdflicenseurl={\LicenseURL}
+}
+
+\title{\textbf{\PaperTitle}\\[0.4em]
+  \large \PaperSubtitle\\[0.7em]
+  \normalsize\itshape \PaperTagline}
+
+\author{%
+  Carsten Stöcker\\Spherity GmbH\\\texttt{carsten.stoecker@spherity.com}%
+}
+\date{\small Prepared: \PaperPrepared}
+
+% Full-width abstract (article's abstract without the quotation margins), so the title page holds abstract and keywords.
+\makeatletter
+\renewenvironment{abstract}{\vspace{0.25\baselineskip}\small\begin{center}\bfseries\abstractname\end{center}\vspace{-0.5em}\setlength{\parindent}{1.5em}\setlength{\parskip}{0pt}\ignorespaces}{\par}
+\makeatother
+
+% CC BY 4.0 block, directly beneath the prepared date.
+% Badge: vector CC BY 88x31 button from the doclicense package of TeX Live, saved as assets/cc-by-4.0.pdf.
+\newcommand{\LicenseBlock}{%
+  \begin{center}
+    \begin{minipage}{0.88\textwidth}
+      \centering
+      \href{\LicenseURL}{%
+        \includegraphics[width=2.35cm,keepaspectratio]{assets/cc-by-4.0.pdf}}\\[-0.15em]
+      {\scriptsize Except where otherwise noted, this work is licensed under the
+      \href{\LicenseURL}{Creative Commons Attribution 4.0 International License (CC BY 4.0)},
+      \url{https://creativecommons.org/licenses/by/4.0/}.
+      \textcopyright{} \PaperYear\ \PaperRightsHolders. Quotations and third-party material
+      remain the property of their owners.\par}
+    \end{minipage}
+  \end{center}
+  \vspace{0.15em}%
+}
+
+\begin{document}
+\pdfstringdef\PBauthor{\PdfAuthors}\pdfstringdef\PBkeywords{\PaperKeywords}%
+\pdfinfo{/Author (\PBauthor) /Keywords (\PBkeywords)}% Info entries lost with hyperxmp
+\maketitle
+\vspace{-1.6\baselineskip}% less space below the title block
+\LicenseBlock
+\vspace{-0.6\baselineskip}%
+
+\begin{center}
+  \small
+  Version 1.0, 7 December 2026. AI-assisted (see Declarations).
+\end{center}
+
+\vspace{-0.4\baselineskip}\thispagestyle{empty}% title page carries no page number, so the keywords line cannot collide with it
+\begin{abstract}
+On 2 December 2026 the US National Cyber Director's office, the NSA and CISA stated that US companies ``have disclosed discoveries that impact the security of some cryptography currently in use''. They did not say what was discovered and added that the advances ``do not present an immediate and widespread threat''~\cite{us-joint-2026}; yet the NSA advised owners of national security systems to ``immediately accelerate'' the transition to post-quantum cryptography, and NIST told organisations to ``aggressively accelerate'' theirs~\cite{nsa-pr-2026,nist-statement-2026}. On 3 December the German BSI advised a ``zügigen und konsequenten Umstieg auf quantensichere Kryptografie'' [swift and consistent move to quantum-safe cryptography]~\cite{bsi-pm-2026}. Within a day one browser vendor announced that it intends to stop trusting certificate-authority keys on P-256 from 15 March 2027; a second said it was evaluating interim measures~\cite{chrome-2026,mozilla-2026}. On 5 December the two AI laboratories behind the findings said they had reported them to the US government and that they ``do not affect NIST's post-quantum standards''~\cite{anthropic-openai-2026}. Nothing public that we could find indicates that operators of critical infrastructure outside the United States were told what was found. Much of their cryptography sits in hardware that cannot be changed in months. On 7 December the EU cybersecurity agency ENISA wrote about AI and ``certain categories of post-quantum algorithms''. It recommended crypto agility, combining algorithms and an inventory of cryptographic dependencies; it did not mention the US statement~\cite{enisa-ai-pqc-2026}. Nor does the EU list of agreed cryptographic mechanisms of 3 December, which omits AI too and, in our reading, does not reflect the December discoveries~\cite{eccg-acm3}. We argue that this is the new normal in the age of what the White House calls ``Super Intelligence'': cryptography becomes a perishable asset, and operators need an emergency plan now and high-speed crypto agility under rehearsed governance as the durable answer.
+
+This paper asks what such an operator should do, with the German electricity sector as its case. From public specifications we compile an inventory of its cryptography by process. One 256-bit curve, brainpoolP256r1, carries the AS4 market communication, the smart meter gateways and their channel to the small devices behind them; the AS4 profile fixes it and names no alternative~\cite{as4-profil-12}. Outside AS4, signed e-mail uses RSA with at least 3072 bits, and the optional SFTP route uses P-256~\cite{bdew-uew-110,tso-fpm-22}. No rule in force requires grid operators to be able to change an algorithm~\cite{bnetza-itsk,enwg-5c,bsig-30,nccs,cra}. The EU coordinated post-quantum roadmap reads the Cyber Resilience Act as requiring crypto agility in products with digital elements from December 2027~\cite{eu-pqc-roadmap}; our reading differs, and neither is a legal opinion. In our assessment, the sector has what few sectors have in this form: rehearsed manual emergency procedures.
+
+We propose a cryptographic emergency plan in five phases: prepare, contain, operate in degraded mode, recover, rebuild. Availability comes first: the plan never answers a cryptographic doubt by switching grid operation off. It keeps system operation running, lets the regulator defer market processes that can wait, and moves authority to channels that do not rest on the doubted algorithm: voice call-back against an authenticated directory, pre-shared symmetric keys, and hash commitments made before the event. Section~\ref{sec:6-5} ranks the first steps with reasons; for an operator, we propose an inventory and an out-of-band fallback for the stability-critical processes. Section~\ref{sec:7} compares three structural ways out of the single-curve dependence: a new AS4 security profile and PKI; an overlay keeping AS4 but moving identity, authority and the directory to algorithm-agile organisational credentials; and replacement by wallet-to-wallet exchange under the proposed European Business Wallets regulation. In our assessment, the evidence supports starting the first two side by side now, the overlay with a pilot, and a decision on the third once that regulation is adopted and its implementing acts and post-quantum profiles exist. We test the transfer to health and transport and name the rule changes needed to prepare and rehearse the plan.
+
+The plan is a design; it has not been exercised. Of the 256-bit curves, only P-256 is named in a public measure, by one browser vendor; an NSA advisory lists all curves but P-384 and P-521, without linking them to the discoveries~\cite{nsa-immediate-2026}; that the sector's curve is exposed too is our planning assumption, and everything the paper says about 256-bit curves is conditional on an unpublished result. The author's company develops organisational wallet software and has a commercial interest in two of the three paths compared (see Declarations).
+\end{abstract}
+
+\noindent\textbf{Keywords:} critical infrastructure; electricity sector; crypto agility; emergency planning; smart metering; post-quantum cryptography; operational technology; business wallets.
+
+\clearpage
+\begingroup\setlength{\parskip}{0pt}% contents on one page
+\tableofcontents
+\endgroup
+\clearpage
+
+\section{Introduction}\label{sec:1}
+
+On 2 December 2026 three US agencies published a joint statement with the sentence: ``American SI companies have disclosed discoveries that impact the security of some cryptography currently in use''~\cite{us-joint-2026}. The statement defines SI as ``Super Intelligence (SI)''. It added that its ``current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography''~\cite{us-joint-2026}. On 5 December two US AI laboratories stated that their researchers had, ``while testing unreleased models'', ``separately found weaknesses in some of the cryptography that protects the internet'', and that the US statement referred to these discoveries. They reported them ``to the US government'' and have since worked with it, including ``close consultation on what to disclose and when''. They name no algorithm, curve or key size~\cite{anthropic-openai-2026}. On 3 December the German Federal Office for Information Security (BSI) wrote that it ``rät ... Unternehmen, Behörden und Organisationen zu einem zügigen und konsequenten Umstieg auf quantensichere Kryptografie'' [advises companies, public authorities and organisations to make a swift and consistent move to quantum-safe cryptography]. It saw ``keine unmittelbare und großflächige Gefährdung'' [no immediate and widespread threat] at present, and wrote that existing timelines would have to be ``deutlich verkürzt'' [considerably shortened] should AI models make further substantial progress. It listed as the first step: ``Kryptografische Abhängigkeiten müssen inventarisiert werden'' [cryptographic dependencies must be inventoried]~\cite{bsi-pm-2026}. The same day a browser vendor announced that it intends to stop trusting certificate-authority keys on the curve P-256 from 15 March 2027~\cite{chrome-2026}. On 7 December the EU agency for cybersecurity, ENISA, wrote about AI and ``certain categories of post-quantum algorithms''. It recommended crypto agility and the combination of algorithms, and called the mapping of cryptographic dependencies ``a solid first step''. It named no algorithm and did not mention the US statement~\cite{enisa-ai-pqc-2026}. The EU list of agreed cryptographic mechanisms was published on 3 December 2026, one day after the US statement. It mentions neither AI nor that statement (section~\ref{sec:2}).
+
+\textbf{How urgent, in their own words.} The US government, the UK, Canada, the German BSI and the laboratories chose words of urgency. By date, with the German and European wording:
+
+\begin{itemize}
+\item{} 2 December, NSA: ``NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems''. It ``advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems.''~\cite{nsa-pr-2026}
+\item{} 2 December, US joint statement: ``it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities''~\cite{us-joint-2026}.
+\item{} 2 December, UK National Cyber Security Centre: ``NCSC advises urgent action on migration to post-quantum cryptography''~\cite{ncsc-urgent-2026}.
+\item{} 3 December, NIST: the private and public sectors should ``take two actions with both urgency and care. First, organizations should aggressively accelerate their planned transition to post quantum cryptography (PQC), emphasizing and prioritizing high-risk and critical applications and systems.''~\cite{nist-statement-2026}
+\item{} 3 December, BSI: headline ``BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie'' [BSI advises a swift and consistent move to quantum-safe cryptography]. ``Anwendungsfälle mit hohem Risiko sollten so früh wie möglich auf quantensichere Verfahren umgestellt werden.'' [High-risk use cases should be moved to quantum-safe methods as early as possible.] It saw no immediate and widespread threat at present and gave no new date~\cite{bsi-pm-2026}.
+\item{} 5 December, Chief of the UK Secret Intelligence Service: ``Act now: whether a state, business or individual, please follow your national cyber security guidance''. The service is tracking risks to ``the cryptography which underpins our economy''~\cite{sis-doha-2026}.
+\item{} 5 December, Canadian Centre for Cyber Security: ``Waiting is not an option.''~\cite{cccs-ai-2026}
+\item{} 5 December, the two laboratories: they are ``aggressively bringing forward the migration of our own systems from several years out to the first half of 2027''~\cite{anthropic-openai-2026}.
+\item{} 7 December, ENISA: it recommends crypto agility, the combination of algorithms and an inventory of dependencies. It sets no date and uses no such wording~\cite{enisa-ai-pqc-2026}.
+\end{itemize}
+
+The urgency is not about a break today. The same sources say that the advances ``do not present an immediate and widespread threat''~\cite{us-joint-2026} and ``aren't an immediate threat to the public''~\cite{anthropic-openai-2026}. It is about being ready before the next result arrives. Read together, the statements ask for more than a faster migration:
+
+\begin{itemize}
+\item{} \textbf{Speed.} Migrations planned over years are to be accelerated ``immediately'' and ``aggressively''.
+\item{} \textbf{Preparedness.} ENISA wants organisations to ``be ready to act if and when needed''~\cite{enisa-ai-pqc-2026}.
+\item{} \textbf{Risk analysis.} ENISA recommends ``a risk-based approach''; NIST asks to prioritise ``high-risk and critical applications and systems''~\cite{enisa-ai-pqc-2026,nist-statement-2026}.
+\item{} \textbf{Monitoring.} ENISA ``has been monitoring the latest developments''~\cite{enisa-ai-pqc-2026}. For an operator, monitoring starts with the inventory of its own cryptography (O1).
+\item{} \textbf{Governance.} Someone must be authorised to declare an algorithm doubtful and to switch a channel off. Canada's cyber centre asks organisations to ``Designate an executive lead, establish governance''~\cite{cccs-ai-2026}. For the German electricity sector, trigger levels and who declares them are still to be set (S3; section~\ref{sec:9}).
+\item{} \textbf{Emergency planning.} The NSA advisory concedes: ``Some systems cannot be remediated immediately.''~\cite{nsa-immediate-2026} None of these statements says what an operator should do if an algorithm is broken before it has been replaced. That gap is the subject of this paper.
+\end{itemize}
+
+In our reading, the words ``immediately'' and ``aggressively'' come from US bodies and from the laboratories, which reported the weaknesses to the US government; we could not verify which agencies saw the content. The UK and Canadian bodies also call for action now, and the BSI advises a swift and consistent move, with high-risk use cases first. ENISA, which does not say whether it was informed, sets no date and uses no wording of urgency. An operator follows its national authority. In our assessment it should start now with the steps that cost little whatever the result is: the inventory (O1), which the BSI names as the first step, and the out-of-band fallback (O2). The sector's first step, a second algorithm family (S1), should not wait for a European deadline either (section~\ref{sec:6-5}, Table~\ref{tab:priorities}). This is consistent with the BSI's advice.
+
+\textbf{A new normal: cryptography in the age of Super Intelligence.} The joint statement, as published by the White House, says that ``Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation since the Industrial Revolution''. It says that the latest generation of SI models has ``demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics'', and that ``These problem-solving capabilities have real implications for the digital security systems'' that secure communications and other digital infrastructure~\cite{us-joint-2026}. The statement also speaks of ``the rapid evolution of SI'' and of ``the inevitable widespread use of SI capabilities, including by cybercriminals and our adversaries''~\cite{us-joint-2026}. NIST finds it ``both prudent and urgent'' that NIST and the cryptography community ``re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to be adequate''~\cite{nist-statement-2026}. The laboratories write that ``AI is advancing quickly, and American labs are not the only research labs''~\cite{anthropic-openai-2026}.
+
+We take the White House at its word on what this means for planning. In our assessment, December 2026 is a turning point, not an incident, and from now on an operator should treat cryptography as a perishable asset: it should plan as if any algorithm in use, a post-quantum one included, could lose its security margin at the pace of AI development, with little warning or none. In December one browser vendor announced its measure within a day of the US statement, and nothing public that we could find indicates that operators outside the United States were told what was found. Whoever plans for one more orderly migration plans for the last crisis.
+
+One more migration to a new fixed algorithm does not answer this. A standing capability does, and two parts of it are central. The first is high-speed crypto agility: the ability to replace an algorithm across a sector's systems in days to weeks, not in the years a migration takes today. The German electricity sector is far from that. One curve carries its market communication, its smart meter gateways and their channel to small devices (finding 1); the AS4 profile names no alternative (finding 2); and field devices stay on their update channels for years to decades (Table~\ref{tab:update-channels}). The second is governance: rules agreed and rehearsed in advance on who may declare an algorithm doubtful, on what evidence, and how fast that decision reaches every operator and device. The plan prepares this in phase 0 with trigger levels and who declares them (S3), and section~\ref{sec:9} proposes the rules: trigger levels bound to advisories, an authenticated message on the existing channel from the authority to the operators, and a yearly sector exercise. Agility without governance is a capability that nobody is authorised to use. Governance without agility is a decision that nobody can carry out. The emergency plan of this paper is the bridge for a sector whose public rules show neither yet: it keeps operations running while the algorithm cannot be changed quickly. In full, a standing capability consists of what the December statements ask for: speed (high-speed crypto agility), preparedness and emergency planning, governance, risk analysis and monitoring. For critical infrastructure, high-speed crypto agility and the governance to use it are no longer good practice. In our assessment, they are becoming a condition of safe operation, and an emergency plan is what protects operations until both exist.
+
+The question for an operator of critical infrastructure is concrete. What do I do if the curve in my market communication, my smart meter gateways and my control boxes can no longer be trusted, and I learn it from the press?
+
+Migration guidance does not answer this. It assumes a known threat and a known date, and it describes how to replace algorithms in an orderly way over years. In our assessment, hardware in the field cannot be migrated in the time between an advisory and a break. What an operator needs for that interval is not a migration plan. It is an emergency plan: a way to keep the system stable and its commands authentic while the cryptography is in doubt.
+
+Such plans exist in this sector for other events. Transmission system operators, and the distribution system operators, significant grid users and restoration service providers in the restoration plan, must keep a voice communication system with 24 hours of backup power; transmission system operators must also keep a geographically separate backup control room (Regulation (EU) 2017/2196, Articles 41 and 42)~\cite{ncer}. Distribution operators pass emergency instructions down a cascade over a channel agreed in advance, which may be telephone with voice recording~\cite{kaskade-lf6}. Black-start capability is tested at least every three years (Regulation (EU) 2017/2196, Article 44)~\cite{ncer}. In the public rules we examined, this discipline has not yet been applied to cryptography; in our reading, because until now a cryptographic failure was a slow, announced event.
+
+This paper offers four things: an inventory of the sector's cryptography from public sources; a plan in five phases; a comparison of structural paths out of the dependence on one curve; and the rule changes that would make the plan real. It does not offer knowledge of the undisclosed result.
+
+\Needspace{5\baselineskip}
+\textbf{Research questions.}
+
+\begin{itemize}
+\item{} \textbf{RQ1.} Which cryptographic mechanisms carry which processes of the sector, and which of them share one algorithm?
+\item{} \textbf{RQ2.} How fast can each of them change, given its update channel and its certificate and device lifetimes?
+\item{} \textbf{RQ3.} Which information must stay authentic for the system to stay stable, and which can be deferred?
+\item{} \textbf{RQ4.} What does a staged emergency plan look like that keeps the service running when a signature or key-agreement algorithm in the field is in doubt?
+\item{} \textbf{RQ5.} Which parts of the plan transfer to health and to transport?
+\item{} \textbf{RQ6.} Which rules would have to change so that the plan is prepared and rehearsed before it is needed?
+\item{} \textbf{RQ7.} Which structural paths would remove the dependence on one algorithm, and how do they compare in agility, availability and readiness?
+\end{itemize}
+
+\textbf{Method.} We analyse public specifications, regulations and agency statements, each quoted and dated. We map them to the model of the companion paper~\cite{paperA}: exposure classes, update channels, a time rule and agility levels, all restated briefly below. The plan is derived from that mapping and from the sector's existing emergency rules. The paper contains no new cryptanalysis and no attack instructions. Consequences are described at the level of processes, not of individual installations. Standards show what is permitted or required, not what is installed; where no fleet inventory exists, we say so.
+
+\section{The threat in brief}\label{sec:2}
+
+This section gives the minimum a reader needs who has not read the companion paper.
+
+\textbf{What is known.} The agencies' statement exists; the content of the result does not. One browser vendor acted on authority keys on P-256; another wrote that ``[t]he nature of the discoveries has not been disclosed'' to it~\cite{chrome-2026,mozilla-2026}. The two laboratories whose researchers found the weaknesses say that they ``are in the underlying mathematics and have always existed''. They state: ``These findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public.'' Their statement names no government other than the US government, to which they reported, and they are ``not publishing our methods or exact discovery timelines''. They add: ``AI is advancing quickly, and American labs are not the only research labs.'' The weaknesses are, they write, ``unrelated to'' one laboratory's ``recent papers on lattice cryptography''~\cite{anthropic-openai-2026}. In our reading, the sentence on other laboratories supports the premise of this paper: an operator cannot wait for a disclosure. Three readings fit this evidence: the US advisory restates existing policy~\cite{nsa-immediate-2026}; a result against 256-bit curves exists; or a result exists against a narrower system and is not a general attack. They can coexist.
+
+\textbf{The European position.} Two European documents of the same week bear on the event. The first is version 3.0 of the Agreed Cryptographic Mechanisms, published by ENISA~\cite{eccg-acm3}. The Member States' sub-group on cryptography of the European Cybersecurity Certification Group keeps this list of the mechanisms that European Common Criteria certification accepts. It is guidance: ENISA's report on its public review states that the list ``has been adopted as guidance under EUCC and is not mandatory under the scheme itself''~\cite{enisa-acm-review-2026}. The report says this of the list as adopted with version 2.0. ENISA's certification page lists version 3.0 as the applicable version~\cite{enisa-eucc-crypto}. We could not verify that version 3.0 has been formally adopted as guidance in the same way. Version 3.0 moves every elliptic curve of the earlier list, brainpoolP256r1 and P-256 as well as the 384-bit and larger curves, from ``recommended'' in version 2.0~\cite[section 4.3]{eccg-acm2} to ``admissible'', with acceptance ``at least to 2033'' for all of them~\cite[sections 1.1 and 4.3]{eccg-acm3}. RSA and the finite-field groups moved from ``recommended'' to ``admissible'' in the same step~\cite[sections 4.1 and 4.2]{eccg-acm2}~\cite[sections 4.1 and 4.2]{eccg-acm3}. The list gives no reason for this change. The only threat to elliptic curves that it names is the quantum threat~\cite[note 39]{eccg-acm3}. In our reading, the change answers the quantum threat, which affects all of these mechanisms. The list's draft was in public consultation from 2 June to 31 July 2026~\cite{enisa-acm-review-2026}. The final text was published on 3 December 2026, one day after the US statement~\cite{eccg-acm3}. It mentions neither AI nor that statement. It places the curves among the admissible mechanisms ``not expected to become vulnerable in the near future''~\cite[section 1.1]{eccg-acm3}. In our reading, the list does not reflect the discoveries reported in December, and ``at least to 2033'' is not an assessment made with knowledge of them. An operator should not plan on that date. The list has its own rule for new attacks: after ``a significant improvement of relevant cryptanalytic attacks'' the sub-group will generally ``speed up the expiration of some agreed admissible mechanisms'', and it may remove an algorithm ``in an accelerated fashion'' when an improvement ``poses an immediate practical threat''~\cite[section 1.1]{eccg-acm3}. Whether it applies that rule is the sub-group's decision. In our reading, a confirmed result against elliptic curves would fall under it. In our assessment, the European status of the sector's curve is therefore open, and a change before the regular two-year revision is possible. The list is silent on the question that our curve assumption answers (below). The second document is a news item of ENISA of 7 December 2026. It has no legal effect. ENISA writes that it has been monitoring ``frontier AI and its potential impact on certain categories of post-quantum algorithms''. It recommends crypto agility, the combination of ``two or more cryptographic methods or algorithms'' and the mapping of cryptographic dependencies, and it ``advises that national authorities recommendations [sic] are followed''~\cite{enisa-ai-pqc-2026}. It names no algorithm, curve or result. When it refers to AI, ENISA's item speaks only of ``certain categories of post-quantum algorithms'' and does not say which. The laboratories state that their findings do not affect NIST's post-quantum standards. In our reading, ENISA's item therefore does not address the weaknesses they reported. It does not mention the US statement, and it does not say whether ENISA, the Commission or the Member States were informed of what was found. In our reading, two things follow for an operator in the German electricity sector. The European advice matches the first steps of the plan: an inventory (O1 in Table~\ref{tab:priorities}), systems that can change their algorithms, and a second algorithm family beside the curve (S1). And neither document confirms or excludes a weakness of brainpoolP256r1, or sets a migration date.
+
+\textbf{Two threats.} The NSA names them: ``Harvest Now, Decrypt Later'' and ``Trust Now, Forge Later''~\cite{nsa-armor-2026}. For infrastructure the second matters more. A decrypted archive is a loss of confidentiality at some later date. A forged signature on a command is an active event with immediate physical effect.
+
+\textbf{Exposure classes.} We sort algorithms by the resource that threatens them.
+
+\begin{longtable}{@{}P{\dimexpr 0.10\linewidth-2\tabcolsep\relax}P{\dimexpr 0.38\linewidth-2\tabcolsep\relax}P{\dimexpr 0.52\linewidth-2\tabcolsep\relax}@{}}
+\caption{Exposure classes~\cite[section 3.1]{paperA}. The RSA boundary between classes A and D is derived in the companion paper~\cite[sections 3.1 and 4.3]{paperA}. In class C, no published finding names these algorithms as affected; only P-256 is named in a public measure, by one browser vendor~\cite{chrome-2026}; an NSA advisory lists every curve other than P-384 and P-521 as outside its approved suites, without linking them to the discoveries~\cite{nsa-immediate-2026}; the other members, brainpoolP256r1 among them, are in the class by size.}\label{tab:exposure-classes}\\
+\toprule
+\textbf{Class} & \textbf{Meaning} & \textbf{Members}\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Class} & \textbf{Meaning} & \textbf{Members}\\
+\midrule
+\endhead
+\midrule\multicolumn{3}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+A & Within reach of compute today (estimated) & RSA up to about 1,320 bits (in deployed systems, RSA-1024 and below), 1024-bit Diffie-Hellman groups, SHA-1 (collisions)\\
+\addlinespace[0.25em]
+B & Weakened by a published attack & RSA behind a raw signing interface, any size\\
+\addlinespace[0.25em]
+C & Possibly affected, not confirmed (planning assumption) & P-256 (named in a browser vendor's announced measure); by size: Curve25519, brainpoolP256r1, secp256k1, SM2; pairing curves\\
+\addlinespace[0.25em]
+D & Beyond the compute that exists today; a quantum attack is known & RSA above about 1,320 bits (low margin below 2,048 bits; rule in the companion paper), P-384\\
+\addlinespace[0.25em]
+E & Theoretical attack only & ML-KEM, ML-DSA\\*
+\addlinespace[0.25em]
+F & No attack that reduces the security of the full algorithm in practice & AES-256, SHA-2, SHA-3, hash-based signatures\\
+\end{longtable}
+
+Class C is conditional. No published finding names these algorithms as affected, except that one browser vendor named P-256 in a public measure~\cite{chrome-2026}; we treat the class as possibly affected for planning. Its members differ in structure, and a result on one says nothing certain about another. The NSA advisory issued with the US statement goes wider. In its inventory step it asks organisations to check particularly for ``algorithms not approved in CNSA 2.0 or CNSA 1.0'', the NSA's algorithm suites for national security systems. Its examples include ``elliptic curves other than P-384 or P-521 for ECDH or ECDSA''~\cite{nsa-immediate-2026}. brainpoolP256r1 falls in that class. The advisory lists these curves as outside its approved suites; it does not say that the discoveries concern them. The statement of ENISA of 7 December names no algorithm~\cite{enisa-ai-pqc-2026}. We treat the sector's curve, brainpoolP256r1, as exposed by assumption: it is a prime-field curve of the same size, and an operator cannot wait to learn whether a result on P-256 carries over to it. In our reading, the NSA advisory supports this assumption; it does not prove it. Everything this paper says about brainpoolP256r1 is therefore conditional on a result that has not been published.
+
+\textbf{Direction of travel.} In our assessment, in 2026 no published result made a deployed algorithm stronger; several moved one to a worse class or shortened its expected life. Keys in the field do not change by themselves. A private estimate of when a threat arrives is therefore more likely to be too late than too early.
+
+\textbf{The design adversary.} We plan against an adversary that breaks one family of algorithms with an undisclosed method at an unknown time. The companion paper calls it $A_{\mathrm{math}}$ and gives planning ranges for seven scenarios to 2029 or 2030; several of them involve a break in one family at an unknown time. No single scenario needs to be likely for the conclusion: the plan must work without knowing which family fails, or when.
+
+\section{Cryptography in critical infrastructure: what is deployed and why it cannot change quickly}\label{sec:3}
+
+\subsection{Update channels}\label{sec:3-1}
+
+How fast an algorithm can be withdrawn depends on the channel through which the system that uses it is updated.
+
+\begin{longtable}{@{}P{\dimexpr 0.30\linewidth-2\tabcolsep\relax}P{\dimexpr 0.40\linewidth-2\tabcolsep\relax}P{\dimexpr 0.30\linewidth-2\tabcolsep\relax}@{}}
+\caption{Update channels, adapted from~\cite[section 5.1]{paperA} (examples chosen for critical infrastructure).}\label{tab:update-channels}\\
+\toprule
+\textbf{Channel} & \textbf{Example} & \textbf{Time to change an algorithm}\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Channel} & \textbf{Example} & \textbf{Time to change an algorithm}\\
+\midrule
+\endhead
+\midrule\multicolumn{3}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+U1 Server configuration & Market-communication servers, cloud key management, organisational wallets & Days to weeks\\
+\addlinespace[0.25em]
+U2 Software with over-the-air update & Phones, browsers, apps & Weeks to months\\
+\addlinespace[0.25em]
+U3 Firmware with a fixed root of trust & Controllers, gateways, vehicles, IoT devices & Years; may need hardware replacement\\
+\addlinespace[0.25em]
+U4 Issued physical credentials & Identity cards, health cards, payment cards & One reissue cycle: about 3 to 10 years\\
+\addlinespace[0.25em]
+U5 Embedded infrastructure without remote update & Meters, industrial plant, satellites & 15 to 25 years\\
+\addlinespace[0.25em]
+U6 Records already signed & Contracts, certificates, logs & Cannot be changed; only re-anchored before the break\\*
+\addlinespace[0.25em]
+U7 Systems without an upgrade authority & Public ledgers & Bounded by social coordination\\
+\end{longtable}
+
+\subsection{The update paradox}\label{sec:3-2}
+
+A device without remote update cannot be fixed. A device with remote update trusts a firmware signature, and if that signature algorithm falls, the update channel becomes the attack path. The remedy and the risk travel through the same key.
+
+The agencies describe the same problem. The Australian and US agencies wrote in November 2026: ``Hardware trust anchors can lock in cryptographic choices and constrain transition pathways''; in systems such as industrial control ``cryptography is often embedded, difficult to update and tied to long asset lifecycles''; firmware ``may require device replacement if not designed for cryptographic agility''~\cite{acsc-vendor-2026}.
+
+\Needspace*{0.15\textheight}
+\subsection{What is deployed}\label{sec:3-3}
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.13\linewidth-2\tabcolsep\relax}P{\dimexpr 0.43\linewidth-2\tabcolsep\relax}P{\dimexpr 0.10\linewidth-2\tabcolsep\relax}P{\dimexpr 0.12\linewidth-2\tabcolsep\relax}P{\dimexpr 0.22\linewidth-2\tabcolsep\relax}@{}}
+\caption{Critical-infrastructure map. Aviation and maritime are not in the table; section~\ref{sec:8-2} gives first, partly unverified evidence for aviation. For every row the standard shows what is permitted, not what is installed.}\label{tab:ci-map}\\
+\toprule
+\textbf{Sector} & \textbf{Function and algorithm} & \textbf{Class} & \textbf{Channel} & \textbf{Evidence}\\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Sector} & \textbf{Function and algorithm} & \textbf{Class} & \textbf{Channel} & \textbf{Evidence}\\
+\midrule
+\endhead
+\midrule\multicolumn{5}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+IoT devices & The smart-home standard Matter uses P-256, AES-CCM with 128-bit keys and SHA-256; a device attestation certificate may have no expiry date. One market forecast of October 2025 expected 21.1 billion connected IoT devices by the end of 2025 & C & U3, U5 & \cite{silabs-matter,google-matter};~\cite{iotanalytics-2025}\\
+\addlinespace[0.25em]
+Energy (Germany) & brainpoolP256r1 for AS4 market communication, smart meter gateways and controllable devices; European grid data exchange under RSA-2048 & C, D & U1, U3, U5 & Section~\ref{sec:4}\\
+\addlinespace[0.25em]
+Health (Germany) & Health cards use brainpoolP256r1 keys (admissible under the gematik specification to the end of 2029 or later); the RSA-2048 keys that older cards also carry have not been admissible under it since the end of 2025, but a transitional rule let RSA-only practitioner and institution cards be used until 30 June 2026; connectors and readers in every practice & C, D & U3, U4 & \cite{gemspec-krypt};~\cite{gematik-rsaecc-2025} for the transitional rule; not verified for the practices\\
+\addlinespace[0.25em]
+Road transport & Vehicle messages signed with ECDSA; where encryption is used it is ECIES; smart tachographs must support six curves from 256 to 521 bits; the European root in use since June 2018 is on brainpoolP256r1, with a certificate valid for 34 years and 3 months & C, D & U3, U5 & \cite{etsi-103097,reg-2016-799};~\cite{erca-root} for the root curve and dates\\*
+\addlinespace[0.25em]
+Rail and navigation & Train-control keys distributed online over TLS 1.2 or 1.3 with ECDSA or RSA certificates; mandatory curves secp256r1 (the default) and brainpoolP256r1 (ERTMS SUBSET-137 and SUBSET-146, v4.0.0); Galileo message authentication on ECDSA P-256 & C, D & U3, U5 & \cite{subset-137,subset-146};~\cite{osnma-q1-2026}\\
+\end{longtable}
+\endgroup
+
+IoT devices come first because they recur in every sector below them: fixed roots of trust, long service lives, updates that depend on the key under threat, and no owner who can list them. The Cyber Resilience Act sets a support period of ``at least five years'' and asks for ``state of the art mechanisms''~\cite[Article 13(8) and Annex I]{cra}. It does not require that algorithms can be changed (our reading; not a legal opinion); the EU coordinated roadmap for post-quantum cryptography reads it differently (section~\ref{sec:9}).
+
+\subsection{The time rule}\label{sec:3-4}
+
+Let \texttt{H} be the time an asset must stay confidential or verifiable, \texttt{M} the time needed to migrate it, and \texttt{T} the earliest credible date of the threat. Migrate first where \texttt{H + M > T}. Those outside the first circle of disclosure cannot observe \texttt{T}, so \texttt{M} is the only variable they control. Where \texttt{M} cannot be made short, as in fielded hardware, the sector needs a way to operate while \texttt{M} runs. That is the purpose of the plan in section~\ref{sec:6}.
+
+\Needspace*{0.15\textheight}
+\subsection{Agility levels}\label{sec:3-5}
+
+\begin{longtable}{@{}P{\dimexpr 0.12\linewidth-2\tabcolsep\relax}P{\dimexpr 0.88\linewidth-2\tabcolsep\relax}@{}}
+\caption{Agility levels~\cite[section 8.6]{paperA}. Critical infrastructure today sits mostly at G0 and G1.}\label{tab:agility-levels}\\
+\toprule
+\textbf{Level} & \textbf{Property}\\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Level} & \textbf{Property}\\
+\midrule
+\endhead
+\midrule\multicolumn{2}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+G0 & Algorithm fixed in the design\\
+\addlinespace[0.25em]
+G1 & Algorithm identified and negotiable\\
+\addlinespace[0.25em]
+G2 & Several algorithms in parallel; the verifier requires all\\
+\addlinespace[0.25em]
+G3 & Key and algorithm rotation without change of identifier\\
+\addlinespace[0.25em]
+G4 & Algorithm policy published as data and enforced by verifiers, with sunrise and sunset dates\\
+\addlinespace[0.25em]
+G5 & Root of trust can migrate without a single external party\\*
+\addlinespace[0.25em]
+G6 & Evidence renewal: old signatures re-anchored before the break\\
+\end{longtable}
+
+\section{Case study: the German electricity sector}\label{sec:4}
+
+\textbf{Why this sector.} It combines what the companion paper describes in general: one curve across a whole sector, cryptography in fielded hardware, physical consequences, and no legal duty in force to be agile. It also has rehearsed manual procedures for emergencies, which, in our assessment, few other sectors have in this form.
+
+\subsection{Structure}\label{sec:4-1}
+
+\begin{itemize}
+\item{} 4 transmission system operators (TSOs) and 842 distribution system operators (DSOs)~\cite{bnetza-mb-2026}.
+\item{} 54.1 million metering locations, of which 3.17 million (5.9\%) had smart metering systems at 30 June 2026; the target is 90\% of mandatory cases by 2032~\cite{bnetza-rollout-2026}.
+\item{} 536,387 market locations with controllable consumption devices under the §~14a rules in force since 2024 (heat pumps, charging points, storage, cooling) at the end of 2025; about 1.8 million further devices fall under the older scheme (the report's figure counts them as market locations)~\cite{bnetza-mb-2026}.
+\item{} We found no official count of market participants. In 2026, 6,100 companies reported data to the joint electricity and gas monitoring~\cite{bnetza-mb-2026}. A certificate vendor counted 4,598 valid AS4 certificate triples in the public directory on 21 March 2024 and estimated that about 84\% of electricity market partners held one~\cite{zertificon-2024}.
+\end{itemize}
+
+\Needspace*{0.3\textheight}
+\subsection{Cryptography by process}\label{sec:4-2}
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.12\linewidth-2\tabcolsep\relax}P{\dimexpr 0.23\linewidth-2\tabcolsep\relax}P{\dimexpr 0.27\linewidth-2\tabcolsep\relax}P{\dimexpr 0.08\linewidth-2\tabcolsep\relax}P{\dimexpr 0.13\linewidth-2\tabcolsep\relax}P{\dimexpr 0.17\linewidth-2\tabcolsep\relax}@{}}
+\caption{Cryptography by process.}\label{tab:crypto-by-process}\\
+\toprule
+\textbf{Process} & \textbf{Mechanism} & \textbf{Algorithms} & \textbf{Class} & \textbf{Agility} & \textbf{Evidence}\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Process} & \textbf{Mechanism} & \textbf{Algorithms} & \textbf{Class} & \textbf{Agility} & \textbf{Evidence}\\
+\midrule
+\endhead
+\midrule\multicolumn{6}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Market communication over AS4 & The sector PKI of the security agency (Smart Metering PKI); one certificate triple per market-partner identifier & Signature: ECDSA; ``Die zu verwendende Kurve MUSS BrainpoolP256r1 sein'' [the curve to be used MUST be BrainpoolP256r1]. Key agreement: ECDH-ES. Encryption: AES-128-GCM & C & G0 & AS4 profile 1.2~\cite{as4-profil-12}\\
+\addlinespace[0.25em]
+Schedules, backup route & Signed and encrypted e-mail, kept ``als verpflichtender Backup-Weg im Fehlerfall'' [as a mandatory backup route in case of failure] & RSA with at least 3072 bits (RSASSA-PSS, RSAES-OAEP); AES-CBC with 128, 192 or 256-bit keys & D & A second family exists, by history and not by design & \cite{tso-as4-faq} for the route (TSO FAQ of April 2024; current practice not verified);~\cite{tso-fpm-21,tso-fpm-22} for the algorithms (TSO rules for the schedule process, v2.1 and v2.2)\\
+\addlinespace[0.25em]
+Smart meter gateways & TLS, content signatures, a security module & brainpoolP256r1 for content; AES-128 & C & G1 & \cite{bsi-tr-03116-3}\\
+\addlinespace[0.25em]
+Sector PKI & Root, sub-authorities, end entities & The guideline plans a move of the root from 384 to 512 bits and of the sub-authorities from 256 to 384 bits with the scheduled root change (table dates: from 2025); end-entity certificates stay on brainpoolP256r1. The current root certificate, of 27 August 2025, uses brainpoolP512r1. We did not decode the earlier root, so the move itself is inferred from the plan & C, D & A step-up within one family (G3), in place for the root & \cite{bsi-tr-03116-3,sm-root-sn4} for the plan and the root certificate; not verified whether the sub-authorities have moved\\
+\addlinespace[0.25em]
+Control of small devices (§~14a) & Control box behind the gateway, with a communication adapter under BSI TR-03109-5; the gateway's TLS channel ends in the box. Towards the device, the sector recommendation prefers TLS under TR-03116-3 with X.509 certificates; control by relay is also possible & As gateway on the gateway side; a relay contact carries no key (our assessment) & C & As gateway & \cite{vde-fnn-2024} (recommendation of October 2024 by VDE FNN, the grid technology forum of the German electrical engineering association); not verified for installed devices and key sizes\\
+\addlinespace[0.25em]
+Grid control protocols & IEC 62351 over IEC 60870-5, TASE.2, IEC 61850 & X.509 with ``digital signatures (RSA, ECDSA) and Diffie Hellman''; a post-quantum transition ``has started'' & C, D & Standard work in progress & \cite{siemens-62351} (industry presentation)\\*
+\addlinespace[0.25em]
+European TSO data exchange (ENTSO-E ECCo SP / ECP platform, documentation of 2023) & Three certificates per component & RSA with 2048 bits; AES-256 & D & Certificates renewed every 11 months & \cite{entsoe-ecco}\\
+\end{longtable}
+\endgroup
+
+Two details of the specifications matter for what follows.
+
+The market-communication profile expects that weaknesses will be found and says what should happen then: such discoveries ``SOLLTEN zu Überarbeitungen dieser Spezifikation führen'' [SHOULD lead to revisions of this specification]~\cite[section 2.2.6]{as4-profil-12}. A revision is the only mechanism. The profile contains no negotiation and no second algorithm.
+
+The technical guideline for the gateways shows foresight: ``Um eine einfache Migration auf andere Verfahren zu ermöglichen, MUSS das Sicherheitsmodul eines Smart-Meter-Gateways'' [to enable a simple migration to other mechanisms, the security module of a smart meter gateway MUST] support key generation, key agreement and signatures on the curves of its Table 4: brainpoolP256r1, brainpoolP384r1, brainpoolP512r1, P-256 and P-384~\cite{bsi-tr-03116-3}. All five are classical curves.
+
+Certificate lifetimes in the sector PKI are short at the edge and long at the top: a root certificate is valid for 8 years with a private-key usage period of 3 years~\cite[Table 10]{bsi-tr-03109-4}; sub-authorities 5 years, gateway administrators 3, other end entities 2~\cite[Table 11]{bsi-tr-03109-4}. The current root certificate fits this pattern: it is valid from 27 August 2025 to 27 August 2033, and its key may sign until 27 August 2028~\cite{sm-root-sn4}.
+
+\subsection{Findings}\label{sec:4-3}
+
+\begin{enumerate}
+\item{} \textbf{One curve carries the sector.} AS4 market communication, the smart meter gateways and the gateway channel that controls small devices rest on brainpoolP256r1. The channels kept outside AS4 (remaining EDIFACT processes, Redispatch 2.0 data, the schedule emergency route) use RSA with at least 3072 bits for signed and encrypted e-mail; the SFTP route that partners may agree on uses the curve P-256~\cite{bdew-uew-110,tso-fpm-22}. Of these curves, only P-256 is named in a public measure, by one browser vendor. An NSA advisory goes wider: it lists every curve other than P-384 and P-521, brainpoolP256r1 included, as outside its approved suites, without saying that the discoveries concern them (section~\ref{sec:2}). In our assessment, if the weakness concerns 256-bit curves in general, as we assume for planning, it concerns AS4, the gateways and the gateway channel at once. The AS4 introduction of 2023 covered the electricity market processes GPKE (supplier switching), MPES (generation), WiM (metering) and MaBiS (balancing settlement) and excluded Redispatch 2.0~\cite{bdew-as4-2023}; schedules followed on 1 December 2024, with e-mail kept for emergencies~\cite{tso-as4-faq,tso-fpm-22}. These obligations rest on regulator determinations (our reading; not a legal opinion).
+\item{} \textbf{AS4 market communication has no agility and no documented fallback.} The curve is fixed in the profile. The transport rules name no alternative route; without a receipt ``gilt die Übertragung als gescheitert'' [the transmission is deemed to have failed]~\cite{as4-uew-26}.
+\item{} \textbf{The field hardware has a classical step-up, by foresight.} Security modules must support curves of 384 and 512 bits~\cite{bsi-tr-03116-3}. A move to those sizes may be possible without replacing devices; whether deployed firmware supports it is not verified. The current root of the sector PKI, of August 2025, is on brainpoolP512r1~\cite{sm-root-sn4,telesec-changelog-2025}. In our assessment, a new root alone does not show that gateways in the field can use a larger curve for their own keys. No European rule forces the step today. The Agreed Cryptographic Mechanisms of the European Cybersecurity Certification Group (v3.0, December 2026), which are guidance, still list brainpoolP256r1 as agreed (admissible, at least to 2033)~\cite{eccg-acm3}. In our reading, that status does not reflect the US statement (section~\ref{sec:2}). The list treats all curve sizes alike. The only threat to curves that it names is the quantum threat, which affects every size. In our reading, it does not address classical, AI-assisted results, for which size may matter. Its equal treatment is no argument against a larger curve, and no argument that one is enough; the decision is the sector's. The NSA advisory does treat curves differently: the only classical curves it leaves off its list of algorithms to check are P-384 and P-521~\cite{nsa-immediate-2026}. Neither is a Brainpool curve, the family the sector uses. By the advisory's wording, brainpoolP384r1 and brainpoolP512r1 are on the list too, because the NSA suites do not include them. That is a policy list for national security systems, not a finding about the security of these curves. In our reading, a step-up within the Brainpool family therefore would not satisfy the NSA's list, and it is a hedge against an unknown result, not a move to curves that a published result shows to be unaffected. The modules must also support P-384~\cite{bsi-tr-03116-3}, which the NSA's suites keep; the field test (S2) should cover it.
+\item{} \textbf{There is no post-quantum path in the field.} The technical guideline for smart metering (BSI TR-03116-3, edition 2025) lists classical mechanisms only, each with a use date of ``2030+''; it names no post-quantum mechanism~\cite{bsi-tr-03116-3}. A 2022 paper submitted to the gateway standardisation working group already warned: ``Reine Software Updatefähigkeit könnte u.\ U. nicht ausreichen'' [software update capability alone might not be enough]~\cite{impulspapiere-2022}.
+\item{} \textbf{No rule in force requires operators to be agile.} The one agility duty we found binds the gateway security module (finding 3; section~\ref{sec:4-2}). Neither the sector's security catalogue, the national implementation of NIS-2, the EU network code on cybersecurity nor the Cyber Resilience Act mandates agility, a cryptographic inventory or post-quantum migration~\cite{bnetza-itsk,enwg-5c,bsig-30,nccs,cra}. The EU coordinated roadmap for post-quantum cryptography reads the Cyber Resilience Act as requiring crypto agility in products with digital elements from December 2027~\cite{eu-pqc-roadmap}; our reading differs (section~\ref{sec:9}; not a legal opinion). ENISA recommended crypto agility to vendors on 7 December, in a news item that is not a rule~\cite{enisa-ai-pqc-2026}. The NIS-2 implementation requires concepts for the use of cryptography (§~5c(4) no.~8 EnWG for network operators, through the future catalogue; §~30(2) no.~8 BSIG is parallel)~\cite{enwg-5c,bsig-30}. The catalogues of 2015 and 2018 remain in force until a new one is issued~\cite{bnetza-itsk}. A government guideline of 11 September 2026 recommends an inventory by the end of 2026 and states that binding deadlines for critical infrastructure are still to be set~\cite{leitlinie-2026} (our reading; not a legal opinion). Under §~28(5) BSIG, §~30 BSIG does not apply to operators of energy supply networks that are subject to §§~5c to 5e EnWG. For them the duty to have concepts for cryptography will come from the IT security catalogue under §~5c EnWG~\cite{enwg-5c} (our reading; not a legal opinion).
+\item{} \textbf{The sector has rehearsed manual procedures.} Voice communication with 24 hours of backup power, a backup control room, and a cascade between grid levels are required by EU regulation and national rules~\cite{ncer,kaskade-lf6}. The TSOs' system defence plan (Systemschutzplan) sets as a minimum standard across all grid levels ``Telefonie in Kombination mit einem Aufruf über ein verifiziertes E-Mail-Postfach'' [telephony combined with a request sent through a verified e-mail mailbox]~\cite[section 9.2]{tso-ssp}. The cascade guide states that connected network operators need to exchange contact data, and its model agreement names a contact point staffed around the clock; it does not say how the contact data are authenticated~\cite[sections 4.1 and 4.4]{kaskade-lf6}. The emergency plan can build on these.
+\item{} \textbf{Systemic risk sits in the small devices.} About 3.17 million smart metering systems (3,172,579 metering locations on 30 June 2026~\cite{bnetza-rollout-2026}) are reached through one PKI, and the devices controlled through them share it. We could not find a published count of how many of the 536,387 locations with controllable devices are already controlled through a gateway. Single metering operators report tens of thousands of installed control units, about 30,000 at one operator in September 2026~\cite{metrify-2026}. In our assessment, the risk is simultaneous switching, not a single device.
+\item{} \textbf{Identity pilots exist; production use does not.} A national pilot on digital identities for energy devices (DIVE) started in 2023~\cite{dena-dive}. A data-space project tests the sector PKI and self-sovereign identity side by side~\cite[section 6.2.4]{vde-spec-90003-2}. In our search we found no production use of organisational wallets for market roles and no post-quantum field pilot.
+\end{enumerate}
+
+\subsection{Mapping to the model}\label{sec:4-4}
+
+\begin{itemize}
+\item{} \textbf{Update channels.} Market-party certificates are on U1, with a two-year lifetime~\cite[Table 11]{bsi-tr-03109-4}: fast. Gateways are on U3 with a remote update process (not verified). Security modules are on U3 to U5.
+\item{} \textbf{Migration time.} \texttt{M} for a classical step-up is bounded by one revision of the profile and one certificate cycle. \texttt{M} for a post-quantum algorithm is unknown, because no path is specified.
+\item{} \textbf{Agility today.} G0 for market communication; G1 for gateway TLS; a G3 step in the PKI, in place for the root since August 2025~\cite{sm-root-sn4}.
+\end{itemize}
+
+The sector is therefore fast where it has not prepared (market communication could change in months but has no second algorithm) and prepared where it is slow (the security modules hold larger curves but sit in the field).
+
+\section{From playbook to sector plan}\label{sec:5}
+
+The companion paper derives a playbook of nine elements from the public practice of Ethereum, a system that must migrate without an authority that can order it~\cite[sections 14 and 15]{paperA}.
+
+\begin{longtable}{@{}P{\dimexpr 0.05\linewidth-2\tabcolsep\relax}P{\dimexpr 0.32\linewidth-2\tabcolsep\relax}P{\dimexpr 0.63\linewidth-2\tabcolsep\relax}@{}}
+\caption{The nine elements.}\label{tab:nine-elements}\\
+\toprule
+\textbf{\#} & \textbf{Element} & \textbf{Equivalent for an operator}\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{\#} & \textbf{Element} & \textbf{Equivalent for an operator}\\
+\midrule
+\endhead
+\midrule\multicolumn{3}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+1 & Inventory and an exposure figure & Cryptography per process and device class, with exposure class and update channel\\
+\addlinespace[0.25em]
+2 & A named owner and a date & An accountable executive, a team, a date; reviewed at each external signal\\
+\addlinespace[0.25em]
+3 & Pre-registration & Next keys, or their hashes, published while the old keys are still trusted\\
+\addlinespace[0.25em]
+4 & A recovery anchor behind a hash & Hash commitments to critical records; pre-shared symmetric keys with key partners\\
+\addlinespace[0.25em]
+5 & A minimum package & The smallest change that lets every critical message carry a second algorithm\\
+\addlinespace[0.25em]
+6 & A conservative fallback & Hash-based signatures for roots, logs and firmware; AES-256 with pre-shared keys for critical links\\
+\addlinespace[0.25em]
+7 & An emergency procedure: freeze, prove, switch & Stop accepting the doubted algorithm; re-establish authority through the anchor; switch to pre-registered keys\\
+\addlinespace[0.25em]
+8 & Rehearsal & A yearly drill with a measured switch-over time\\*
+\addlinespace[0.25em]
+9 & Reprioritisation and calm communication & Freeze competing projects; tell partners what changes and what does not\\
+\end{longtable}
+
+The Australian LATICE framework (locate, assess, triage, implement, communicate and educate), which the joint Australian and US publication of November 2026 uses~\cite{acsc-vendor-2026}, covers elements 1, 2, 5 and 9. Elements 3, 4, 6, 7 and 8 are what an unknown threat adds.
+
+\textbf{Trigger levels.} \emph{Watch:} a credible report of a weakness. \emph{Prepare:} an agency advisory, with or without content. \emph{Act:} a confirmed break or active exploitation. For critical infrastructure, in this plan the levels are declared and withdrawn by the national authorities, bound to their advisories, and ``prepare'' starts defined actions (S3 in Table~\ref{tab:priorities}). This paper declares no level. In our assessment, December 2026 corresponds to level ``prepare'' for 256-bit curves; the declaration belongs to the national authorities (S3).
+
+\textbf{Two tiers.} The playbook applies to every organisation in a plain form (Tier 2). For critical infrastructure it becomes Tier 1, which differs in six respects.
+
+\begin{longtable}{@{}P{\dimexpr 0.18\linewidth-2\tabcolsep\relax}P{\dimexpr 0.44\linewidth-2\tabcolsep\relax}P{\dimexpr 0.38\linewidth-2\tabcolsep\relax}@{}}
+\caption{The two tiers (short form of~\cite[Table 25]{paperA}).}\label{tab:two-tiers}\\
+\toprule
+ & \textbf{Tier 1: critical infrastructure} & \textbf{Tier 2: all other organisations}\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+ & \textbf{Tier 1: critical infrastructure} & \textbf{Tier 2: all other organisations}\\
+\midrule
+\endhead
+\midrule\multicolumn{3}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+First priority & Availability and authentic commands; never switch the essential service off because of a cryptographic doubt & Authentic business records and recoverable identity\\
+\addlinespace[0.25em]
+Main threat & Forged commands, firmware and certificates; many devices acting at once & Forged signatures on contracts, credentials and updates; recorded traffic\\
+\addlinespace[0.25em]
+Inventory & Per process and device class; reported to the regulator & Cryptographic bill of materials for own systems and key suppliers\\
+\addlinespace[0.25em]
+Fallback & Rehearsed manual and voice procedures; pre-shared symmetric keys; separated control networks & Supplier updates; a second algorithm on critical artefacts\\
+\addlinespace[0.25em]
+Rehearsal & A yearly sector exercise with the regulator & A yearly internal drill\\*
+\addlinespace[0.25em]
+Who decides & The operator with the regulator and the sector association; roles fixed in advance & An accountable executive\\
+\end{longtable}
+
+Tier 1 adds four things to the nine elements: a list of information that must stay authentic (section~\ref{sec:6-1}), phases with defined actions (\ref{sec:6-2}), roles fixed in advance (\ref{sec:6-3}), and the rule that availability comes first.
+
+\section{A cryptographic emergency plan for the electricity sector}\label{sec:6}
+
+\textbf{Design goal.} Keep the system stable and commands authentic when a signature or key-agreement algorithm in the field can no longer be trusted. Availability comes first: the plan never answers a cryptographic doubt by switching the grid off. It answers by moving authority to channels that do not depend on the doubted algorithm. System operation keeps running; deferrable market processes may be suspended, by decision of the regulator (phase 1).
+
+\textbf{Main threat.} Forged authenticity, not lost confidentiality: a forged control command, schedule, redispatch instruction, gateway administration command, firmware update or certificate. The systemic case is many small devices switched at the same moment.
+
+\Needspace*{0.15\textheight}
+\subsection{Information that must stay authentic}\label{sec:6-1}
+
+\begin{longtable}{@{}P{\dimexpr 0.30\linewidth-2\tabcolsep\relax}P{\dimexpr 0.32\linewidth-2\tabcolsep\relax}P{\dimexpr 0.38\linewidth-2\tabcolsep\relax}@{}}
+\caption{Key information. The first seven rows are stability-critical; the last is deferrable.}\label{tab:key-information}\\
+\toprule
+\textbf{Information} & \textbf{Between} & \textbf{Why it is critical}\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Information} & \textbf{Between} & \textbf{Why it is critical}\\
+\midrule
+\endhead
+\midrule\multicolumn{3}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Switching and control commands, set-points, activation of balancing reserve & Control centre, substations, generators, controllable loads; TSO and providers of balancing reserve & Direct physical effect\\
+\addlinespace[0.25em]
+Redispatch and curtailment instructions & TSO, DSO, generators, direct marketers & Congestion management: redispatch instructions (operator coordination) and emergency curtailment (cascade down the grid levels)\\
+\addlinespace[0.25em]
+Schedules and nominations & Balance responsible parties, TSO & System balance\\
+\addlinespace[0.25em]
+Restoration and black-start coordination & TSO, DSO, black-start plants & Recovery after a blackout\\
+\addlinespace[0.25em]
+Gateway administration and firmware & Gateway administrators, manufacturers & Control over millions of field devices\\
+\addlinespace[0.25em]
+Certificates and trust anchors & Sector PKI, all market roles & Root of every other check\\
+\addlinespace[0.25em]
+Contact and authority lists & All roles & Who may instruct whom in an emergency\\*
+\addlinespace[0.25em]
+Market messages: supplier switch, metering data, billing & Suppliers, DSOs, metering operators & Commercial, not stability-critical; can be deferred\\
+\end{longtable}
+
+\subsection{The plan by phase}\label{sec:6-2}
+
+\Needspace{5\baselineskip}
+\textbf{Phase 0. Prepare (start now; quick wins within 90 days, structural items by the end of 2027, Table~\ref{tab:staged-route}). No break is assumed.}
+
+\emph{Within 90 days.}
+
+\begin{itemize}
+\item{} \emph{Inventory} per role and process: algorithm, key size, exposure class, update channel (O1).
+\item{} \emph{Sorting:} every message type is marked stability-critical or deferrable (Table~\ref{tab:key-information}; O1).
+\item{} \emph{An authenticated out-of-band directory.} A list of who may instruct whom, with call-back numbers, is exchanged in person or on paper between TSOs, DSOs and generators, and with the regulator and the security agency, and its hash is published. One-time code lists for voice confirmation are exchanged on paper with it (O2).
+\item{} \emph{Pre-shared symmetric keys} between control centres and with large generators, distributed physically and stored in hardware (O3). Symmetric keys are class F: no break of a public-key algorithm affects them.
+\item{} \emph{Hash commitments now} to restoration plans, the directory, current firmware images and the next generation of public keys, in a hash-linked log with copies at several parties (O3). A hash committed before a break stays valid evidence afterwards.
+\item{} \emph{Trigger levels,} who declares and withdraws them, and how a declaration is authenticated: the regulator and the security agency with the TSOs (S3).
+\item{} \emph{Technical limits that need no cryptography:} rate limits and plausibility checks on control commands, and a ceiling on the load or generation that can be switched per time interval through any one channel, enforced in the device or at the network access point (O4).
+\item{} \emph{A first drill,} as a table-top exercise (O6).
+\item{} \emph{Kick-off} of the profile revision, the field test of the classical step-up and the overlay pilot (S1, S2, S5), each with an owner and a date.
+\end{itemize}
+
+\emph{Started within 90 days and completed on the staged route (stage 0 of Table~\ref{tab:staged-route}, to the end of 2027).}
+
+\begin{itemize}
+\item{} \emph{A revised market-communication profile (S1).} In stage 0 the AS4 profile and the PKI policy admit the 384-bit curve next to the 256-bit one and AES-256, and the profile admits a second signature family in its algorithm field. That family follows in stage 1, when post-quantum XML Signature identifiers are standardised and sector PKI certificates for it exist (section~\ref{sec:7-3}, Table~\ref{tab:staged-route}). Until then it sits on the second route, not in AS4. The profile today fixes one curve and names no fallback~\cite{as4-profil-12,as4-uew-26}. The revision needs the security agency's guideline, the sector association's profile and its publication by the regulator.
+\item{} \emph{A field test of the classical step-up (S2).} Security modules must already support curves of 384 and 512 bits, and P-384~\cite{bsi-tr-03116-3}; whether deployed firmware can use them is to be tested. Where the test passes, larger-curve keys and certificates are rolled out to the gateways before any level ``act'' is declared, while the present channel is still trusted.
+\item{} \emph{A symmetric overlay on critical links} that uses the pre-shared keys. It needs software at both ends and therefore follows the key distribution (O3).
+\item{} \emph{A second route.} The e-mail backup route that exists for schedules~\cite{tso-as4-faq} is extended into a defined second route for all stability-critical exchanges. A pilot of an organisational-credential overlay in another algorithm family is one candidate for its digital part: the stability-critical parties (TSOs, DSOs and large generators) are onboarded with organisational wallets and role credentials, and the pilot is drilled (S5; section~\ref{sec:7}).
+\item{} \emph{Standing emergency rules} (Table~\ref{tab:roles}). The regulator sets a rule under which it can suspend deferrable market processes at level ``act'', with the order of catch-up, as far as its own determinations set the deadlines (our reading; not a legal opinion). The sector PKI sets a rule that decides whether certificates that expire during a freeze stay accepted.
+\end{itemize}
+
+\Needspace{5\baselineskip}
+\textbf{Phase 1. Contain (hours after level ``act'').}
+
+\begin{itemize}
+\item{} Stop accepting the doubted algorithm wherever a second one is already deployed. For a doubt about 256-bit curves: move to the larger curves where phase 0 has prepared them and, for schedules and the non-AS4 routes, to the RSA-based backup route; AS4 processes have no such route until S1 is in place.
+\item{} \emph{The two-channel rule} for instructions with physical effect between organisations, above a power threshold that TSOs and DSOs set in phase 0: a digital instruction counts only with a voice call-back to the directory number and a code from the paper list, or with a message authentication code under the pre-shared key where the symmetric overlay is in place. An operator's own telecontrol stays inside its separated network. Instructions to many small devices are not called back one by one; the ceilings on switchable power bound them (O4). Signals between organisations that are too fast or too frequent for a call-back, such as the activation of balancing reserve, are not held back. Until the symmetric overlay is in place they run under the plausibility checks and ceilings (O4).
+\item{} Freeze remote firmware updates and certificate issuance that rest only on the doubted algorithm. Under the emergency rule of the sector PKI, certificates that expire during the freeze can stay accepted, so that expiry cuts no channel.
+\item{} \emph{Isolation.} Close only those external interfaces whose authentication rests solely on the doubted algorithm and that system operation does not need (remote maintenance, vendor access, office links). Links needed for observability and control stay up, under the ceilings (O4) and, between organisations, the two-channel rule. Hold small devices controlled through the gateways on their last valid schedule or a safe default. Activate the ceilings on switchable power.
+\item{} Deferrable market processes may be suspended by decision of the regulator (Bundesnetzagentur), under the standing emergency rule of phase 0. They are resumed and settled later in the order that rule sets. System operation, the stability-critical exchanges of Table~\ref{tab:key-information} and the cascade keep running.
+\end{itemize}
+
+\Needspace{5\baselineskip}
+\textbf{Phase 2. Operate in degraded mode (days to weeks).}
+
+\begin{itemize}
+\item{} System operation runs through the symmetric overlay where it is in place and through the voice and manual procedures that already exist: voice communication with 24 hours of backup power and a backup control room (Regulation (EU) 2017/2196, Articles 41 and 42)~\cite{ncer}; telephone plus a verified mailbox as the minimum standard of the TSOs' system defence plan~\cite{tso-ssp}. In a doubt about the algorithm, only the telephone half counts as independent, unless the mailbox is authenticated in another algorithm family or under the pre-shared key.
+\item{} Emergency curtailment under §~13(2) EnWG runs through the existing cascade between grid levels (VDE-AR-N 4140), by voice and signed paper where needed (our reading of §~13(2) EnWG; not a legal opinion). Redispatch has its own coordination process and is not part of the cascade; whether it should fall back to the cascade is a design choice the plan must state (an outline follows at the end of this section). The cascade guide already provides that if a receipt does not arrive, ``ist eine manuelle Klärung anzustoßen'' [a manual clarification is to be initiated]~\cite[section 4.3]{kaskade-lf6}.
+\item{} Market communication runs on a reduced, manual set of processes: no supplier switches, metering data buffered, balance-group settlement deferred.
+\item{} A daily situation report goes to TSOs, DSOs, the regulator and the security agency.
+\end{itemize}
+
+\Needspace{5\baselineskip}
+\textbf{Phase 3. Recover (weeks to months).}
+
+\begin{itemize}
+\item{} The sector PKI issues new roots: hash-based signatures for roots, two families for end entities. Hash-based signatures apply to new roots and to the firmware of new device generations only; the guideline for the deployed security modules names no post-quantum mechanism (finding 4). Its regular change cycle, a root key usage period of 3 years~\cite[Table 10]{bsi-tr-03109-4}, gives the slots; the usage period of the current root key ends on 27 August 2028~\cite{sm-root-sn4}. For parties outside the overlay, this new PKI generation is the route to recovery.
+\item{} \emph{Extending the overlay from its existing base.} The stability-critical parties hold organisational wallets and role credentials with keys in at least two algorithm families before any break: their onboarding and the S5 pilot start in phase 0 and run through stage 0 of Table~\ref{tab:staged-route}. In phase 3 the overlay is extended from that base to further market roles that adopt it (path (b) in section~\ref{sec:7}), where a determination permits its use within regulated processes (Table~\ref{tab:mitigation-paths}). It is never introduced from nothing weeks after a break. Market messages and their AS4 envelope stay unchanged; the overlay signature under the wallet keys travels beside each message and is matched to it by message identifier (section~\ref{sec:7-2}). The overlay needs no change in fielded devices. Its reach follows the staged route of section~\ref{sec:7-6} (Table~\ref{tab:staged-route}), and without a post-quantum profile it protects only against a break of the main channel's family (section~\ref{sec:7-5}). Its trust anchors are for the regulator and the security agency to choose (S6). Whatever the choice, in an emergency the overlay verifies only against anchors cached and hash-committed before the event (O3).
+\item{} Onboarding to the overlay uses the out-of-band directory of phase 0, so the new trust does not depend on the doubted algorithm.
+\item{} Gateways and control units that received larger-curve keys and certificates in phase 0, before any break, are switched to them; the switch is authenticated with those keys, not with the doubted curve. All others stay on their safe default and are replaced on site, in an order set by the switchable power behind each device.
+\end{itemize}
+
+\Needspace{5\baselineskip}
+\textbf{Phase 4. Rebuild (months to years).}
+
+\begin{itemize}
+\item{} Sector rules require two algorithm families, algorithm policy as data, an inventory duty and a yearly drill, on the model of the yearly tests of communication systems and control-room facilities (Regulation (EU) 2017/2196, Articles 48 and 49)~\cite{ncer}; black-start capability itself is tested at least every three years.
+\item{} Procurement requires an upgrade path in every security module.
+\item{} The target architecture decided under S6 is implemented (section~\ref{sec:7-6}). If it is the overlay or replacement, the overlay becomes the regular channel, and the voice, paper and pre-shared-key fallbacks of phases 0 to 2 stay as the independent route.
+\end{itemize}
+
+\textbf{Redispatch: an outline.} This block is our proposal. No transmission or distribution system operator has reviewed it. Redispatch has its own coordination process and is not part of the cascade (phase 2 above). Its data travel outside AS4, on channels that use RSA with at least 3072 bits (finding 1)~\cite{bdew-uew-110}. Redispatch therefore does not share the single curve of the AS4 channel, and a failure of that curve and a failure of RSA are separate cases. One caveat: the transport rules let partners agree on one of four routes for Redispatch 2.0 data (e-mail, AS2, SFTP or REST), and the SFTP route uses the 256-bit curve P-256 for key exchange and host keys~\cite{bdew-uew-110}. A weakness in 256-bit curves in general could therefore reach some redispatch flows. The data platform that network operators use for Redispatch 2.0 preferred REST in its guidelines of 2023, offered e-mail and SFTP ``aus Kontinuitätsgründen'' [for reasons of continuity] and did not offer AS2~\cite{raida-2023}. We could not find published figures on how much redispatch data travels on each route in December 2026. An emergency plan would treat redispatch as follows.
+
+\begin{itemize}
+\item{} \emph{Inventory.} The phase 0 inventory maps each redispatch data flow to its route and algorithm family.
+\item{} \emph{Two cases.} For a doubt about 256-bit curves and for a doubt about RSA, the plan lists which flows stay trusted and which must fall back.
+\item{} \emph{Order of fallback} when the digital channel cannot be trusted. First, an authenticated alternative channel agreed in advance, such as a route in the other algorithm family or a message authentication code under the pre-shared key. Second, voice call-back against the directory, with the confirmation recorded. Third, if congestion can no longer be managed by redispatch, the emergency measures of §~13(2) EnWG through the cascade. That third step is a different legal instrument with its own conditions (our reading; not a legal opinion).
+\item{} \emph{Authentication out of band.} An instruction counts only if it is confirmed by a call-back to a number in the authenticated directory, or if it carries a valid code under the pre-shared key. Both sides record it.
+\item{} \emph{Who decides.} A role fixed in advance declares each switch to the next step. We suggest the TSO that leads system operation (Table~\ref{tab:roles}), once a trigger level has been declared; this must be agreed with the DSOs.
+\item{} \emph{Drill.} The redispatch fallback is part of the yearly drill, with a measured switch-over time.
+\end{itemize}
+
+\Needspace*{0.15\textheight}
+\subsection{Roles}\label{sec:6-3}
+
+\begin{longtable}{@{}P{\dimexpr 0.32\linewidth-2\tabcolsep\relax}P{\dimexpr 0.68\linewidth-2\tabcolsep\relax}@{}}
+\caption{Roles.}\label{tab:roles}\\
+\toprule
+\textbf{Actor} & \textbf{Task}\\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Actor} & \textbf{Task}\\
+\midrule
+\endhead
+\midrule\multicolumn{2}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Regulator and security agency & Trigger levels, their declaration and withdrawal, confirmed on a second channel against the directory; sector rules; for the regulator, the standing emergency rule on suspending deferrable market processes and the order of catch-up; governance of the hash-linked log\\
+\addlinespace[0.25em]
+TSOs & Lead for system operation; the directory; pre-shared keys with DSOs and large generators\\
+\addlinespace[0.25em]
+DSOs & The cascade downwards; ceilings on switchable power; replacement of field devices\\
+\addlinespace[0.25em]
+Generators and direct marketers & Call-back procedures; safe defaults for remote control\\
+\addlinespace[0.25em]
+Metering operators and gateway administrators & Firmware freeze; gateway inventory; update or replacement\\
+\addlinespace[0.25em]
+Sector PKI & New roots; cross-certification; emergency revocation; an emergency rule on certificates that expire during a freeze\\*
+\addlinespace[0.25em]
+Associations & The reduced process set for market communication; the drill programme\\
+\end{longtable}
+
+\subsection{What the plan does not claim}\label{sec:6-4}
+
+\begin{itemize}
+\item{} It is a design. It has not been exercised.
+\item{} Isolation and manual operation reduce efficiency and cannot, in our assessment, run for long with today's share of distributed generation.
+\item{} The paper contains only what public specifications show. What a paper cannot contain stays with each operator by its nature: contact and authority lists, key material, and site-specific switching sequences. The paper describes how these are prepared, not their content.
+\item{} The plan does not replace migration. It covers the interval in which migration cannot yet be complete.
+\end{itemize}
+
+\subsection{Priorities}\label{sec:6-5}
+
+This subsection ranks what to do first. The ranking is our proposal, derived only from the findings in section~\ref{sec:4} and the plan above. It does not replace an operator's own procedures, risk assessment or legal advice; each operator must test it against its own systems.
+
+\textbf{Criteria.} We rank by five criteria: the effect on system stability if the function fails (Table~\ref{tab:key-information}); the exposure class of the cryptography behind it (Table~\ref{tab:exposure-classes}); the lead time set by device and certificate lifetimes and by procurement (Table~\ref{tab:update-channels}, section~\ref{sec:4-2}); whether a fallback exists today; and the cost and regret if the threat turns out smaller. An action ranks high when it protects a stability-critical function that has no fallback today, when its lead time is long, or when it is cheap and useful whatever the threat turns out to be. Actions O1 to O6 an operator can take alone or with its direct counterparts; actions S1 to S6 need a decision of the sector, the regulator or the security agency.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.12\linewidth-2\tabcolsep\relax}P{\dimexpr 0.23\linewidth-2\tabcolsep\relax}P{\dimexpr 0.32\linewidth-2\tabcolsep\relax}P{\dimexpr 0.16\linewidth-2\tabcolsep\relax}P{\dimexpr 0.17\linewidth-2\tabcolsep\relax}@{}}
+\caption{Priorities. Our assessment. O: an operator can act alone or with its direct counterparts. S: needs a sector decision. Phases refer to section~\ref{sec:6-2}, tiers to Table~\ref{tab:two-tiers}.}\label{tab:priorities}\\
+\toprule
+\textbf{Priority} & \textbf{Action} & \textbf{Why first} & \textbf{Who} & \textbf{When}\\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Priority} & \textbf{Action} & \textbf{Why first} & \textbf{Who} & \textbf{When}\\
+\midrule
+\endhead
+\midrule\multicolumn{5}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+O1 & Inventory of cryptographic dependencies per process and device class: algorithm, key size, exposure class, update channel & Every other step depends on it, and it costs little whatever the threat. The BSI names it as the first step, and ENISA calls it ``a solid first step'' (section~\ref{sec:1}); fleet data are not published by key type (finding 7; Tables~\ref{tab:installed-base} and~\ref{tab:transfer-matrix}). & Operator & Phase 0; Tier 1 and Tier 2\\
+\addlinespace[0.25em]
+O2 & An out-of-band fallback for the stability-critical processes: the authenticated directory, call-back procedures, the two-channel rule & AS4 has no documented fallback (finding 2), and the first seven rows of Table~\ref{tab:key-information} carry system stability. It builds on rehearsed voice procedures (finding 6) and depends on no public-key algorithm of the sector PKI. The inventory (O1) checks that the voice systems used for call-back do not rest on the doubted algorithm. A call-back goes to the directory number and uses a one-time code from the paper list. & Operator with its counterparts; TSOs lead the directory (Table~\ref{tab:roles}) & Phase 0; used in phases 1 and 2; Tier 1\\
+\addlinespace[0.25em]
+O3 & Anchors set before the event: pre-shared symmetric keys on critical links; hash commitments to restoration plans, the directory, firmware images and next keys & Both work only if made before a break: symmetric keys are class F, and a hash committed earlier stays valid evidence (section~\ref{sec:6-2}). Physical key distribution takes time. & TSOs with DSOs and large generators; each operator for its own records & Phase 0; Tier 1\\
+\addlinespace[0.25em]
+O4 & Limits that need no cryptography: rate limits and plausibility checks on commands; ceilings on switchable power per channel & The systemic risk is many small devices switched at once (finding 7). These limits work whichever algorithm fails, if they are enforced in the device or at the network access point and not only in the sender's back-end system. & DSOs and other operators of control systems & Phase 0; activated in phase 1; Tier 1\\
+\addlinespace[0.25em]
+O5 & Vendor questions in procurement: an upgrade path in every security module, update rights, recovery as an acceptance test & Field devices stay on channels U3 to U5 for years to decades (Table~\ref{tab:update-channels}). Each device bought without an upgrade path adds one device lifetime to the problem. In health, for comparison, 1,449 connectors without the new algorithm were still counted two days after their switch-over deadline (section~\ref{sec:8-1})~\cite{gematik-hilfe-2026}. & Operator, with vendors & From now; a sector rule in phase 4 (section~\ref{sec:9}); Tier 1\\
+\addlinespace[0.25em]
+O6 & A yearly drill with a measured switch-over time & The plan has not been exercised (section~\ref{sec:6-4}). A drill shows whether O2 to O4 work before they are needed. & Operator; with the regulator as a sector exercise (Table~\ref{tab:two-tiers}) & First drill in phase 0, then yearly; Tier 1 (Tier 2: an internal drill)\\
+\addlinespace[0.25em]
+S1 & A second algorithm in the AS4 profile and a defined second route for all stability-critical exchanges. Stage 0: the 384-bit curve and AES-256 in the AS4 profile and the PKI policy, and an algorithm field that admits a second signature family. That family follows in stage 1, when post-quantum XML Signature identifiers are standardised and sector PKI certificates for it exist; until then it sits on the second route, not in AS4 & One curve carries AS4, the smart meter gateways and their channel to small devices (finding 1), and a revision is the profile's only mechanism (section~\ref{sec:4-2}). Market-party certificates sit on U1 with a two-year life, so the change of curve can be fast (section~\ref{sec:4-4}). ENISA recommends combining two or more algorithms, which the second signature family allows (section~\ref{sec:2}). That family is likely post-quantum, and post-quantum identifiers for XML Signature exist only as an individual draft (section~\ref{sec:7-3}). The laboratories that found the weaknesses state that their findings do not affect NIST's post-quantum standards (section~\ref{sec:2}); ENISA writes, separately, that AI may affect certain categories of post-quantum algorithms. Neither family is beyond doubt, so a verifier must check both signatures and accept only if both are valid; neither family alone carries trust (G2 in Table~\ref{tab:agility-levels}). & Security agency (BSI TR-03116-3, PKI policy), the sector association that owns the profile, and the regulator (Bundesnetzagentur, ruling chamber BK6), which publishes it~\cite{as4-profil-12}; TSOs for the second route & Started in phase 0; larger curve and AES-256 at the next publication of the profile, within stage 0 (to the end of 2027); second family in stage 1 (Table~\ref{tab:staged-route}); Tier 1\\
+\addlinespace[0.25em]
+S2 & A field test of, and a decision on, the step-up to the larger curves the security modules already support & It may avoid replacing devices (finding 3), and the curves are already required, so regret is low. No European rule forces the step; the decision is the sector's (section~\ref{sec:9}). The current root of the sector PKI is already on brainpoolP512r1 (section~\ref{sec:4-2})~\cite{sm-root-sn4}; the open question is the devices. The larger Brainpool curves are outside the NSA's suites, which keep only P-384 and P-521 among classical curves; that is NSA policy, not a published finding (finding 3). The modules must also support P-384, and the test should cover it. The step-up is a hedge, not a move to a curve known to be unaffected. After a break, a new key can reach an unprepared gateway only through channels that rest on the doubted curve, so the roll-out must come first (section~\ref{sec:3-2}). & Security agency, gateway administrators, vendors & Test started in phase 0. Where it passes, larger-curve keys and certificates are rolled out to gateways in stage 0, before any level ``act'', while the present channel is still trusted (Table~\ref{tab:staged-route}). After a break, only gateways that already hold them are switched (phase 3); Tier 1\\
+\addlinespace[0.25em]
+S3 & Trigger levels, who declares and withdraws them, how a declaration is authenticated, the use of the existing channel from the authority to the operators, and the standing emergency rules of phase 0 & S3 is the precondition for phases 1 to 3. Without a declared level they cannot start (section~\ref{sec:5}), and operators cannot observe the date of the threat themselves (section~\ref{sec:3-4}). A declaration and its withdrawal are valid only when confirmed on a second channel against the directory (O2), so that a forged declaration cannot suspend processes or close interfaces. A level is stood down by a withdrawal from the body that declared it. A channel exists: under §~5d(4) EnWG each operator registers a contact point with the BSI, must be reachable through it at all times, and receives information from the BSI there (our reading; not a legal opinion). S3 should use that channel and add how a declaration sent over it is authenticated. & Regulator and security agency with the TSOs & Phase 0; Tier 1\\
+\addlinespace[0.25em]
+S4 & Binding deadlines from the regulator: an inventory duty with reporting, two algorithm families, a yearly sector exercise & No rule in force requires agility, and binding deadlines are still to be set (finding 5; our reading, not a legal opinion). Rule-making takes longest, and O1 to S3 should not wait for it. & Regulator, legislator & Start now; in force by phase 4; Tier 1\\
+\addlinespace[0.25em]
+S5 & A pilot of an organisational-credential overlay as the digital part of the second route for stability-critical exchanges between TSOs, DSOs and large generators (schedules, redispatch data and the directory): keys in a family other than the main channel's, signatures sent beside unchanged messages, offline verification against cached and hash-committed trust anchors, part of the yearly drill & S1 asks for a second route. An overlay can provide one in another family without changing AS4 or field devices (section~\ref{sec:7-2}). It complements O2 and O3 and never replaces them (section~\ref{sec:7-4}). It ranks after S4 because its standards are not final and it adds a component to operate (section~\ref{sec:7-5}). & TSOs with DSOs and large generators; security agency for the profile & Started in phase 0; pilot to the end of 2027 (Table~\ref{tab:staged-route}); regular use only after S6; Tier 1\\*
+\addlinespace[0.25em]
+S6 & A decision on the target architecture for market communication: upgrade in place, overlay or replacement (Tables~\ref{tab:mitigation-paths} and~\ref{tab:staged-route}) & The regulator's determination fixes AS4 and the sector PKI; changing either needs the regulator and the security agency (section~\ref{sec:7-1}). The decision depends on the adoption of the proposed business-wallet regulation and on post-quantum profiles that do not yet exist, so it ranks last. Its natural date is the next root cycle of the sector PKI, whose current root key may sign until 27 August 2028~\cite{sm-root-sn4}. & Regulator and security agency with the sector association & Prepared in phase 0; decided by 2028 for paths (a) and (b); path (c) only if the gate of Table~\ref{tab:staged-route} is met; Tier 1\\
+\end{longtable}
+\endgroup
+
+\textbf{The first 30 and 90 days for an operator.} In the first 30 days the operator acts alone. Its management board names one accountable lead for cryptographic emergencies (element 2 of Table~\ref{tab:nine-elements}). The lead asks the providers of market communication, gateway administration and control systems for the algorithm, key size and update path of each system (O1, O5), and checks the call-back numbers with each direct counterpart (O2). By day 90 the inventory of the stability-critical processes is complete (O1), the directory and code lists are exchanged with the direct counterparts and the two-channel rule is in the operating instructions (O2), hash commitments to its own records are made and the exchange of pre-shared keys has started (O3), the ceilings on switchable power are defined (O4), and one table-top drill has been held (O6). S1 to S3 need decisions of the regulator, the security agency and the sector association; the operator asks for them through its association.
+
+\textbf{What can wait.} A post-quantum path for field devices cannot be started by an operator, because none is specified (finding 4); it belongs to the sector rules of phase 4. The new roots of the sector PKI and the overlay as a regular channel are recovery and rebuild measures (phases 3 and 4); only a limited pilot of the overlay as a second route ranks earlier (S5). The overlay is also where the author's employer has a commercial interest (see Declarations and section~\ref{sec:7}). Replacing field devices waits for the field test in S2, which shows which devices can step up, and is then ordered by the switchable power behind each device. The cryptography of deferrable market processes (last row of Table~\ref{tab:key-information}) can follow the stability-critical exchanges, because those processes can be suspended and settled later. Waiting on these is cheap; waiting on O1 to O3 is not, because they help only if they exist before a break.
+
+\section{Mitigation paths: upgrade, overlay or replace}\label{sec:7}
+
+Section~\ref{sec:6} keeps the system running while an algorithm is in doubt. It does not remove the reason why one doubt reaches so far: one curve, fixed in one profile, with no second (findings 1 and 2). This section compares three structural ways out for market communication. It is our proposal unless a source is cited. The author's employer builds products for two of the three paths (Declarations). We therefore name no products or vendors, compare the paths on stated criteria, and give the limits of the wallet paths the same weight as their advantages.
+
+\subsection{Where the dependence sits}\label{sec:7-1}
+
+The dependence sits in the trust layer, not in the transport. A determination of the regulator of 31 March 2022 states: ``Der Datenaustausch zwischen Absender und Empfänger hat unter Verwendung des Nachrichtenprotokolls „Applicability Statement 4“ („AS4“) mit TLS für die Transportsicherung zu erfolgen'' [the data exchange between sender and recipient shall use the message protocol AS4, with TLS for transport security]. Security rests on the Smart Metering PKI, and its certificate policy, BSI TR-03109-4 and BSI TR-03116-3 are binding ``in der jeweils aktuellen Fassung'' [in the version in force at the time] (BK6-21-282, operative part, point 1(a) and (b))~\cite{bk6-21-282} (our reading; not a legal opinion). The curve enters through those documents. Each market role holds a triple of certificates for signature, encryption and TLS that cannot be requested or exchanged one by one~\cite{as4-uew-26}. For the API web services that some processes must use under later determinations (BK6-22-024, BK6-22-128)~\cite[section 1]{bdew-api-guideline}, the sector's API guideline lists the certificate policy of the Smart Metering PKI and BSI TR-03116-3 among its sources~\cite[section 7]{bdew-api-guideline}; we did not verify how it binds the certificates.
+
+Two consequences follow. The dynamic reference is a legal lever: in our reading, which is not a legal opinion, when the security agency revises its guideline, new algorithms become binding without a new determination. It is not a duty to be agile (finding 5), but it makes an upgrade in place legally short. And a new transport alone changes little. A path out must change what identity, role and keys are bound to.
+
+\subsection{Three paths}\label{sec:7-2}
+
+\textbf{(a) Upgrade in place.} A new AS4 security profile and certificate profile: first the 384-bit curve and an algorithm field that admits a second signature family (S1 in Table~\ref{tab:priorities}), then that family with hybrid or post-quantum certificates, once post-quantum XML Signature identifiers are standardised (section~\ref{sec:7-3}). Architecture, operators and legal basis stay.
+
+\textbf{(b) Overlay.} AS4 and the other routes stay. Identity, role, authority and the directory move to credentials in organisational wallets, with keys in at least two algorithm families. The message and its AS4 envelope stay unchanged. The sender's wallet sends a detached signature over the message hash through the overlay, the overlay signature, and the receiver matches it to the message by message identifier. A signature or encryption inside the message would change the message and its profile; the detached signature avoids that. A doubt about the envelope's curve leaves the overlay signature intact. The overlay's family is likely post-quantum. The laboratories state that their findings do not affect NIST's post-quantum standards, and ENISA writes that AI may affect certain categories of post-quantum algorithms (section~\ref{sec:2}). Neither family is beyond doubt. A verifier therefore checks both the envelope signature and the overlay signature, and accepts a message as authenticated only if both are valid. Neither family alone carries trust. In the pilot, a failed or missing overlay signature triggers a call-back (O2) and does not by itself reject a stability-critical message. Should both families be in doubt, the out-of-band fallback (O2 in Table~\ref{tab:priorities}) still works, because it depends on no public-key algorithm of the sector PKI. The overlay is used first as the second digital route of section~\ref{sec:6} (S5), for schedules, redispatch data and the directory.
+
+\textbf{(c) Replace.} Market communication, and later other exchanges between organisations and machines, run from wallet to wallet over the registered-delivery channel of the proposed business-wallet regulation.
+
+\subsection{What the rules and standards provide (December 2026)}\label{sec:7-3}
+
+\textbf{Business wallets.} The Commission proposed a regulation establishing European Business Wallets on 19 November 2025 (COM(2025) 838)~\cite{com-2025-838}. The Council reached a general approach on 9 June 2026~\cite[item 8]{council-10469-26}. In the general-approach text of 2 June 2026 that was put to it for adoption, a wallet must ``transmit and receive electronic documents and data by means of the qualified electronic registered delivery service'' and ``manage and revoke authorisations, including authorisations associated to roles''; it must allow interaction ``automatically without manual intervention''; and the Commission ``shall establish, operate and maintain a European Digital Directory'', a web application with an API~\cite{council-9684-26}. The proposal ``does not impose any obligation on economic operators'' (explanatory memorandum)~\cite{com-2025-838}.
+
+\textbf{Status.} The Parliament confirmed its mandate to negotiate on 7 October 2026; on 7 December 2026 its procedure file records no provisional agreement~\cite{ep-oeil}. Under the Council text most provisions would apply one year after the last implementing act applies, and the duties of public bodies two years after it; the protocol of the registered-delivery channel is left to an implementing act~\cite{council-9684-26}. We do not expect business wallets in regulated market processes before about 2029.
+
+\textbf{Algorithms.} Neither the proposal, the Council text, nor the implementing regulations of November 2024 for personal wallets name an algorithm, post-quantum cryptography or agility, as far as we searched them~\cite{com-2025-838,council-9684-26,cir-2024-2977,cir-2024-2979,cir-2024-2980,cir-2024-2982}. The wallet architecture framework requires that parties ``only use cryptographic algorithms included in the [ECCG Agreed Cryptographic Mechanisms v2.0]''~\cite[Annex 2, requirement OIA\_03]{eudi-arf}: policy by reference. Version 2.0 of April 2025, to which the framework refers, already lists ML-DSA as ``recommended'' and asks that it be combined with a classical mechanism~\cite[section 5.2, note 51]{eccg-acm2}. Version 3.0 keeps both~\cite[section 5.2, note 52]{eccg-acm3}. The framework's interoperability profile states: ``Issuers, Verifiers, and Wallets MUST, at a minimum, support ECDSA with P-256 and SHA-256''~\cite[section 7]{haip}. The framework's requirements for a wallet unit for legal persons are empty; the topic ``has been removed from this ARF in view of the development of a separate business wallet'' (repository, 30 November 2026)~\cite[Topic 28]{eudi-arf}. A wallet is not post-quantum by itself, and the business wallet has no technical specification yet.
+
+\textbf{Formats.} For path (a) certificates are ready and messages are not. ML-DSA and SLH-DSA are specified for X.509 and CMS, and composite ML-DSA certificates in RFC 10073~\cite{rfc9881,rfc9882,rfc9909,rfc9814,rfc10073}. AS4 signs with XML Signature, for which post-quantum identifiers exist only in an individual Internet-Draft of 19 November 2026~\cite{xmlsec-uris-draft}. For paths (b) and (c), ML-DSA is registered for JOSE and COSE (RFC 9964)~\cite{rfc9964}; post-quantum key encapsulation for JOSE is not yet an RFC~\cite[section 9.2]{paperA}.
+
+\textbf{The registered-delivery channel may itself be AS4.} The ETSI standard for registered delivery binds its messages ``to the specific transmission protocol AS4'' (ETSI EN 319 522-4-1)~\cite{etsi-en-319522}. Path (c) may therefore replace the trust layer and its governance, not necessarily the transport.
+
+\Needspace*{0.4\textheight}
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.19\linewidth-2\tabcolsep\relax}P{\dimexpr 0.27\linewidth-2\tabcolsep\relax}P{\dimexpr 0.27\linewidth-2\tabcolsep\relax}P{\dimexpr 0.27\linewidth-2\tabcolsep\relax}@{}}
+\caption{Three mitigation paths compared. Our assessment. Evidence for individual cells is in sections~\ref{sec:4} and~\ref{sec:7-1} to 7.3.}\label{tab:mitigation-paths}\\
+\toprule
+\textbf{Criterion} & \textbf{(a) Upgrade in place} & \textbf{(b) Overlay} & \textbf{(c) Replace}\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Criterion} & \textbf{(a) Upgrade in place} & \textbf{(b) Overlay} & \textbf{(c) Replace}\\
+\midrule
+\endhead
+\midrule\multicolumn{4}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+What changes & AS4 security profile, certificate profile of the sector PKI, BSI guideline & Identity, role and authority layer; overlay signature beside each message; directory & Trust layer, governance and transport profile\\
+\addlinespace[0.25em]
+Legal change & Revision of the BSI documents under the dynamic reference and of the AS4 profile, published by the regulator; no new determination (our reading; not a legal opinion) & None for a pilot that leaves regulated messages unchanged and sends its signature beside them; a determination for use within regulated processes (our reading; not a legal opinion) & New determination; the proposed business-wallet regulation adopted and its implementing acts in force\\
+\addlinespace[0.25em]
+Agility reachable (Table~\ref{tab:agility-levels}) & G2 and above only if the revised profile and a new PKI generation admit parallel families, because the sector PKI issues and replaces one triple per role together; G4 if the profile also publishes algorithm policy as data; G3 in the PKI & G2 to G3 by construction: keys in several families can sit ready for each party and rotate without a new identifier; G4 provided the profile publishes algorithm policy as data & As (b), if the implementing acts admit it\\
+\addlinespace[0.25em]
+Post-quantum standards & Certificates: yes. XML Signature: draft only & Signatures: yes (JOSE, COSE). Encryption: not yet & As (b); channel protocol not designated\\
+\addlinespace[0.25em]
+Field devices & Same PKI as the gateways; a change of profile must be planned with them & Not reached & Not reached\\
+\addlinespace[0.25em]
+Availability & No new dependency & Adds a component; must verify offline & Large one-time change; central directory is online\\
+\addlinespace[0.25em]
+Value as a fallback & None: fails with the main channel & Yes, while it is not the main channel and uses another family & None by itself; needs its own fallback\\
+\addlinespace[0.25em]
+Transition risk & One flag day per profile version; known operators & Two stacks in parallel; risk of a verifier that accepts either proof alone & About 4,600 AS4 certificate triples counted in 2024 (section~\ref{sec:4-1}); two stacks for years\\
+\addlinespace[0.25em]
+Reuse beyond the sector & Low: sector profile & Medium to high: the identity and role layer is sector-neutral & High, if the regulation is adopted as proposed and a post-quantum profile exists\\*
+\addlinespace[0.25em]
+Time to first use & Months for the classical step-up; years for post-quantum & Months for a pilot among a few parties & Not before about 2029\\
+\end{longtable}
+\endgroup
+
+\subsection{Why a wallet layer can be more agile, and where it is not}\label{sec:7-4}
+
+We examined eight claims often made for wallets.
+
+\begin{itemize}
+\item{} \emph{Algorithm identifiers in the credential.} Not distinctive: XML Signature also names its algorithm. The AS4 profile is rigid because it fixes one value. Agility is a property of policy, not of format.
+\item{} \emph{Several keys at once.} A wallet can hold keys in several families and present the one a verifier's policy asks for; the sector PKI issues and replaces one triple per role together~\cite{as4-uew-26}. This is the strongest technical difference: a second family can sit ready (element 3 of Table~\ref{tab:nine-elements}).
+\item{} \emph{Identity separated from transport.} True for overlay signatures: either layer can change without the other.
+\item{} \emph{Roles and representation as attested attributes.} Provided for in the Council text, with revocation, and role mappings must be ``traceable to their legitimate issuers''~\cite{council-9684-26}. In our assessment, the sector certificate says nothing about who may represent a market party.
+\item{} \emph{Machines bound to an organisation.} Not provided. Wallet users are natural or legal persons~\cite{council-9684-26}. Under eIDAS an attribute may belong to ``an object''~\cite{reg-2024-1183}, but we found no specification of delegation from a legal person to a device or service. A national pilot planned to equip real energy installations with identities and register them~\cite{dena-dive} (finding 8).
+\item{} \emph{A common directory and trust lists under EU law.} Trust lists exist under eIDAS, and the proposed regulation provides for the directory~\cite{reg-2024-1183,council-9684-26}; but the directory is an online service (section~\ref{sec:7-5}).
+\item{} \emph{Routine revocation and re-issuance.} Both stacks have it.
+\item{} \emph{Reuse across sectors.} The proposal covers economic operators in every sector~\cite{com-2025-838}. Identity, roles and the directory transfer; the device layer does not (Table~\ref{tab:transfer-matrix}).
+\end{itemize}
+
+\textbf{What holds.} In our assessment, the examination supports five advantages, each with a condition. A second algorithm family can sit ready for each party. Algorithm policy can be published as data and changed without replacing the channel, if the profile admits it. Identity, role and authority are separated from transport, so either can change without the other. Roles and the representation of legal persons are attested and revocable, not implied by a certificate. The identity, role and directory layer is sector-neutral under eIDAS and the proposed regulation, so one migration of that layer could serve many sectors. Together they mean that the trust layer can follow the threat without a new channel. The path does not have this property by itself. It holds only with a post-quantum profile, offline verification against trust anchors cached before the event, and an independent fallback (section~\ref{sec:7-5}). The difference from path (a) is structural, not a matter of format: an upgraded AS4 profile could also publish algorithm policy as data, but without a new profile and a new PKI generation it cannot hold a second family ready beside the first (Table~\ref{tab:mitigation-paths}).
+
+\textbf{The double-use argument.} That one investment serves the emergency plan now and the migration later holds in part. Onboarded identities, role attestations, keys in a second family and practice with policy as data carry over. The fallback role does not: a fallback is worth having because it fails independently of the main channel, and once the overlay is the main channel, voice, the paper directory and pre-shared keys (O2, O3) are needed again. The overlay therefore never replaces O2. It can be the digital part of the second route in S1 while AS4 is the main channel, and only in another algorithm family; a wallet on today's minimum profile, P-256, would fail with the curve in doubt.
+
+\subsection{Limits}\label{sec:7-5}
+
+\begin{itemize}
+\item{} \emph{Not post-quantum by itself.} A pilot needs its own profile: ML-DSA, hash-based roots, and verifiers that require every signature that the policy demands~\cite[section 10.1]{paperA}.
+\item{} \emph{Not agreed.} The proposed regulation can still change on providers, the channel and timelines (our reading; not a legal opinion).
+\item{} \emph{Field devices.} No path reaches smart meter gateways, control boxes or security modules (findings 3 and 4). The slowest part of the sector is untouched.
+\item{} \emph{Availability.} A wallet path must verify offline against trust lists and directory extracts cached and committed by hash before the event (O3), and add no online dependency to stability-critical processes or black start. The Council text asks for ``continuous availability, redundancy and fallback mechanisms'' in the channel~\cite{council-9684-26}; that binds providers, not control rooms.
+\item{} \emph{Machine-to-machine.} Delegation to devices is not specified (section~\ref{sec:7-4}). We propose how it could work. The device key is generated in a secure element or hardware security module and does not leave it. The legal person's wallet issues it a credential naming the device, the scope of what it may do and an expiry. A verifier checks the device's signature, the credential and the chain to the legal person's identity. Revoking the credential withdraws the authority without touching the device. We ask for this to be specified in the implementing acts or in standards.
+\item{} \emph{Governance.} Today the anchor is the sector PKI under the security agency~\cite{bsi-tr-03109-4}; under the proposed business-wallet regulation it would be trusted lists and supervised providers~\cite{com-2025-838,council-9684-26}. An attestation such as ``is the DSO with market-partner number X'' needs an issuer the regulator recognises.
+\item{} \emph{Two stacks.} Parallel operation doubles work, and a verifier that accepts either proof alone is as weak as the weaker~\cite[section 10.3]{paperA}.
+\item{} \emph{Size.} An ML-DSA-65 signature has 3,309 bytes against 64 for ECDSA~\cite[Table 17 and section 16.1]{paperA}; with a certificate per message and text encoding, we estimate about 10 to 12 kB more per message. We could not find published volumes.
+\end{itemize}
+
+\subsection{A staged route}\label{sec:7-6}
+
+The evidence supports (a) and (b) side by side now and a decision on (c) later, not a strict sequence. Path (a) is needed anyway: it is the shortest legal route. Path (b) adds a second digital route in another family before a break. It does not have to wait for the proposed regulation or its standards: it can be built and piloted now on the agencies' guidance on hybrid mechanisms and crypto agility (section~\ref{sec:10-2}). Path (c) waits for the adoption of the proposed regulation, its implementing acts and post-quantum profiles. Field devices follow their own track (S2; phase 3).
+
+\Needspace*{0.4\textheight}
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.09\linewidth-2\tabcolsep\relax}P{\dimexpr 0.13\linewidth-2\tabcolsep\relax}P{\dimexpr 0.20\linewidth-2\tabcolsep\relax}P{\dimexpr 0.21\linewidth-2\tabcolsep\relax}P{\dimexpr 0.17\linewidth-2\tabcolsep\relax}P{\dimexpr 0.20\linewidth-2\tabcolsep\relax}@{}}
+\caption{A staged route. Our assessment. Dates are planning assumptions, not forecasts.}\label{tab:staged-route}\\
+\toprule
+\textbf{Stage} & \textbf{When} & \textbf{(a) Upgrade} & \textbf{(b) Overlay} & \textbf{(c) Replace} & \textbf{Gate to the next stage}\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Stage} & \textbf{When} & \textbf{(a) Upgrade} & \textbf{(b) Overlay} & \textbf{(c) Replace} & \textbf{Gate to the next stage}\\
+\midrule
+\endhead
+\midrule\multicolumn{6}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+0 & Now to end of 2027 & 384-bit curve and AES-256 in the AS4 profile, with an algorithm field that admits a second family; field test of security modules and roll-out of larger-curve keys where it passes (S1, S2) & Pilot among TSOs, DSOs and large generators as the second digital route, in a family other than the main channel's; offline verification; part of the drill (S5) & Follow the negotiations; ask for algorithm policy as data and for device delegation in the implementing acts (sections~\ref{sec:9} and~\ref{sec:7-5}) & Pilot passes a drill with offline verification and a measured switch-over time\\
+\addlinespace[0.25em]
+1 & 2027 to 2028; the key usage period of the current root of the sector PKI ends on 27 August 2028~\cite{sm-root-sn4} & Hybrid or post-quantum certificates for market roles in the next root cycle; the second family in the AS4 profile, once post-quantum XML Signature identifiers are standardised & Overlay signatures on all stability-critical exchanges, as the second route; role attestations from an issuer the regulator recognises & Decision on the target architecture (S6) & Implementing acts adopted; a post-quantum profile for business wallets exists\\*
+\addlinespace[0.25em]
+2 & From about 2029 & Remains for field devices and for as long as needed & Regular route for market roles that adopt it & Wallet-to-wallet market communication if S6 decides so; new determination & In every stage the independent fallback (O2, O3) stays\\
+\end{longtable}
+\endgroup
+
+\section{Transfer: health and transport}\label{sec:8}
+
+This section tests which parts of the plan carry over to two other sectors. These are transfer arguments from public specifications, not case studies, and several cells are open.
+
+\subsection{Health: the German telematics infrastructure}\label{sec:8-1}
+
+\textbf{What is deployed.} Health cards use brainpoolP256r1 keys (admissible under the gematik specification to the end of 2029 or later); the RSA-2048 keys that older cards also carry have not been admissible under it since the end of 2025~\cite{gemspec-krypt}. A transitional rule let RSA-only practitioner cards (HBA G2.0) and institution cards (SMC-B) be used until 30 June 2026~\cite{gematik-rsaecc-2025}. RSA device cards in card terminals (gSMC-KT) may be used until 31 December 2026~\cite{gematik-rsaecc-2025,gematik-rsa2ecc}. Almost 75 million insured persons held a health card of generation G2.x in November 2025~\cite{gematik-popp}. We found no count of fielded cards by key type. The move of the connectors shows how long a cutover takes in the field. RSA-only connectors had to be switched to ECC by the end of 2025 and, depending on configuration, could lose access to the telematics infrastructure from early 2026~\cite{gematik-rsa2ecc,gematik-rsaecc-2025}, yet 1,449 were still counted on 2 January 2026, down from almost 10,000 in mid-November 2025~\cite{gematik-hilfe-2026}. Connectors and card readers stand in every practice (not verified); one supplier reported more than 350,000 installed card terminals in March 2024~\cite{secunet-2024}. The update channels are U3 for connectors and U4 for cards.
+
+\textbf{The exposure differs.} In electricity the main threat is a forged command. In health the first exposure is recorded traffic and stored records with decades of sensitivity. Treatment records must be kept for ten years after treatment~\cite{bgb-630f}, and records of radiation treatment for 30 years~\cite{strlschg-85} (our reading of both statutes; not a legal opinion). Forged authorisation, for access to records or for prescriptions, comes second.
+
+\textbf{What transfers.} The inventory per process and component. The sorting into critical and deferrable. The authenticated out-of-band directory. Hash commitments to trust anchors and software images. The freeze of updates and of card issuance that rest only on the doubted algorithm. The card reissue cycle as the slot for a second algorithm. A rehearsed paper fallback for prescriptions and referrals, where substitute procedures exist; we could not verify that they do.
+
+\textbf{What does not transfer.} There is no safe default to hold. Confidentiality lost through recorded traffic cannot be restored by any emergency procedure. Hybrid key establishment for exchanges with long retention therefore belongs in phase 0 and not in recovery. The telematics specification already prescribes a hybrid key agreement (ECDH with Kyber768) for the transport to the patient-record system~\cite{gemspec-krypt}. The operator's security strategy of September 2026 says the patient record already uses hybrid methods and aims at broad protection of transmission and storage before the end of 2030~\cite{gematik-strategie-2030}.
+
+\textbf{The availability rule} takes this form: care continues. A cryptographic doubt never blocks treatment.
+
+\subsection{Transport}\label{sec:8-2}
+
+\textbf{What is deployed.} On the road, vehicle messages are signed with ECDSA; where encryption is used it is ECIES (ETSI TS 103 097 V2.2.1)~\cite{etsi-103097}. Smart tachographs ``shall support all standardized domain parameters'', six curves from 256 to 521 bits; the European root key pair is renewed every 17 years and ``should stay secure for the next 34 years''; a link certificate joins the old root to the new~\cite[Annex IC, Appendix 11]{reg-2016-799}. The root in use was issued on 14 June 2018 and is on brainpoolP256r1; its certificate runs to 14 September 2052~\cite{erca-root}. By our calculation from the 17-year rule, its key would be replaced by June 2035. Three sampled national authority certificates of 2025 and 2026 use the same curve~\cite{jrc-erca-registry}. Vehicle messages rely on short-lived authorisation tickets: valid for at most one week, preloaded for at most three months, under root authorities valid for at most five years (EU C-ITS certificate policy, release 3.0)~\cite{citscp-3}. In rail, train-control keys are distributed online over TLS 1.2 or 1.3; mandatory cipher suites use ECDSA or RSA certificates with AES-256-GCM, and the mandatory curves are secp256r1 and brainpoolP256r1 (ERTMS SUBSET-137 and SUBSET-146 v4.0.0)~\cite{subset-137,subset-146}. Galileo message authentication uses ECDSA on P-256; its first public-key change took effect on 10 December 2025~\cite{osnma-q1-2026}. In aviation, an industry group reported in 2022 that many companies already deliver software with digital signatures (ARINC 835 and ARINC 827)~\cite{aia-2022}; we did not find the algorithms in use. For maritime we have no verified evidence.
+
+\textbf{The exposure} is forged safety or enforcement messages, on roots and device certificates that last 15 to 34 years.
+
+\textbf{What transfers.} The classical step-up: the tachograph regulation obliges every device to support all six curves, including 384, 512 and 521 bits, the same foresight as in the security modules of the smart meter gateways. Also the inventory, the trigger levels, the rule to stop accepting the doubted algorithm, the freeze of issuance, and plausibility checks on received messages.
+
+\textbf{What does not transfer.} There is no control centre that can isolate the fleet. Vehicles cross borders. The root authority for tachographs is European~\cite{reg-2016-799}, so the trigger and the switch are decisions at EU level. Fallbacks are procedural: manual enforcement checks on the road, and degraded operating modes in rail (not verified).
+
+One finding is worth stating on its own. In our mapping, road transport has had agility level G3 written into law since 2016, in a regulation that plans its root for 34 years. Its root in use is on brainpoolP256r1, a class C curve~\cite{erca-root}. It has no post-quantum option.
+
+\subsection{What generalises}\label{sec:8-3}
+
+Table~\ref{tab:installed-base} collects the installed numbers and lifetimes that public sources give for the three sectors, with payment cards for comparison. It answers part of RQ2. No source gives the installed base by key type, and a certificate lifetime is not a device lifetime.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.18\linewidth-2\tabcolsep\relax}P{\dimexpr 0.30\linewidth-2\tabcolsep\relax}P{\dimexpr 0.34\linewidth-2\tabcolsep\relax}P{\dimexpr 0.18\linewidth-2\tabcolsep\relax}@{}}
+\caption{Installed base and replacement cycles from public sources. Counts are from different dates and can overlap. Statutory periods are our reading, not a legal opinion.}\label{tab:installed-base}\\
+\toprule
+\textbf{Asset} & \textbf{Installed base} & \textbf{Service life or certificate lifetime} & \textbf{Update channel}\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Asset} & \textbf{Installed base} & \textbf{Service life or certificate lifetime} & \textbf{Update channel}\\
+\midrule
+\endhead
+\midrule\multicolumn{4}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Smart meter gateways and Smart Metering PKI & 3,172,579 metering locations with smart metering systems, 30 June 2026~\cite{bnetza-rollout-2026} & Root certificate 8 years, root key 3 years (current root key to 27 August 2028); sub-authorities 5 years; gateway administrators 3 years; other end entities 2 years~\cite{bsi-tr-03109-4,sm-root-sn4} & U3; certificates renewed in the sector PKI~\cite{bsi-tr-03109-4}\\
+\addlinespace[0.25em]
+Electricity meters & 54.1 million metering locations, 30 June 2026~\cite{bnetza-rollout-2026} & Calibration period 8 years, extendable by testing~\cite{bt-20-6226} (our reading; not a legal opinion); one maker states a component life of at least 20 years~\cite{nzr-picus} & U5\\
+\addlinespace[0.25em]
+Health cards (insured persons' cards eGK, practitioner cards HBA, institution cards SMC-B) & Almost 75 million insured with eGK G2.x, November 2025; 413,377 HBA issued by July 2023~\cite{gematik-popp,bt-20-7896} & Card-verifiable certificates at most 5 years (profile of 2022)~\cite{gematik-tsp-cvc} & U4\\
+\addlinespace[0.25em]
+Health connectors & 1,449 RSA-only connectors on 2 January 2026, almost 10,000 in mid-November 2025~\cite{gematik-hilfe-2026}; more than 22,000 instances of the telematics infrastructure (TI) gateway, 31 October 2025~\cite{gematik-dashboard-2025} & RSA-only hardware certificates expired at the end of 2025 after a two-year extension~\cite{gematik-rsa2ecc} & U3: replacement or move to the TI gateway; firmware update where the box is compatible~\cite{gematik-rsa2ecc,gematik-rsaecc-2025}\\
+\addlinespace[0.25em]
+Smart tachograph & One European root since 14 June 2018, on brainpoolP256r1~\cite{erca-root} & Root certificate 34 years and 3 months; root key 17 years; vehicle-unit certificate 15 years and 3 months; driver card 5 years~\cite{reg-2016-799} & U3, U5; link certificate from the old root to the new~\cite{reg-2016-799}\\
+\addlinespace[0.25em]
+C-ITS vehicle stations & 1.5 million operational vehicles of one maker in trust with one pilot site, end-2024 report~\cite{croads-2024} & Authorisation tickets at most 1 week, preloading at most 3 months; root authorities at most 5 years~\cite{citscp-3} & Tickets renewed without replacing the vehicle~\cite{citscp-3}\\*
+\addlinespace[0.25em]
+Payment cards, for comparison & About 100 million cards of the national debit card scheme; 1,397,000 active terminals, H1 2026~\cite{girocard-h1-2026} & Cards usually reissued four years after issue~\cite{girocard-faq}; terminals 5 to 6 years, 5.57 modelled for Germany~\cite{oxford-edpia-2024} & U4 for cards\\
+\end{longtable}
+\endgroup
+
+Table~\ref{tab:installed-base} shows replacement cycles that range from one week for vehicle tickets to decades for the tachograph root, and no source counts the installed base by key type. Table~\ref{tab:transfer-matrix} takes these cycles, with the evidence of sections~\ref{sec:8-1} and~\ref{sec:8-2}, and asks for each element of the plan whether it holds in each sector.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}P{\dimexpr 0.22\linewidth-2\tabcolsep\relax}P{\dimexpr 0.26\linewidth-2\tabcolsep\relax}P{\dimexpr 0.26\linewidth-2\tabcolsep\relax}P{\dimexpr 0.26\linewidth-2\tabcolsep\relax}@{}}
+\caption{The transfer matrix. Our assessment, based on sections~\ref{sec:4}, 7 and 8. Cells marked ``not verified'' are research tasks, not findings.}\label{tab:transfer-matrix}\\
+\toprule
+\textbf{Plan element} & \textbf{Electricity} & \textbf{Health} & \textbf{Transport}\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\thetable\ (continued)}}\\
+\toprule
+\textbf{Plan element} & \textbf{Electricity} & \textbf{Health} & \textbf{Transport}\\
+\midrule
+\endhead
+\midrule\multicolumn{4}{@{}r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Inventory per process and device class & Possible from public profiles; fleet data missing & Fleet data missing & Fleet data missing\\
+\addlinespace[0.25em]
+Classical step-up prepared in the hardware & Yes, security modules~\cite{bsi-tr-03116-3} & No for cards: fixed to brainpoolP256r1~\cite{gemspec-krypt} & Yes, tachographs~\cite{reg-2016-799}\\
+\addlinespace[0.25em]
+Rehearsed non-digital fallback & Yes: voice system, backup control room, cascade over agreed channels & Partly; not verified & Partly; not verified\\
+\addlinespace[0.25em]
+Who can declare the trigger & National regulator and security agency with the TSOs & National operator and security agency & EU level for road; national and EU for rail\\
+\addlinespace[0.25em]
+What recovery cannot repair & Simultaneous switching already executed & Confidentiality of recorded data & Enforcement records already forged\\
+\addlinespace[0.25em]
+A second algorithm family in the rules & Not in the AS4 profile; RSA on legacy and emergency routes~\cite{bdew-uew-110,tso-fpm-22} & Hybrid key agreement for one protocol; none for cards~\cite{gemspec-krypt} & None for road; ECDSA and RSA suites in rail~\cite{subset-146}\\
+\addlinespace[0.25em]
+A post-quantum path specified & No & Partly: hybrid key agreement specified for record-system transport; none for signatures or cards~\cite{gemspec-krypt} & No\\*
+\addlinespace[0.25em]
+A common identity layer for organisations (business wallets) & For market roles and their service back-ends; not for gateways or control boxes (section~\ref{sec:7}) & For institutions as organisations; cards and connectors stay on their own PKI & For operators and authorities; not for vehicles, tachographs or train-control keys\\
+\end{longtable}
+\endgroup
+
+Three elements transfer to every sector we looked at: the inventory, the authenticated out-of-band directory, and hash commitments made in advance. None of them needs a new algorithm. All three can start now.
+
+\textbf{A blueprint (our proposal).} Each sector runs its own PKI with its own fixed profile: AS4 and the sector PKI in electricity, cards and connectors in health (section~\ref{sec:8-1}), the tachograph root and the vehicle certificate policy in transport (section~\ref{sec:8-2}). Each must migrate separately. An identity, role and directory layer in business wallets would be migrated once and reused across sectors, once the proposed regulation is adopted and its profiles exist (Table~\ref{tab:transfer-matrix}). The device layer stays sector-specific (section~\ref{sec:7-4}).
+
+\section{Policy and governance}\label{sec:9}
+
+\textbf{Regulator and security agency.} Trigger levels bound to advisories. An inventory duty with reporting. A yearly sector exercise, on the model of the yearly tests of communication systems and control-room facilities (Regulation (EU) 2017/2196, Articles 48 and 49)~\cite{ncer}; black-start capability itself is tested at least every three years. Governance of the hash-linked log.
+
+\textbf{Sector rules.} Two algorithm families and algorithm policy as data in the market-communication profile and in the technical guideline. A documented second route for stability-critical exchanges. Ceilings on switchable power per channel.
+
+\textbf{The gap in the rules.} None of the four instruments we examined, the sector's security catalogue, the national implementation of NIS-2, the EU network code on cybersecurity and the Cyber Resilience Act, mandates agility, a cryptographic inventory or post-quantum migration~\cite{bnetza-itsk,enwg-5c,bsig-30,nccs,cra}. The NIS-2 implementation requires concepts for the use of cryptography, and a government guideline of 11 September 2026 states that binding deadlines for critical infrastructure are still to be set~\cite{bsig-30,enwg-5c,leitlinie-2026}. We propose agility as an essential requirement for connected products and as a sector duty for operators. The EU coordinated roadmap for post-quantum cryptography reads the Cyber Resilience Act differently: support for cryptographic agility ``would need to be systematically implemented'' from December 2027~\cite{eu-pqc-roadmap}. Our reading of these instruments, and of the difference from the roadmap's, is not a legal opinion.
+
+\textbf{European certification.} The Agreed Cryptographic Mechanisms of the European Cybersecurity Certification Group in version 3.0 of December 2026 still list brainpoolP256r1 as agreed (status admissible, acceptance at least to 2033)~\cite{eccg-acm3}. The list is guidance, not a rule, though its use ``may be mandatory in some contexts''~\cite{enisa-acm-review-2026}. In our reading, its status does not reflect the December findings, and its equal treatment of curve sizes argues neither for nor against the step-up (section~\ref{sec:2}; finding 3). The larger Brainpool curves are outside the NSA suites too; that is NSA policy, not a published finding about them (finding 3). In our assessment, a certificate for a gateway security module that relies on acceptance ``at least to 2033'' would lose its basis if the sub-group applies its accelerated rule, and operators and the regulator should plan for that case. Whether these modules are certified under the European scheme, rather than a national one, was not verified. No European rule forces the step-up today. The decision is the sector's.
+
+\textbf{European wallet rules.} The implementing acts of the proposed business-wallet regulation would designate protocols and standards (section~\ref{sec:7-3}). They are the place for algorithm policy as data, a second family, a post-quantum path~\cite[section 17]{paperA} and, we propose, delegation to devices. Channel availability rules do not replace an operator's offline fallback.
+
+\textbf{Procurement.} Update rights and recovery become conditions of purchase. Recovery becomes an acceptance test: a signed update of trusted keys, revocation of a credential independently of its signing key, and recovery of a verifier that is offline.
+
+\textbf{Long-retention exchanges first,} in health, energy and industrial services: confidentiality lifetime, negotiated hybrid mode and fallback behaviour documented per exchange.
+
+\textbf{Disclosure.} In our assessment, operators of critical infrastructure learn of a weakness through their national authority. We could not verify whether that authority was briefed in December 2026. ENISA's statement of 7 December does not say whether ENISA, the Commission or the Member States were informed~\cite{enisa-ai-pqc-2026}. We ask that the existing channel to the operators' contact points (S3) carry a pre-agreed ``prepare'' message that starts defined actions without revealing content, and that its authentication be defined.
+
+\textbf{What policy cannot do.} It cannot guarantee access to foreign classified results, and it cannot replace fielded hardware within one procurement year. A plan that depends on either will fail. A plan that moves authority to independent channels depends on neither.
+
+\section{Limitations and conclusion}\label{sec:10}
+
+\subsection{Limitations}\label{sec:10-1}
+
+\begin{itemize}
+\item{} The undisclosed result is unknown. Everything said about 256-bit curves is conditional, and one reading of the US advisory is that it restates policy.
+\item{} The inventory comes from specifications. It shows what is permitted or required, not what is installed.
+\item{} The plan is a design. It has not been exercised, and in our assessment manual operation cannot run for long with today's share of distributed generation.
+\item{} The readings marked as ours and not a legal opinion, among them those in finding 5 and sections~\ref{sec:7-1} and~\ref{sec:9}, have not had a legal review.
+\item{} The case covers Germany only. We did not examine whether electricity sectors in other Member States also fix one curve.
+\item{} We describe the cascade between grid levels from the sector guide~\cite{kaskade-lf6}; we did not read the application rule VDE-AR-N 4140 itself.
+\item{} The paper rests on specifications, regulations and agency statements. It does not review the research literature on energy-sector security, emergency planning or post-quantum migration in operational technology.
+\item{} Health and transport are transfer arguments; several cells of Table~\ref{tab:transfer-matrix} are open.
+\item{} We could not verify that version 3.0 of the Agreed Cryptographic Mechanisms has been formally adopted as guidance under the European scheme, as version 2.0 was.
+\item{} Our quotations of the Council's text come from document 9684/26. The Council reached its general approach on document 10346/26, which we did not compare.
+\item{} Section~\ref{sec:7} rests on a regulation that is not agreed and on standards that are not final (December 2026). Its comparison is qualitative and our own, and its dates are planning assumptions. The author's employer has a commercial interest in two of its paths (Declarations).
+\item{} Contact lists, key material and site-specific switching sequences are not in the paper and stay with each operator.
+\end{itemize}
+
+\textbf{Further work.} The redispatch outline at the end of section~\ref{sec:6-2} is a proposal that no operator has reviewed. It needs input from transmission and distribution system operators: which flows use which route, who decides each switch, and how the order of fallback fits their own procedures. We invite that input. The ranking in section~\ref{sec:6-5} needs the same test against operators' own experience. The paths of section~\ref{sec:7} need it too: a pilot of the overlay among a few operators (S5) would show whether offline verification, onboarding through the out-of-band directory and the drill work in practice. The delegation to devices proposed in section~\ref{sec:7-5} needs specification and a test. Which manual emergency procedures the operators exercise, and how often, is not published; their input would show it.
+
+\subsection{Conclusion}\label{sec:10-2}
+
+The German electricity sector rests on one 256-bit curve, brainpoolP256r1, for the AS4 communication between its market parties, for its smart meter gateways and for the gateway channel that controls the devices behind them. Its AS4 rules fix that curve and provide no second. The channels kept outside AS4 use RSA for signed e-mail, and one optional route uses P-256. No public source names brainpoolP256r1. But one browser vendor has acted against P-256, a curve of the same size, and a second has named it, after a disclosure that nobody outside a small circle can assess. An NSA advisory of the same week lists all curves but P-384 and P-521, brainpoolP256r1 among them, without saying that the discoveries concern them. That the sector's curve is exposed too is our planning assumption (section~\ref{sec:2}).
+
+The sector cannot respond by migrating in weeks. It can respond by preparing to operate without trusting the curve. Most of what it needs exists: a telephone standard, a backup control room, a cascade that can fall back to voice, a backup route by e-mail, security modules that are required to support larger curves~\cite{bsi-tr-03116-3}. What is missing is mostly short and cheap: an inventory; a directory of who may instruct whom, exchanged out of band; symmetric keys shared in advance between the parties that matter most; hash commitments to the records that must survive; a second algorithm in the profile; a trigger; and a drill. Section~\ref{sec:6-5} ranks these steps and gives the reason for each: an operator starts with the inventory and an out-of-band fallback, the sector with a second algorithm in the AS4 profile. The BSI advised a swift and consistent move, with high-risk use cases moved as early as possible. The NSA asked to ``immediately accelerate'' the transition and NIST to ``aggressively accelerate'' it, and the laboratories that found the weaknesses are ``aggressively bringing forward'' their own migration. Phase 0 of the plan answers at that pace, with first steps within 90 days that need no European deadline.
+
+The author's company develops organisational wallet software and has a commercial interest in the path proposed below (see Declarations).
+
+An emergency plan covers the interval; it does not end the dependence. Section~\ref{sec:7} compared three ways out, and our proposal follows from it: retrofit, do not wait for a replacement. Migrating the legacy infrastructure in place is slow by construction. The sector PKI issues one certificate triple per role and replaces the three together, a new profile and a new PKI generation must reach every market party, and the field devices follow update cycles of years to decades (sections~\ref{sec:3} and~\ref{sec:7-4}). We therefore propose to keep the existing protocols and to start now to add post-quantum-resilient business wallets beside them as a second route, beginning with a pilot among the stability-critical parties (S5). Regular use follows the decision on the target architecture (S6). AS4 and the other routes stay. Beside them, identity, role, authority and the directory are held as credentials in organisational wallets, with keys in at least two algorithm families and a signature sent beside each unchanged message (path (b), section~\ref{sec:7-2}). The legacy channel then no longer carries trust alone. It can be upgraded at its own pace (path (a)), which stays necessary and is the shortest legal route.
+
+The pilot does not have to wait for the proposed European Business Wallets regulation or for its standards. That regulation is still a proposal~\cite{com-2025-838}, and a wallet on today's minimum profile, P-256, would fail together with the curve (section~\ref{sec:7-4}). What exists now is the guidance of the cybersecurity agencies on hybrid mechanisms and crypto agility, and it is enough to start building and piloting. The profile for the pilot is still to be written (section~\ref{sec:7-5}), and a post-quantum profile for business wallets does not yet exist (Table~\ref{tab:staged-route}). The European list of agreed mechanisms requires that hybrid modes combine mechanisms so that all of them ``need to be broken simultaneously''~\cite{eccg-acm3}, and ENISA recommends crypto agility and the combination of algorithms~\cite{enisa-ai-pqc-2026}. A wallet layer built to that guidance from the first day, with a classical and a post-quantum family side by side, algorithm policy published as data and offline verification, is where business wallets are well suited. They run on servers, they can hold several keys at once, and they separate identity from transport (section~\ref{sec:7-4}). The amended eIDAS regulation already provides trust lists and attested attributes~\cite{reg-2024-1183}, and the proposed regulation points to the same architecture for every sector. An operator that starts now therefore builds towards the European target, not beside it, and the identity layer it builds could serve other sectors. Under the conditions of section~\ref{sec:7-5} this path is built for change: the trust layer can follow the next result without a new channel.
+
+Because of the commercial interest disclosed above, the proposal should be judged on requirements that any conformant product can meet, not on who makes it. There are five. Keys in two algorithm families, with a verifier that accepts a message only if both signatures are valid. Algorithm policy published as data. Offline verification against trust anchors cached before the event. Open standards and no dependence on one vendor. And the gate of Table~\ref{tab:staged-route}: the pilot passes a drill with offline verification and a measured switch-over time. We ask that an independent body, for example the security agency or the regulator, evaluate that pilot.
+
+Three limits stay. No wallet reaches the gateways and control boxes in the field. The overlay never replaces the out-of-band fallback (O2), because a fallback must fail independently of the main channel. And replacing market communication by wallet-to-wallet exchange (path (c)) remains a later decision, once the proposed regulation is adopted and its implementing acts and post-quantum profiles exist.
+
+The December statements asked for immediate and aggressive acceleration. In our assessment, this pace is the new normal in the age of what the White House calls ``Super Intelligence'', and cryptography has become a perishable asset. The sector needs the emergency plan now and, as the durable answer, a standing capability of speed, preparedness, governance, risk analysis and monitoring, with high-speed crypto agility built along the mitigation paths of section~\ref{sec:7}.
+
+The sector already knows how to run without its normal systems. The public rules we examined do not yet apply that knowledge to its cryptography.
+
+\section*{Declarations}\phantomsection\addcontentsline{toc}{section}{Declarations}\label{sec:declarations}
+
+\textbf{AI assistance.} This paper was prepared with the assistance of an AI model, which was used for document research, drafting and consistency checks. Parts of the evidence were gathered by automated research runs. The fact checks of 6 and 7 December 2026 were also AI-assisted. The author is responsible for the content.
+
+\textbf{Competing interests.} The author is Managing Director of Spherity GmbH, which develops digital identity, verifiable credential and organisational wallet software, including software intended for European Business Wallets under the proposed regulation. The company has a commercial interest in every place where this paper proposes wallets or credentials: the organisational-credential overlay in phases 0, 3 and 4 of the plan (section~\ref{sec:6-2}); paths (b) and (c) of section~\ref{sec:7}; priorities S5 and S6 of Table~\ref{tab:priorities}; the identity layer and the blueprint of the transfer section (section~\ref{sec:8-3} and Table~\ref{tab:transfer-matrix}); the wallet rules of the policy section (section~\ref{sec:9}); and the recommendation of the conclusion (section~\ref{sec:10-2}). Spherity GmbH is a partner in the project energy data-X, whose specification VDE SPEC 90003-2 this paper cites in finding 8~\cite{vde-spec-90003-2}. To limit the effect of this interest, section~\ref{sec:7} names no products or vendors, compares the three paths on stated criteria (Table~\ref{tab:mitigation-paths}), states the author's proposals as such, and states the limits of the wallet paths with the same weight as their advantages. No product, customer project or internal document of the company was used as evidence.
+
+\textbf{Sources and method.} Sources are cited by number and listed in the References. Estimates, assessments and proposals of our own are stated as such in the text. German sources are quoted in German with an English gloss in brackets. All source checks were AI-assisted (see AI assistance above). In a final check, the quotations in this paper were compared with stored copies of their sources where a copy was held, which was the case for about three in four. The remaining quotations were taken from the sources during research and were not compared again. Errors remain the author's responsibility.
+
+\textbf{Data availability.} The paper uses public documents only, listed in the References; no data set was produced.
+
+\textbf{Scope.} The paper contains no new cryptanalysis and no attack instructions. It describes consequences at the level of processes. It does not describe individual installations. Nothing in this paper is legal advice. Readings of laws and regulatory decisions are the author's and have had no legal review. The plan is a proposal for discussion. It does not replace an operator's own procedures or the guidance of the national authorities. The aim on the title page has a stated limit: the design is built to tolerate the loss of any single algorithm family at an unknown time, has not been exercised, and does not promise security against every future result.
+
+\textbf{Companion paper.} C. Stöcker, \emph{Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure}, Spherity GmbH, Version 1.0, 7 December 2026~\cite{paperA}.
+
+\textbf{Licence.} Except where otherwise noted, this work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), \url{https://creativecommons.org/licenses/by/4.0/}. © 2026 Carsten Stöcker, Spherity GmbH. Quotations and third-party material remain the property of their owners.
+
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}
