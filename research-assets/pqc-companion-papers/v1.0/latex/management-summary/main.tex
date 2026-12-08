@@ -1,0 +1,808 @@
+\pdfoutput=1
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array,calc}
+\usepackage{ragged2e}
+\usepackage{caption}
+\usepackage{cite}
+\newcommand{\citep}[1]{\cite{#1}}
+\linespread{1.02}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{bookmark}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{enumitem}
+\setlist{itemsep=0.15em,parsep=0pt,topsep=0.1em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em plus 0.1em}
+\setlength{\emergencystretch}{3em}
+\urlstyle{same}
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{0.5em}
+\setlength{\LTpost}{0.2em}
+\captionsetup{font=small,labelfont=bf,skip=0.35em}
+\AtBeginEnvironment{longtable}{\small}
+\providecommand{\tightlist}{\setlength{\itemsep}{0.15em}\setlength{\parskip}{0pt}}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}{-1.6ex \@plus -.5ex \@minus -.2ex}{0.6ex \@plus .1ex}{\normalfont\large\bfseries}}
+\makeatother
+\hypersetup{pdftitle={Cryptography can now fail faster than critical
+infrastructure can replace
+it},pdfauthor={Carsten Stöcker},pdfsubject={Management summary of two research papers},pdfkeywords={critical
+infrastructure; crypto agility; post-quantum cryptography; AI-assisted
+cryptanalysis; business wallets; emergency planning}}
+\title{Cryptography can now fail faster than critical infrastructure can
+replace it}
+\author{Carsten Stöcker, Spherity GmbH}
+\date{}
+\renewenvironment{abstract}{\small\begin{center}\bfseries In one
+minute\end{center}\vspace{-0.4em}}{\par}
+\begin{document}
+\begin{center}
+\vspace*{2.2em}
+\parbox{0.89\textwidth}{\centering\LARGE\bfseries\linespread{1.08}\selectfont Cryptography
+can now fail faster than critical infrastructure can replace it\par}\par
+\vspace{1.2em}
+\parbox{0.89\textwidth}{\centering\large\linespread{1.1}\selectfont Management
+is accountable: name a lead within 30 days, close the first gaps within
+90 days, and immediately and aggressively build the ability to change
+algorithms\par}\par
+\vspace{1.3em}
+\parbox{0.89\textwidth}{\centering\normalsize\itshape Management summary
+of two research papers, for executives of critical infrastructure,
+energy executives, policy makers and regulators\par}\par
+\vspace{1.5em}
+{\large Carsten Stöcker, Spherity GmbH\par}
+\vspace{1.1em}
+\parbox{0.94\textwidth}{\centering\small Version 1.0, December 2026, DOI
+10.5281/zenodo.24979075. AI-assisted (see section 10). Summarises Paper
+A, \emph{Cryptanalytic power is concentrating: a crypto-agile trust
+stack for those outside the first circle of disclosure} (102 pages, DOI
+10.5281/zenodo.24966778), and Paper B, \emph{A cryptographic emergency
+plan for critical infrastructure: the German electricity sector as the
+worked case} (65 pages, DOI 10.5281/zenodo.24966780). References such as
+(A §3.1) point to sections of the papers.\par}\par
+\end{center}
+\vspace{1.6em}
+\begin{abstract}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{The trigger.} On 2 December 2026 three US agencies stated that
+  American AI companies ``have disclosed discoveries that impact the
+  security of some cryptography currently in use''. What was found is
+  not published.
+\item
+  \textbf{The mixed signal.} The agencies see no ``immediate and
+  widespread threat''. On the same day the NSA advised operators of
+  national security systems ``to immediately accelerate the transition
+  to post-quantum cryptography''.
+\item
+  \textbf{The dependence.} In our assessment, the ability to find such
+  weaknesses sits with very few actors. Most governments and operators
+  receive guidance without content.
+\item
+  \textbf{The second threat.} AI agent frameworks already automate cyber
+  attacks at machine speed. The defence that agencies recommend, zero
+  trust, rests on the same cryptography.
+\item
+  \textbf{The problem.} In our assessment, hardware in the field cannot
+  change its cryptography in the time between an advisory and a break.
+  The German electricity sector, our worked case, rests on one 256-bit
+  curve and has no second algorithm ready.
+\item
+  \textbf{The conclusion.} Cryptography has become a perishable asset.
+  The answer is the ability to change algorithms fast under rehearsed
+  governance, and an emergency plan for the cases where change is too
+  slow.
+\item
+  \textbf{The condition.} Trust infrastructure is an ecosystem
+  technology. It needs ecosystem leadership and focused collaboration
+  with specialists.
+\item
+  \textbf{The proposal.} A five-phase emergency plan, six steps an
+  operator can start now, six sector decisions, and business wallets
+  with two key families as the first part of the trust stack to build.
+\end{itemize}
+
+\end{abstract}
+
+\section{The situation}
+
+\textbf{What is known.} The US statement of 2 December 2026
+\citep{us-joint} says that AI models have ``demonstrated the capability
+to solve some of the most complex and previously unsolved problems in
+the field of mathematics'' and that this has ``real implications for the
+digital security systems''. Three days later two US AI laboratories
+wrote \citep{labs-joint} that their researchers, ``while testing
+unreleased models'', had ``separately found weaknesses in some of the
+cryptography that protects the internet''. They added: ``The weaknesses
+are in the underlying mathematics and have always existed.'' They are
+moving the migration of their own systems forward ``to the first half of
+2027''.
+
+\textbf{What agencies advise.} NIST says organisations ``should
+aggressively accelerate'' their transition \citep{nist-statement}. The
+German BSI advises a swift and consistent move to quantum-safe
+cryptography and names the first step: ``Kryptografische Abhängigkeiten
+müssen inventarisiert werden'' {[}cryptographic dependencies must be
+inventoried{]} \citep{bsi-pm}. ENISA recommends crypto agility and the
+combination of two or more algorithms \citep{enisa-ai-pqc}.
+
+\textbf{What is not known.} No one has named an algorithm, a curve or a
+key size. One browser vendor intends to stop trusting
+certificate-authority keys on the curve P-256 from 15 March 2027
+\citep{chrome}. Of the 256-bit curves, only P-256 is named in a public
+measure. An NSA advisory lists all curves but P-384 and P-521, without
+linking them to the discoveries \citep{nsa-immediate}. We therefore
+treat the exposure of 256-bit curves as a planning assumption, not as a
+fact (A §3.1, B §2). Paper A is \citep{paperA}, Paper B is
+\citep{paperB}.
+
+\section{What has changed}
+
+\textbf{AI-assisted mathematics now reaches what humans alone did not.}
+The Riemann hypothesis stood unproven for 167 years. On 20 November 2026
+a mathematician at one of the two laboratories wrote: ``I believe I
+have, working with Claude, discovered a proof of the Riemann
+Hypothesis'' \citep{rh-note}. The journal \emph{Nature} reported the
+claim the same day and quoted a Fields medallist: ``If this fully checks
+out, it is clearly a historic milestone in mathematics''
+\citep{nature-rh}. One day later the organisations behind the proof
+language and its mathematics library stated: ``We hereby certify that
+both the statement and the proof of the Riemann Hypothesis are
+correct.'' \citep{lean-rh} The proof was released as about 17 million
+lines for a machine proof checker. It is the work of a human with an AI
+model. On 4 December the institute that offers the prize for this
+problem wrote that the journey ``to the required state of rigorous human
+understanding will undoubtedly be arduous'' \citep{clay-rh}. We found no
+peer-reviewed account of the proof. It is not the only such result. On 6
+October 2026 the other laboratory had released manuscripts that it
+describes as ``produced by an unnamed internal OpenAI model'' and as
+``raw research data''. One of them, dated 30 September, sets out a proof
+of a weaker form, the quasi-Riemann hypothesis \citep{qrh}. No source we
+found links either result to a break of any cryptography in use. We cite
+them as examples of what has changed. Public-key cryptography is trusted
+because the best mathematicians have tried for decades to break it and
+failed. Its hard problems are assumptions, not proven facts. If
+AI-assisted mathematics can settle a question that resisted every human
+attempt for 167 years, then ``nobody has broken it so far'' is no longer
+evidence that nobody will. In our assessment, mathematical capability of
+this kind, applied to cryptography, can find patterns and shortcuts that
+humans did not find. This is a massive shift, and it is the new normal.
+
+\textbf{A historical comparison helps, with one difference.} Polish
+mathematicians broke the Enigma cipher from 1932 and shared their
+results with France and Britain in July 1939
+\citep{bletchley-enigma, bl-polish}. At Bletchley Park, Alan Turing,
+Gordon Welchman and their colleagues built on this work and scaled it up
+with machines. Bletchley often disguised its reports so that the other
+side would not learn that its cipher had been broken. In our reading two
+lessons hold today. A cipher can fall to mathematics, helped by
+intelligence material and machines, long before anyone could try every
+key. And its users can be the last to know. The difference, in our
+assessment, is scale. Then, mathematicians worked with hand methods and
+electromechanical machines. Today, world-class cryptographers work with
+AI models that do mathematics and with very large computing fleets. They
+can find shortcuts that human teams alone would not find.
+
+\textbf{The capability is concentrated.} In our assessment, finding such
+weaknesses takes frontier AI models, expert teams and very large
+computing capacity. Compute is necessary and, for the recommended key
+sizes, not sufficient. Owners named as US companies held 75.2 \% of the
+AI computing capacity counted by one publisher at the end of 2025 (our
+computation). Of deliveries to mid-2026, 72.0 \% went to the United
+States and 5.1 \% to the EU (A §2.2). No European model is at the
+frontier. This is a statement about capability and dependence, not about
+intent (A §2.5).
+
+\textbf{Knowing first is a resource.} Whoever holds a result before it
+is public can protect their own systems first. The laboratories reported
+to the US government and do not publish their methods. This is not a
+criticism of responsible disclosure: publishing an unmitigated weakness
+would be worse. But it creates a first circle of those who are told, and
+everyone else. Most governments, most operators of infrastructure and
+almost all organisations are in the second position (A §1, §4.5).
+
+\textbf{This is a new normal, not one more migration.} Migration
+planning has assumed one known threat, the quantum computer, and a date
+in the 2030s. An AI-assisted result can arrive at any time and can hit
+any single family of algorithms, a post-quantum one included. In 2026 no
+result made an algorithm stronger. The margin can shrink without notice
+and cannot grow (A §3.3). ``Whoever plans for one more orderly migration
+plans for the last crisis.''
+
+\section{The second threat: AI-automated cyber attacks}
+
+\textbf{Outside the scope of the two papers, and equally important.} The
+papers deal with AI that weakens the mathematics of cryptography. A
+second development runs in parallel: AI agents that automate the attack
+itself. Both meet in the trust infrastructure. This section does not
+come from the papers; its sources were checked for this summary.
+
+\textbf{What is documented.} Since autumn 2026 agencies warn of
+``agentic offensive frameworks'': software that lets AI models plan and
+run the steps of an intrusion. The US agency CISA names five, ARTEX
+among them, and ``has observed and responded to numerous incidents'' at
+federal, state and local bodies and at critical infrastructure
+organisations \citep{cisa-aof}. The UK National Cyber Security Centre
+has seen ``a marked rise in AI-assisted cyber attacks'' since September
+2026 \citep{ncsc-agentic}. The FBI writes that ARTEX ``enables threat
+actors with minimal technical expertise to conduct complex, multi-target
+operations simultaneously'', with some intrusions reaching privileged
+access ``in under three hours'' \citep{fbi-flash}. Google reports a
+framework that compares software before and after a patch, drafts
+exploits and runs them ``without human intervention''. It counted 22
+zero-day exploits in August 2026, against an average of 8 a month in
+2025 \citep{gtig}. On what changes, the agencies agree. CISA: the
+frameworks ``do not change the tactics, techniques, and procedures'';
+they let attackers ``operate at a greater speed and scale''. Table 1
+lists documented cases by sector.
+
+\Needspace*{0.36\textheight}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2424}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5455}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2121}}@{}}
+\caption{Documented AI-enabled attacks on critical infrastructure, by
+sector, 2025 and 2026. Every sector shown counts as critical
+infrastructure in the broad sense of the EU NIS2 Directive or the US
+list of critical infrastructure sectors (our classification). We found
+no named energy case.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sector
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What is documented
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Who says so
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sector
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What is documented
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Who says so
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Government services & UK welfare system, November 2026: online services
+offline after ``a deliberate cyber-attack which was enabled by AI
+tools'' & UK DWP, Dec 2026 \citep{dwp} \\
+Finance & Attacks with an AI agent framework on South Korean financial
+institutions; personal data of about 67,000 people taken & FBI, 13 Nov
+2026 \citep{fbi-flash} \\
+Telecommunications & A two-week ``human-directed autonomous intrusion
+campaign'' against a European provider; subscriber and billing data
+extracted & CERT-EU, 1 Dec 2026, citing researchers
+\citep{certeu-brief} \\
+Operators, sector not named & Switzerland: operators ``across at least
+two sectors'' compromised with AI agents. United States: ``numerous
+incidents'' at federal, state and local bodies and critical
+infrastructure organisations & Swiss NCSC, 24 Nov 2026 \citep{ncsc-ch};
+CISA, 1 Dec 2026 \citep{cisa-aof} \\
+Supply chain & Compromise of one cloud backup supplier, then ``attempted
+sign-ins to more than 2,250 downstream tenants'' & FBI, 13 Nov 2026
+\citep{fbi-flash} \\
+Health, emergency services & Data extortion with an AI coding agent
+against at least 17 organisations & AI developer, Aug 2025
+\citep{ai-misuse-2025} \\
+\end{longtable}
+
+\textbf{Energy is a matter of time.} The FBI lists energy among the
+sectors targeted with ARTEX. We found no documented AI-enabled attack
+that breached an energy, water, transport or law-enforcement system. In
+our assessment that is a matter of time. The UK centre judges it
+``highly likely that between now and 2028, AI-powered malware will have
+been used in a ransomware attack'' on UK critical national
+infrastructure \citep{ncsc-ar2026}.
+
+\textbf{Combined, this is the ``fire sale'' scenario.} The term comes
+from a 2007 film: a coordinated attack takes down a country's transport,
+then its finance and telecommunications, then its utilities. A shop's
+fire sale clears the whole stock: ``everything must go''. No agency uses
+the term, and it has not happened. The documented cases involve several
+tools and actors, not one campaign. AI agents remove the need for a
+large expert team and act at machine speed. If cryptography fails at the
+same time, forged identities, commands and updates are accepted as
+genuine, and nothing proves who is asking. This is a scenario, not a
+forecast. It is the reason to treat AI-automated attacks and
+cryptographic agility as one topic for the management body.
+
+\textbf{Cryptography is the prerequisite for this defence too.} The
+agencies do not answer with a new product. CISA asks for
+``phishing-resistant multifactor authentication'', least privilege and
+segmented networks. The UK centre writes that nearly everything it has
+seen ``can be prevented by implementing cyber security best practice,
+the application of modern cyber security approaches like zero trust''.
+Zero trust means that no request is trusted because of where it comes
+from. The US standards institute NIST puts it this way: ``Authentication
+and authorization (both subject and device) are discrete functions
+performed before a session to an enterprise resource is established.''
+\citep{nist-zta} Each such check is a cryptographic operation: a
+signature at login, a certificate for a device, a signed token, a signed
+update, a signed log. In our assessment this makes secure and robust
+cryptography, and the trust infrastructure behind it, the foundation of
+the defence against automated attacks. If a signature can be forged,
+every check passes for the forger, at machine speed. Crypto agility is
+therefore not a second programme beside zero trust. It is its
+precondition.
+
+\textbf{Verifiable evidence graphs.} Against attackers that act within
+hours, checks must run automatically and rest on evidence a machine can
+verify. We call the linked, signed records that make this possible a
+verifiable evidence graph: who an organisation, a person, a device or an
+AI agent is, who authorised it, which software and data it uses, and
+what was changed by whom. Every record names its issuer and can be
+revoked. Examples:
+
+\begin{itemize}
+\tightlist
+\item
+  A switching instruction is executed only if it carries the sender's
+  role credential and mandate.
+\item
+  A firmware update is accepted only with signed provenance from the
+  manufacturer, in two algorithm families.
+\item
+  An AI agent presents a scoped, revocable delegation from its principal
+  before it may act.
+\item
+  A supplier's access is bound to a credential the customer can check
+  and revoke, not to a shared password.
+\item
+  Logs are signed, so that an intruder cannot rewrite them. CISA asks
+  that logs are protected ``from tampering''.
+\end{itemize}
+
+Business wallets hold and present these proofs (section 7). The term and
+the examples are ours. They are not in the papers and they are untested
+in this sector.
+
+\section{The challenge in critical infrastructure}
+
+\textbf{Cryptography in the field changes slowly.} A server setting
+changes in days to weeks. Firmware with a fixed root of trust takes
+years and may need new hardware. For embedded infrastructure without
+remote update, change takes 15 to 25 years (A §5.1). And the update
+itself is protected by the cryptography in doubt: ``The remedy and the
+risk travel through the same key.''
+
+\textbf{The German electricity sector as the worked case (B §4).}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{One curve carries the sector.} Market communication (AS4), the
+  smart meter gateways and the gateway channel to controllable devices
+  all rest on brainpoolP256r1.
+\item
+  \emph{No second algorithm, no documented fallback.} The AS4 profile
+  says: ``Die zu verwendende Kurve MUSS BrainpoolP256r1 sein'' {[}the
+  curve to be used MUST be BrainpoolP256r1{]}.
+\item
+  \emph{No post-quantum path in the field.} The technical guideline for
+  gateways lists classical mechanisms only. In one certified security
+  module the loading of new code is blocked after delivery. Gateways
+  have no time-limited re-verification period, and the roll-out runs to
+  2032. In our assessment the roll-out is building this lock-in now.
+  Whether deployed gateways must be exchanged is an open question for
+  the module manufacturers and the security agency (B §7.8).
+\item
+  \emph{The systemic risk sits in the small devices.} The danger is many
+  devices switched at once, not one device.
+\item
+  \emph{No rule in force requires operators to be able to change an
+  algorithm.} This is our reading, not a legal opinion.
+\item
+  \emph{The sector has one real strength:} rehearsed manual emergency
+  procedures with voice lines and backup power.
+\end{itemize}
+
+Health and transport show the same pattern: the German health cards use
+the same curve, and the certificate of the European tachograph root on
+that curve runs to 2052 (B §8).
+
+\section{Why this needs C-level attention now}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{The only variable you control is your own speed.} Those
+  outside the first circle cannot see how much time is left. They can
+  change how long their own response takes (A §5.4, §18.2).
+\item
+  \textbf{The measures that help must exist before the event.} An
+  inventory, an out-of-band fallback and pre-shared keys ``help only if
+  they exist before a break'' (B §6.5). They cannot be bought on the
+  day.
+\item
+  \textbf{Forgery, not eavesdropping, is the main risk for
+  infrastructure.} If a signature can be forged, a forged switching
+  command or firmware update would be accepted as genuine and act at
+  once (B §2).
+\item
+  \textbf{AI already runs attacks on critical sectors (section 3).}
+  Defenders get less time for software flaws and for cryptography at
+  once. Both need an inventory and a tested ability to change.
+\item
+  \textbf{It is a duty of the management body.} For operators of energy
+  networks and energy installations, section 5e of the German Energy
+  Industry Act obliges the management to implement the requirements of
+  the IT security catalogue and to oversee this. It is liable to its
+  entity for damage it culpably causes, under company law
+  \citep{enwg-5e}. Section 5c requires the catalogue to cover concepts
+  and procedures for the use of cryptography \citep{enwg-5c}. For other
+  sectors, sections 38 and 30 of the German BSI Act set the parallel
+  duty \citep{bsig-38, bsig-30}. Article 20 of the EU directive NIS2
+  requires this of all member states for essential and important
+  entities \citep{nis2}. Canada's cyber centre asks organisations to
+  ``Designate an executive lead, establish governance'' \citep{cccs-ai}.
+  This is our reading, not a legal opinion.
+\item
+  \textbf{Today's procurement decides for decades.} Every device bought
+  without an upgrade path extends the dependence.
+\item
+  \textbf{Speed needs authority.} ``Agility without governance is a
+  capability that nobody is authorised to use. Governance without
+  agility is a decision that nobody can carry out.''
+\end{enumerate}
+
+\section{The proposed action plan}
+
+The plan is a design. It has not been exercised (B §6.4). Its first
+principle: never switch an essential service off because of a
+cryptographic doubt. Stability-critical functions keep running;
+deferrable market processes may be suspended.
+
+\textbf{In 30 days, each operator alone:} the management board names one
+accountable lead. The lead asks the providers of market communication,
+gateway administration and control systems for algorithm, key size and
+update path, and checks the call-back numbers with each direct
+counterpart.
+
+\textbf{In 90 days:} the inventory of stability-critical processes is
+complete. A directory and code lists are exchanged with direct
+counterparts. A two-channel rule is in the operating instructions. Hash
+commitments are made and the exchange of pre-shared keys has started.
+Ceilings on switchable power are defined. One table-top drill has been
+held (B §6.5).
+
+\textbf{The emergency plan has five phases (Table 2).} In the plan,
+national authorities declare the trigger levels ``watch'', ``prepare''
+and ``act''. In our assessment December 2026 corresponds to ``prepare''
+for 256-bit curves; the declaration belongs to the authorities.
+
+\Needspace*{0.38\textheight}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2121}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2121}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5758}}@{}}
+\caption{The cryptographic emergency plan in five phases (B
+§6.2).}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Phase
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+When
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What happens
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Phase
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+When
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What happens
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 Prepare & Now; quick wins in 90 days, structure by end of 2027 &
+Inventory; out-of-band directory; pre-shared keys; hash commitments;
+ceilings on switchable power; first drill \\
+1 Contain & Hours after ``act'' & Stop accepting the doubted algorithm
+where a second exists; two-channel rule for physical instructions;
+freeze firmware and certificate issuance \\
+2 Degraded mode & Days to weeks & Symmetric overlay plus voice and
+manual procedures; reduced market processes; daily situation report \\
+3 Recover & Weeks to months & New roots of trust; extend the wallet
+overlay from its existing base; switch gateways and control units that
+received larger-curve keys before the break \\
+4 Rebuild & Months to years & Rules for two algorithm families,
+algorithm policy as data, inventory duty, yearly drill; upgrade path in
+procurement \\
+\end{longtable}
+
+\Needspace*{0.33\textheight}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.0333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.0333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4667}}@{}}
+\caption{Twelve priorities, from Paper B, Table 10. O: an operator can
+act alone or with its direct counterparts. S: needs a sector
+decision.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Operators, now
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sector decisions
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Operators, now
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sector decisions
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+O1 & Inventory per process and device class; from it the migration plan
+& S1 & A second algorithm in the AS4 profile and a defined second
+route \\
+O2 & Out-of-band fallback: directory, call-back, two-channel rule & S2 &
+Field test of the larger curves the security modules already support \\
+O3 & Pre-shared symmetric keys and hash commitments & S3 & Trigger
+levels, who declares them, standing emergency rules \\
+O4 & Limits that need no cryptography: rate limits, ceilings on
+switchable power & S4 & Binding deadlines: inventory duty, two families,
+yearly exercise \\
+O5 & Procurement: upgrade path, update rights, recovery as acceptance
+test & S5 & Business-wallet pilot as second route for stability-critical
+exchanges \\
+O6 & Yearly drill with a measured switch-over time & S6 & Decision on
+the target architecture: upgrade, overlay or replace \\
+\end{longtable}
+
+\section{Business wallets: the first part of the trust stack to build}
+
+\textbf{What they are.} A business wallet holds an organisation's keys
+and its verifiable proofs: who it is, which market role it has, who may
+act for it. We call a wallet infrastructure post-quantum- and
+AI-resilient when its design tolerates the loss of any one algorithm
+family. We do not mean that any algorithm in it is unbreakable (B §7.8).
+
+\textbf{Why they matter here (B §7.4, §7.8).}
+
+\begin{itemize}
+\tightlist
+\item
+  A wallet layer is the one part of the trust stack an organisation can
+  build now, without waiting for a rule, a standard or new field
+  devices.
+\item
+  It must exist before a break. Identifying organisations and issuing
+  their credentials cannot be done safely over channels whose signatures
+  are in doubt.
+\item
+  It keeps a second algorithm family ready beside today's protocols,
+  which stay unchanged.
+\item
+  It separates identity from transport, holds algorithm policy as data,
+  and makes roles attested and revocable.
+\item
+  It is sector-neutral: the same layer serves energy, health and
+  transport.
+\item
+  It is the basis for zero trust between organisations: every request
+  can carry verifiable identity, role and mandate (section 3).
+\end{itemize}
+
+These advantages are our assessment, and each has a condition. They hold
+only with a post-quantum profile, offline verification against trust
+anchors cached before the event, and an independent fallback.
+
+\textbf{The limits and the sequence (Table 4).} A wallet is not
+post-quantum by itself. It never replaces the out-of-band fallback. No
+wallet reaches smart meter gateways or control boxes; they keep their
+own track. And the EU regulation on European Business Wallets is still a
+proposal.
+
+\textbf{Why not wait for the European standard.} Building now is a
+no-regret move only for the design we propose. It uses formats the law
+lists and algorithms from the agreed European list. Post-quantum keys
+are used only in combination with a classical one. The identifier does
+not depend on one key, and algorithm policy is configuration. Such a
+wallet can take up the European standard later by re-issuing
+credentials. Conformance is not guaranteed.
+
+\Needspace*{0.25\textheight}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3667}}@{}}
+\caption{An adoption sequence for resilient business wallets, shown for
+the worked case, the German electricity sector (B §7.8, Table 14). In
+our assessment other sectors can keep the order and replace steps 1 and
+2 with their own most critical data exchanges. Our proposal;
+untested.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Step
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Use
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Why at this place
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Step
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Use
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Why at this place
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 & Wallets with two key families; identification of the legal person
+from the official registers at a high level of assurance; role
+credentials & Must exist before a break; needs no rule change \\
+1 & Bilateral file exchange, first for redispatch data on SFTP: a
+credential that attests the exchanged keys, and a hybrid signature over
+each file on a separate channel & Stability-critical data; each link
+needs only its two partners \\
+2 & Market communication: a signature beside unchanged AS4 messages & A
+pilot needs no rule change (our reading); regular use needs the decision
+S6 \\
+3 & Product passports (3.1) and data spaces (3.2) & Passport data signed
+now must stay valid for the product's life; a data-space specification
+already admits wallet proofs \\
+4 & Other processes between organisations, such as reporting to the
+regulator & Reuses the identities already issued \\
+5 & Device credentials for manufacturer back-ends and new devices
+outside regulation & Follows speed of change, not location of risk \\
+Parallel & Inventory of data-space connectors, architecture,
+standardisation, testing & Never blocks step 0 \\
+\end{longtable}
+
+\section{An ecosystem technology: leadership and focused collaboration}
+
+\textbf{No organisation can do this alone.} Cryptography between
+organisations is an ecosystem technology. A signature has value only if
+the other side can verify it. An operator can change its own keys. It
+cannot change alone the algorithm of a protocol that it shares with
+hundreds of counterparts. In the German electricity sector the market
+protocol, the sector's public-key infrastructure and the field devices
+are not the operator's to change (B §6.5). The same holds for wallets,
+credentials and evidence graphs. Issuers, holders, verifiers and
+registers must accept the same formats, algorithm profiles and trust
+anchors.
+
+\textbf{Start with a bounded corridor.} Earlier research with co-authors
+describes how to begin without waiting for everyone
+\citep{pqc-corridors}. It defines a PQC Corridor as ``a bounded
+governance and technical migration domain in which defined actors agree
+on scope, assurance, data and evidence horizons, trust boundaries,
+cryptographic profiles, and operational controls for a high-value
+organizational identity use case''. A post-quantum-resilient corridor
+for data sharing lets a small group migrate one valuable exchange
+``without waiting for an entire ecosystem to change at once''. Before it
+is scaled, it should produce ``reusable conformance tests, procurement
+clauses, telemetry, rotation procedures, runbooks, and audit evidence''.
+In our reading, step 1 of the adoption sequence, the bilateral exchange
+of redispatch data, is such a corridor for the electricity sector.
+
+\Needspace{6\baselineskip}
+
+\textbf{What it takes.}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Ecosystem leadership.} Someone must own the rules. The corridor
+  research asks for ``executive and ecosystem ownership'' and for an
+  ecosystem authority body that ``defines rules, conformance, accepted
+  profiles, monitoring, and renewal''. In the electricity sector these
+  roles lie with the regulator, the security agency and the bodies that
+  set the sector's rules (S3, S6). In our assessment a corridor needs a
+  convenor, not the consent of all.
+\item
+  \emph{Focused collaboration with specialists.} No operator has all the
+  skills in-house. A corridor brings together cryptographers,
+  manufacturers of security modules and devices, providers of wallets
+  and trust services, certification bodies, legal experts and the
+  operators' own grid and control engineers. In our assessment a small,
+  named working group with one bounded use case and a deadline achieves
+  more than a broad forum.
+\item
+  \emph{Open standards and independent evaluation.} Requirements are
+  stated so that any conforming product can meet them. An independent
+  body evaluates each pilot.
+\item
+  \emph{Reuse across sectors.} The profiles, tests, procurement clauses
+  and runbooks of one corridor serve the next sector.
+\end{itemize}
+
+\section{What we ask of policy makers and regulators}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Regulators and security agencies:} bind trigger levels to
+  advisories; require a cryptographic inventory with reporting; hold a
+  yearly sector exercise; agree an authenticated ``prepare'' message
+  that can be sent without revealing content (B §9).
+\item
+  \textbf{Sector rule-setters:} two algorithm families and algorithm
+  policy as data in the profiles; a documented second route; ceilings on
+  switchable power; in tenders for the next device generation, a
+  security module that is post-quantum capable or exchangeable.
+\item
+  \textbf{Legislators:} make the ability to change algorithms an
+  essential requirement for connected products and a duty for operators.
+  Add a post-quantum and agility clause to the proposed business-wallet
+  regulation while it is negotiated (A §17).
+\item
+  \textbf{Governments outside the first circle:} disclosure agreements,
+  defensive research on their own computing capacity, and an independent
+  channel to verify a confidential notification.
+\end{itemize}
+
+\section{What we do not claim}
+
+\begin{itemize}
+\tightlist
+\item
+  No one outside the first circle knows what was found. Everything said
+  about 256-bit curves is conditional.
+\item
+  The plan, the priorities and the adoption sequence are designs. None
+  has been exercised. Section 3 goes beyond the papers. The ``fire
+  sale'' is a scenario; no documented case combines several sectors in
+  one campaign. The evidence-graph examples are untested.
+\item
+  The inventory rests on public specifications, not on measurements in
+  operators' systems. The case covers Germany. Legal readings are ours
+  and have had no legal review.
+\item
+  Nothing here promises security against every future result.
+\item
+  The papers were drafted and checked with AI assistance and need the
+  reader's own review before decisions are based on them.
+\end{itemize}
+
+\textbf{Disclosure.} The author's company, Spherity GmbH, develops
+wallet software for organisations and has a commercial interest wherever
+these papers or this summary propose wallets, credentials, verifiable
+evidence, messaging or registries. The papers therefore state
+requirements that any conforming product can meet, and ask that an
+independent body evaluates any pilot.
+
+\renewcommand{\refname}{Key references}
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{1.5pt}\setlength{\parsep}{0pt}}
+{\small\RaggedRight\bibliographystyle{unsrt}\bibliography{references}}
+\end{document}

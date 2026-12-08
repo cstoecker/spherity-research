@@ -28,7 +28,7 @@ The result is an A4 PDF of 102 pages.
 Check: this folder was rebuilt with latexmk 4.83 and pdfTeX 1.40.25 (TeX Live
 2023) on 8 December 2026. The result had 102 pages, no LaTeX warning, and
 its extracted text (pdftotext) was identical to that of the published file
-Spherity-PQC-Paper-A-v1.0.pdf.
+Cryptanalytic-Power-Is-Concentrating-v1.0.pdf.
 
 File layout
 -----------
