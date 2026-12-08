@@ -26,9 +26,9 @@ Compiler: pdfLaTeX (UTF-8 source, T1 fonts, Latin Modern). All packages are in T
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Without latexmk: `pdflatex main`, `bibtex main`, then `pdflatex main` twice. The result is a 51-page A4 PDF.
+Without latexmk: `pdflatex main`, `bibtex main`, then `pdflatex main` twice. The result is a 52-page A4 PDF.
 
-Check: this folder was rebuilt with latexmk 4.83 and pdfTeX 1.40.25 (TeX Live 2023) on 8 December 2026. The result had 51 pages and 102 printed references, and its extracted text (pdftotext) was identical to that of the published file `Spherity-PQC-Paper-B-v1.0.pdf`.
+Check: this folder was rebuilt with latexmk 4.83 and pdfTeX 1.40.25 (TeX Live 2023) on 8 December 2026. The result had 52 pages and 102 printed references, and its extracted text (pdftotext) was identical to that of the published file `Spherity-PQC-Paper-B-v1.0.pdf`.
 
 ## Notes on the LaTeX source
 
