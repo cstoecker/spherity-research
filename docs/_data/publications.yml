@@ -1,3 +1,31 @@
+- title: "Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI"
+  publication_type: paper
+  type: Research preprint · Cyber defence of critical infrastructure
+  date_label: Preprint v1.0 · 10 December 2026
+  date_iso: '2026-12-10'
+  description: "A foresight study of what happens when vulnerability repair and cryptographic migration fall due together: reviewer capacity, local authority and verified recovery."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Cyber resilience
+  - Post-quantum cryptography
+  - AI risk
+  filters: resilience ai infrastructure identity wallets
+  search: cyber defence cyber defense sustained multi-domain pressure exponentially amplified by ai critical infrastructure protection kritis vulnerability management vulnerability repair patching known exploited vulnerabilities kev cisa bod 26-04 remediation deadlines cryptographic migration cryptographic agility crypto agility post-quantum cryptography pqc cbom reviewer capacity demand bound local authority verified recovery bounded delegation ai agents defensive swarm multi-agent systems zero trust trust infrastructure business wallets organisational wallets strategic foresight nis2 operational technology ot energy grid preprint zenodo doi 10.5281/zenodo.25067851 cyberabwehr kritische infrastruktur schwachstellenmanagement kryptoagilität post-quanten-kryptografie carsten stöcker spherity
+  image: /assets/preview-cyber-defence-multi-domain-pressure.webp
+  image_alt: Research preview of Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI with the first page of the preprint.
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + PDF + 6 figures
+  links:
+  - label: Read the research
+    url: /cyber-defence-multi-domain-pressure-amplified-by-ai.html
+    arrow: →
+  - label: Preprint PDF
+    url: /Stoecker-2026-Cyber-Defence-Under-Sustained-Multi-Domain-Pressure-preprint-v1.0.pdf
+    arrow: ↓
+    secondary: true
+
 - title: "Proofs over Statements: Verifiable Evidence Graphs"
   publication_type: paper
   type: Research paper and executive brief · Credential formats for industrial graphs

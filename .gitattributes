@@ -17,3 +17,6 @@ docs/downloads/** -text whitespace=cr-at-eol
 docs/assets/proofs-over-statements/** -text whitespace=cr-at-eol
 docs/assets/proofs-over-statements-file-catalog.json -text
 research-assets/proofs-over-statements/** -text
+docs/Stoecker-2026-Cyber-Defence-Under-Sustained-Multi-Domain-Pressure-preprint-v1.0.pdf binary
+docs/assets/cyber-defence-multi-domain-pressure/** -text whitespace=cr-at-eol
+docs/assets/cyber-defence-multi-domain-pressure/*.pdf binary
