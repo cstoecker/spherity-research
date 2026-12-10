@@ -1198,6 +1198,252 @@ body {
   }
 }
 
+/* Where the reader is in a series, and what comes next. */
+.research-series-nav li.is-current a {
+  background: var(--bg-blue-soft);
+}
+
+.research-series-here {
+  display: inline-block;
+  margin-top: 0.45rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--spherity-blue);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-style: normal;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.research-series-nav li a:hover,
+.research-series-nav li a:focus-visible {
+  border-color: var(--spherity-blue);
+}
+
+.research-series-nav li a:focus-visible,
+.research-series-pager a:focus-visible {
+  outline: 3px solid var(--text-strong);
+  outline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  .research-series-nav {
+    padding: 1rem;
+  }
+
+  .research-series-nav ol {
+    gap: 0.45rem;
+  }
+
+  .research-series-nav li a {
+    display: grid;
+    grid-template-columns: 5.2rem minmax(0, 1fr);
+    column-gap: 0.6rem;
+    align-items: baseline;
+    padding: 0.6rem 0.7rem;
+  }
+
+  .research-series-nav li span {
+    margin-bottom: 0;
+    font-size: 0.64rem;
+  }
+
+  .research-series-here {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 0.3rem;
+  }
+}
+
+.research-series-pager {
+  margin: 2.5rem 0 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f4f8fb 0%, #ffffff 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.research-series-pager h2 {
+  margin: 0.2rem 0 1rem;
+  font-size: 1.2rem;
+}
+
+.research-series-pager-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.research-series-pager a {
+  display: block;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 9px;
+  background: #ffffff;
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+.research-series-pager a:hover {
+  border-color: var(--spherity-blue);
+}
+
+.research-series-pager .research-series-next {
+  grid-column: 2;
+  border-color: var(--spherity-blue);
+  text-align: right;
+}
+
+.research-series-pager a > span {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--spherity-blue);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.research-series-pager a > strong {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 560px) {
+  .research-series-pager-links {
+    grid-template-columns: 1fr;
+  }
+
+  .research-series-pager .research-series-next {
+    grid-column: auto;
+    text-align: left;
+  }
+}
+
+/* Download blocks with a visible hierarchy (opt-in modifiers):
+   one solid primary button per card, secondary links as outlined chips. */
+.paper-download a.paper-download-primary {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  line-height: 1.3;
+}
+
+.paper-download-meta {
+  font-size: 0.82rem;
+  font-weight: 550;
+  opacity: 0.92;
+}
+
+.paper-download-links.is-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.paper-download-links.is-secondary li {
+  flex: 0 1 auto;
+}
+
+.paper-download-links.is-secondary a {
+  width: auto;
+  min-height: 2.5rem;
+  height: auto;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--spherity-blue);
+  background: #ffffff;
+  color: var(--spherity-blue);
+  font-size: 0.88rem;
+  font-weight: 650;
+  overflow-wrap: normal;
+}
+
+.paper-download-grid.is-tiered .paper-download {
+  align-content: flex-start;
+  align-items: flex-start;
+}
+
+.paper-download-links.is-secondary a {
+  gap: 0.3rem;
+}
+
+.paper-download-links.is-secondary a:hover {
+  background: var(--bg-blue-soft);
+}
+
+.paper-download-grid.is-papers {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.paper-download-grid.is-papers > .paper-download-grid-heading {
+  grid-column: 1 / -1;
+}
+
+.paper-download-grid-heading h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.3rem;
+}
+
+.paper-download-grid-heading p {
+  margin: 0;
+  color: var(--text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.paper-download-grid.is-papers .paper-download {
+  flex-direction: column;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+.paper-download-grid.is-papers h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.paper-download-kicker {
+  display: block;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin-bottom: 0.25rem;
+  color: var(--spherity-blue);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.paper-download-grid.is-papers .paper-download > p {
+  flex: 0 0 auto;
+}
+
+.paper-download-grid.is-papers .paper-download > p a {
+  display: inline;
+  padding: 0;
+  background: none;
+  color: var(--spherity-blue);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.paper-download-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+
+.paper-download-actions a.paper-download-primary {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+}
+
 .srespec-main table:not(.academic-table) {
   display: block;
   width: 100%;

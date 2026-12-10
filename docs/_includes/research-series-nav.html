@@ -1,8 +1,52 @@
+{% comment %}
+  Series navigation. variant="top" (default) shows every work with the current
+  one marked; variant="end" closes the article with the previous and next work.
+  Items are read in front-matter order; the current item is the one whose url
+  equals page.permalink. Variables are reset because Jekyll include assigns
+  leak into the page scope and this include is rendered twice.
+{% endcomment %}
 {% assign series_items = page.series_items %}
+{% assign series_variant = include.variant | default: variant | default: "top" %}
+{% assign series_index = nil %}
+{% assign series_prev = nil %}
+{% assign series_next = nil %}
+{% for item in series_items %}{% if item.url == page.permalink %}{% assign series_index = forloop.index0 %}{% endif %}{% endfor %}
+{% if series_index != nil %}
+  {% if series_index > 0 %}{% assign series_prev_index = series_index | minus: 1 %}{% assign series_prev = series_items[series_prev_index] %}{% endif %}
+  {% assign series_next_index = series_index | plus: 1 %}
+  {% if series_next_index < series_items.size %}{% assign series_next = series_items[series_next_index] %}{% endif %}
+{% endif %}
+{% assign series_is_hub = false %}
+{% if page.permalink == page.series_url %}{% assign series_is_hub = true %}{% endif %}
+{% if series_variant == "end" %}
+<nav class="research-series-pager" aria-labelledby="research-series-pager-title">
+  <p class="answer-summary-label">{{ page.series_label | default: "AI Safety research series" }}</p>
+  <h2 id="research-series-pager-title">Continue with {{ page.series_name }}</h2>
+  <div class="research-series-pager-links">
+    {% if series_prev %}
+    <a class="research-series-prev" href="{{ series_prev.url | relative_url }}" rel="prev">
+      <span><span aria-hidden="true">←</span> Previous · {{ series_prev.label }}</span>
+      <strong>{{ series_prev.title }}</strong>
+    </a>
+    {% endif %}
+    {% if series_next %}
+    <a class="research-series-next" href="{{ series_next.url | relative_url }}" rel="next">
+      <span>{% if series_is_hub %}Start reading{% else %}Next{% endif %} · {{ series_next.label }} <span aria-hidden="true">→</span></span>
+      <strong>{{ series_next.title }}</strong>
+    </a>
+    {% elsif series_is_hub == false %}
+    <a class="research-series-next" href="{{ page.series_url | relative_url }}">
+      <span>Back to the overview <span aria-hidden="true">→</span></span>
+      <strong>{{ page.series_name }}</strong>
+    </a>
+    {% endif %}
+  </div>
+</nav>
+{% else %}
 <nav class="research-series-nav" aria-labelledby="research-series-title">
   <div class="research-series-heading">
-    <p class="answer-summary-label">AI Safety research series</p>
-    <h2 id="research-series-title"><a href="{{ page.series_url | relative_url }}">{{ page.series_name }}</a></h2>
+    <p class="answer-summary-label">{{ page.series_label | default: "AI Safety research series" }}</p>
+    <h2 id="research-series-title">{% if series_is_hub %}{{ page.series_name }}{% else %}<a href="{{ page.series_url | relative_url }}">{{ page.series_name }}</a>{% endif %}</h2>
     {% if page.series_description %}<p>{{ page.series_description }}</p>{% endif %}
   </div>
   <ol>
@@ -11,8 +55,10 @@
       <a href="{{ item.url | relative_url }}"{% if item.url == page.permalink %} aria-current="page"{% endif %}>
         <span>{{ item.label }}</span>
         <strong>{{ item.title }}</strong>
+        {% if item.url == page.permalink %}<em class="research-series-here">You are here</em>{% endif %}
       </a>
     </li>
     {% endfor %}
   </ol>
 </nav>
+{% endif %}

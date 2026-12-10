@@ -1,0 +1,87 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 710' width='1000' height='710' role='img' aria-labelledby='t33 t33d'>
+<title id='t33'>The swap protocol over time</title>
+<desc id='t33d'>Six swap steps on a time axis. SW0 Trigger and SW1 Assess are records issued by the crypto coordinator; SW2 Announce is a profile release by the norm authority; SW3 Dual-run, SW4 Cut over and SW5 Retire are permits issued by the project&#x27;s release authority under G8 change permits. The old form is accepted for new reliance until cut-over; the new form is issued from dual-run; rollback is possible within the dual-run lease for scheduled changes only; old keys are destroyed at retirement after a verified restore; earlier receipts are unchanged and renewed before their deadline. On an emergency trigger, new reliance on the old form stops at once and no lease overrides this.</desc>
+<rect width='1000' height='710' fill='#ffffff'/>
+<path d='M176.0,34 V26 H569.0 V34' fill='none' stroke='#5a5a5a' stroke-width='1.4'/><text x='372.5' y='20.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='#5a5a5a'>crypto coordination function (GF-C)</text>
+<path d='M581.0,34 V26 H974.0 V34' fill='none' stroke='#5a5a5a' stroke-width='1.4'/><text x='777.5' y='20.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='#5a5a5a'>project, under G8 change permits</text>
+<g><title>SW0 Trigger: trigger record (EVD); output: classification scheduled or emergency; source record</title>
+<rect x='174.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='237.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW0 Trigger</text>
+<text x='237.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer CCO</text>
+<text x='237.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>crypto coordinator</text></g>
+<g><title>SW1 Assess: impact assessment (EVD); output: signing, verifying, caching, recovery and timestamp dependencies by CBOM; peers; horizons; earliest renewal deadline</title>
+<rect x='309.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='372.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW1 Assess</text>
+<text x='372.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer CCO</text>
+<text x='372.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>crypto coordinator</text></g>
+<g><title>SW2 Announce: crypto profile release (NRM) with new epoch, root, floor and effective time, authenticated by surviving authority; output: profile release with effective dates and the dual-run lease</title>
+<rect x='444.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='507.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW2 Announce</text>
+<text x='507.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer NRA</text>
+<text x='507.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>norm authority</text></g>
+<g><title>SW3 Dual-run: change permit with lease (AUT); output: issuance per matrix; peer acknowledgements or scoped isolation; regression and interoperability tests with every peer class pass under dual-run</title>
+<rect x='579.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='642.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW3 Dual-run</text>
+<text x='642.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer RLA</text>
+<text x='642.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>release authority</text></g>
+<g><title>SW4 Cut over: change permit (AUT); output: old form no longer accepted for new reliance, except stops by named withdrawers until each holds a withdrawal key in the new suite (KC-WDR); earlier receipts unchanged; renewal of affected evidence completed or scheduled before its deadline</title>
+<rect x='714.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='777.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW4 Cut over</text>
+<text x='777.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer RLA</text>
+<text x='777.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>release authority</text></g>
+<g><title>SW5 Retire: retirement permit (AUT, a G8 change permit) plus retirement record (EVD, WP-RTR); output: verified restore of archives and recovery sign-off before destruction; old keys destroyed under a witnessed ceremony; retirement record (WP-RTR)</title>
+<rect x='849.0' y='50' width='127.0' height='64' rx='6' fill='#e8eef6'/>
+<text x='912.5' y='72.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14.5' font-weight='700' text-anchor='middle' fill='#1f1f1f'>SW5 Retire</text>
+<text x='912.5' y='91.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>issuer RLA</text>
+<text x='912.5' y='107.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>release authority</text></g>
+<text x='20.0' y='145.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>time (not to scale)</text>
+<line x1='170.0' y1='140.0' x2='977.0' y2='140.0' stroke='#1f1f1f' stroke-width='1.6'/><path d='M986.0,140.0 L977.0,135.1 L977.0,144.9 Z' fill='#1f1f1f'/>
+<rect x='228.5' y='131' width='18' height='18' rx='3' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.6'/>
+<text x='237.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>record (EVD)</text>
+<rect x='363.5' y='131' width='18' height='18' rx='3' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.6'/>
+<text x='372.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>record (EVD)</text>
+<rect x='498.5' y='131' width='18' height='18' rx='3' fill='#d5dbe3' stroke='#d5dbe3' stroke-width='1.6'/>
+<text x='507.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>release (NRM)</text>
+<path d='M642.5,131.0 l9,9 l-9,9 l-9,-9 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='642.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>permit (AUT)</text>
+<path d='M777.5,131.0 l9,9 l-9,9 l-9,-9 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='777.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>permit (AUT)</text>
+<path d='M912.5,131.0 l9,9 l-9,9 l-9,-9 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='912.5' y='166.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#5a5a5a'>permit (AUT)</text>
+<text x='20.0' y='182.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#5a5a5a'>SCHEDULED CHANGE</text>
+<text x='20.0' y='209.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>old form</text><text x='20.0' y='226.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>new reliance accepted</text>
+<rect x='170' y='196' width='607.5' height='16' rx='3' fill='#8a929c'/>
+<text x='787.5' y='209.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>refused for new reliance</text>
+<text x='20.0' y='253.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>new form</text><text x='20.0' y='270.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>issued and accepted</text>
+<rect x='642.5' y='240' width='337.5' height='16' rx='3' fill='#1757ac'/>
+<text x='20.0' y='297.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>dual-run lease</text><text x='20.0' y='314.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>SW3 to SW4</text>
+<path d='M642.5,282 V298 H777.5 V282' fill='none' stroke='#1757ac' stroke-width='2'/>
+<text x='630.5' y='290.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='end' fill='#1f1f1f'>rollback within the lease to an authorised</text><text x='630.5' y='306.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='end' fill='#1f1f1f'>safe suite (scheduled changes only)</text>
+<text x='20.0' y='345.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>old keys</text><text x='20.0' y='362.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>held by the custodian</text>
+<rect x='170' y='332' width='728.5' height='16' rx='3' fill='#c9d0d8'/><circle cx='912.5' cy='340.0' r='10' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.8'/><path d='M907.0,334.5 L918.0,345.5 M918.0,334.5 L907.0,345.5' stroke='#1f1f1f' stroke-width='1.8'/>
+<text x='980.0' y='370.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='end' fill='#1f1f1f'>destroyed after a verified restore, under a</text><text x='980.0' y='386.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='end' fill='#1f1f1f'>witnessed ceremony; retirement record (EVD)</text>
+<text x='20.0' y='415.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>earlier receipts</text><text x='20.0' y='432.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>and archived evidence</text>
+<line x1='170' y1='410' x2='980' y2='410' stroke='#1f1f1f' stroke-width='2'/>
+<text x='174.0' y='430.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>unchanged by the swap; renewed before their earliest unsafe date</text>
+<text x='20.0' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>reversible?</text>
+<text x='237.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>n/a</text>
+<text x='372.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>n/a</text>
+<text x='507.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>superseded by a</text>
+<text x='507.5' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>later release</text>
+<text x='642.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>yes, within the</text>
+<text x='642.5' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>lease, to an</text>
+<text x='642.5' y='501.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>authorised safe</text>
+<text x='642.5' y='517.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>suite (scheduled</text>
+<text x='642.5' y='533.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>changes only)</text>
+<text x='777.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>only by a new</text>
+<text x='777.5' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>SW2 release</text>
+<text x='912.5' y='469.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>no (key</text>
+<text x='912.5' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' text-anchor='middle' fill='#1f1f1f'>destruction)</text>
+<rect x='14' y='578' width='972' height='118' rx='8' fill='#f3f5f8'/>
+<text x='26.0' y='602.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#5a5a5a'>EMERGENCY TRIGGER</text><text x='26.0' y='620.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>compromise or</text><text x='26.0' y='636.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13' fill='#5a5a5a'>practical break</text>
+<text x='20.0' y='669.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='700' fill='#1f1f1f'>old form</text>
+<rect x='170' y='656' width='55.5' height='16' rx='3' fill='#8a929c'/><circle cx='237.5' cy='664.0' r='10' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.8'/><path d='M232.0,658.5 L243.0,669.5 M243.0,658.5 L232.0,669.5' stroke='#1f1f1f' stroke-width='1.8'/>
+<text x='259.5' y='606.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13.5' fill='#1f1f1f'>Weak issuance and new reliance on the affected algorithm or key stop at once, including</text>
+<text x='259.5' y='624.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13.5' fill='#1f1f1f'>cached capabilities and leases; no compatibility lease overrides this. Rollback only to an</text>
+<text x='259.5' y='642.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='13.5' fill='#1f1f1f'>authorised safe suite.</text>
+</svg>

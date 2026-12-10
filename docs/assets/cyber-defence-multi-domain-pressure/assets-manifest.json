@@ -1,0 +1,311 @@
+{
+  "version": "1.0",
+  "date": "2026-12-10",
+  "title": "Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI: Capacity, Authority and Verified Recovery for Vulnerability Repair and Cryptographic Migration in Critical Infrastructure",
+  "canonical_url": "https://spherity.github.io/spherity-research/cyber-defence-multi-domain-pressure-amplified-by-ai.html",
+  "doi": "https://doi.org/10.5281/zenodo.25067851",
+  "author": "Carsten Stöcker",
+  "copyright_notice": "© 2026 Carsten Stöcker",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "preprint": {
+    "format": "PDF",
+    "encoding_format": "application/pdf",
+    "url": "/Stoecker-2026-Cyber-Defence-Under-Sustained-Multi-Domain-Pressure-preprint-v1.0.pdf",
+    "bytes": 331708,
+    "sha256": "ed9052f061f45b2f1affd8118483fcf025eb1f9100fe0c8dd122fa27ea7d4e64",
+    "note": "Byte-identical to the file deposited on Zenodo."
+  },
+  "cover": {
+    "format": "JPEG",
+    "encoding_format": "image/jpeg",
+    "url": "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg",
+    "bytes": 315041,
+    "sha256": "1bd7259e741fd7a994ceb921ca6eacafb4875a634269eab80b7cf4e0dfaa7462",
+    "width": 1132,
+    "height": 1600
+  },
+  "figures": [
+    {
+      "id": "figure-01-coincident-deadlines-shared-gateway",
+      "figure_number": 1,
+      "name": "A shared grid-gateway dependency and the effect of coincident deadlines",
+      "alt": "Four-panel figure. Panel A: a table of reviewer-minutes due when four new notices and agent drift checks coincide, from 156 due with 24 spare to 222 due and 42 short against 180 available. Panel B: a matrix of evidence checks across five response domains and four services in a shared gateway incident. Panel C: bars of 168 and 48 minutes due in separate hours against 216 minutes in one hour. Panel D: a table of shortfalls rising from 36 to 252 minutes as both workloads increase.",
+      "caption": "A shared grid-gateway dependency and the effect of coincident deadlines. Panel A compares four notices alone and with three concurrent agent drift checks. One common release check and three site readbacks add 30 minutes. Panel B locates response work. Panels C and D use a separate repair and migration burst. Each example assumes 180 qualified reviewer-minutes per hour. All workloads are constructed. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 1.",
+      "width": 900,
+      "height": 1197,
+      "png_width": 1805,
+      "png_height": 2400,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "critical infrastructure",
+        "vulnerability management",
+        "reviewer capacity",
+        "coincident deadlines",
+        "cryptographic migration"
+      ],
+      "source_pdf_sha256": "91a3756197fbb3527c705d0d3ce14c20a961122335e08ffc3564a065095fd738",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-01-coincident-deadlines-shared-gateway.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-01-coincident-deadlines-shared-gateway.svg",
+          "bytes": 344076,
+          "sha256": "871c0e24c9d0482f47426c36a50466ae57e4be6bb42c1818ecb6663548329f6b"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-01-coincident-deadlines-shared-gateway.png",
+          "bytes": 445806,
+          "sha256": "15c79b7a09a560bfbc092efc54fd622936525fb4258160c360092f26f10ea717"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-01-coincident-deadlines-shared-gateway.pdf",
+          "bytes": 4408,
+          "sha256": "91a3756197fbb3527c705d0d3ce14c20a961122335e08ffc3564a065095fd738"
+        }
+      ]
+    },
+    {
+      "id": "figure-02-reference-model-bounded-defensive-action",
+      "figure_number": 2,
+      "name": "Reference model for bounded defensive action",
+      "alt": "Flow diagram titled Who can propose, authorise and close a change? Scoping feeds a repair plan and a migration plan. Both feed profile agreement when a shared rule changes and an independent evidence assessment, which lead to a permit issued by an accountable owner. A bounded executor is checked at the site, effects are observed through site readback and counterparty receipt, scope is reconciled, and two closure records result: running repair and retired trust path.",
+      "caption": "Reference model for bounded defensive action. When a proposal changes a shared rule, the scheme's authorised parties agree a profile. Its adoption and the independent assessment feed the operator's permit decision. A bounded executor presents the permit at the site gate, where current authority, safety state and shared capacity are checked. Site and peer observations feed distinct closure records. A rollback, expiry or missing receipt can reopen an obligation. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 2.",
+      "width": 1000,
+      "height": 629,
+      "png_width": 2400,
+      "png_height": 1510,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "reference model",
+        "delegated authority",
+        "site permit",
+        "closure records",
+        "verified recovery"
+      ],
+      "source_pdf_sha256": "b41b94e7d126035127b1155b272eb82166d08037e29f44330980754a65b11ba1",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-02-reference-model-bounded-defensive-action.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-02-reference-model-bounded-defensive-action.svg",
+          "bytes": 177968,
+          "sha256": "02d098d92801efaf5d859d0706fce45f0fb621b65a638cc93aafde2fcde38d4d"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-02-reference-model-bounded-defensive-action.png",
+          "bytes": 272300,
+          "sha256": "87e3c013829e80b59a6d6f2169d61f24564c4177f97d60cbb2c078cb8ec25a48"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-02-reference-model-bounded-defensive-action.pdf",
+          "bytes": 4091,
+          "sha256": "b41b94e7d126035127b1155b272eb82166d08037e29f44330980754a65b11ba1"
+        }
+      ]
+    },
+    {
+      "id": "figure-03-bounded-defensive-swarm-design",
+      "figure_number": 3,
+      "name": "Proposed swarm design for concurrent repair and cryptographic migration",
+      "alt": "Diagram titled How a defensive swarm receives authority and stays under supervision. An accountable operator gives a mandate to a swarm coordinator, which directs a scope agent, a repair sub-swarm and a migration sub-swarm. Their proposals pass an independent verifier and a site permit issuer to an executor and site gate. Site and peer checks feed an independent monitor, and a duty officer can pause, narrow or withdraw authority. Dashed lines carry monitoring events and stop decisions.",
+      "caption": "Proposed swarm design for concurrent repair and cryptographic migration. Read from the operator to the specialist workers, then through independent assessment and the site gate. The return path joins broker records with site and peer observations. A duty officer can suspend an affected branch. Immediate safety and authority checks run at the resource. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 3.",
+      "width": 1000,
+      "height": 700,
+      "png_width": 2400,
+      "png_height": 1680,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "multi-agent systems",
+        "defensive AI agents",
+        "bounded delegation",
+        "independent monitoring",
+        "withdrawal of authority"
+      ],
+      "source_pdf_sha256": "4fa1c63d11f77fc559ff1aa5958ef9853d1289e0fcf97f09ac9ce25a22d4e1e4",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-03-bounded-defensive-swarm-design.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-03-bounded-defensive-swarm-design.svg",
+          "bytes": 174841,
+          "sha256": "52d7e96de0adf6090bb16f1df95ea05ab4b537156b14e63166e7d246f593b8ee"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-03-bounded-defensive-swarm-design.png",
+          "bytes": 361721,
+          "sha256": "45cee14ef490c4f13d7900e144b16303cc55259d3b58a05ed5f5d4558a54f689"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-03-bounded-defensive-swarm-design.pdf",
+          "bytes": 3736,
+          "sha256": "4fa1c63d11f77fc559ff1aa5958ef9853d1289e0fcf97f09ac9ce25a22d4e1e4"
+        }
+      ]
+    },
+    {
+      "id": "figure-05-shared-rule-agreement-critical-path",
+      "figure_number": 5,
+      "name": "How agreement affects verified migration in the constrained-window scenario",
+      "alt": "Diagram titled Why agreement can delay a technically ready migration. Preparing the release and agreeing the shared rule must both finish before site deployment and peer confirmation, which must both finish before retirement is verified. Two timelines follow. With a profile in force, 8, 12, 40 and 8 hours end at 68 hours, inside the 72-hour deadline. With fresh agreement, 12 further hours of waiting move verified closure to 80 hours.",
+      "caption": "How agreement affects verified migration in the constrained-window scenario. All times are constructed hours from notice. Each schedule includes eight hours of scoping and eight final hours of historical and recovery checks. A 24-hour decision overlaps 12 hours of preparation, adding 12 hours to elapsed time. The 72-hour deadline falls between the two closure times. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 5.",
+      "width": 1000,
+      "height": 504,
+      "png_width": 2400,
+      "png_height": 1210,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "cryptographic migration",
+        "shared trust rules",
+        "critical path",
+        "cryptographic agility",
+        "verified retirement"
+      ],
+      "source_pdf_sha256": "ff821e0c7bee8df22ebfeb05c587e74a207af6a3326d227c66ae11a3e225104d",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-05-shared-rule-agreement-critical-path.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-05-shared-rule-agreement-critical-path.svg",
+          "bytes": 165599,
+          "sha256": "4c1963b1682b03fd33a74abb6f3fb08703487c7c4dab25228f905839ac93a16a"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-05-shared-rule-agreement-critical-path.png",
+          "bytes": 186002,
+          "sha256": "e36c4d22cb85f0b5f542397fed90508f277da0edfd773a54373f666992104428"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-05-shared-rule-agreement-critical-path.pdf",
+          "bytes": 3189,
+          "sha256": "ff821e0c7bee8df22ebfeb05c587e74a207af6a3326d227c66ae11a3e225104d"
+        }
+      ]
+    },
+    {
+      "id": "figure-06-actor-participation-to-qualified-work",
+      "figure_number": 6,
+      "name": "How participation and activity translate into qualified work due",
+      "alt": "Two charts over quarterly checkpoints Q0 to Q4. Panel A: stacked bars of distinct case reviews due in one hour, from individuals, criminal groups and one state body, rising from 8 to 24. Panel B: qualified staff time due in the same hour. The line for existing tools crosses the fixed capacity of 180 person-minutes near Q1 and reaches 314.1 at Q4. The line for an assumed, unmeasured AI workflow stays below 180 until Q3 and reaches 210.5 at Q4.",
+      "caption": "How participation and activity translate into qualified work due. The existing workflow improves by an assumed 2% in review throughput each quarter. The AI-assisted alternative applies the policy to every eligible review, up to 18 in an hour. Both workload curves include 48 minutes of migration work. Three reviewers supply 180 minutes. At Q4, the model needs assistance on at least 23 of 24 reviews to fit that budget. Bar segments count reviews. The number of directing actors is printed beneath each bar. The AI curve is an assumed requirement and not a measured saving. All inputs are constructed. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 6.",
+      "width": 1000,
+      "height": 795,
+      "png_width": 2400,
+      "png_height": 1908,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "threat actors",
+        "review workload",
+        "AI-assisted review",
+        "reviewer capacity",
+        "stress test"
+      ],
+      "source_pdf_sha256": "316b2644ce2f599719882c7855005aa863c7be75b42944c56578beb8fd8d7f51",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-06-actor-participation-to-qualified-work.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-06-actor-participation-to-qualified-work.svg",
+          "bytes": 164164,
+          "sha256": "8aa8b677ede979a4e3d40389b313716ab72c4caf39089ae002d5d43850177083"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-06-actor-participation-to-qualified-work.png",
+          "bytes": 202901,
+          "sha256": "2340780db17e5b9d3916bce1d96aee34cb6bed499bf5724ba23474ad1fd1ea03"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-06-actor-participation-to-qualified-work.pdf",
+          "bytes": 4131,
+          "sha256": "316b2644ce2f599719882c7855005aa863c7be75b42944c56578beb8fd8d7f51"
+        }
+      ]
+    },
+    {
+      "id": "figure-07-timing-counterfactual-overlapping-deadlines",
+      "figure_number": 7,
+      "name": "Timing counterfactual: the same work with separated and overlapping deadlines",
+      "alt": "Two bar charts titled Four hours, the same 432 reviewer-minutes. With separated arrivals the four hours carry 168, 48, 168 and 48 minutes, all below the dashed line at 180 qualified minutes per hour. With overlapping arrivals they carry 216, 0, 216 and 0 minutes, so two hours exceed the line.",
+      "caption": "Timing counterfactual for H4. Each panel distributes the same constructed work over four windows. Two windows exceed the resource bound when repair and migration obligations coincide. The example predicts a capacity shortfall under the stated deadlines. OpenAI ChatGPT assisted with figure code and layout. Original model build unrecorded. Source: preprint v1.0, Figure 7.",
+      "width": 1000,
+      "height": 369,
+      "png_width": 2400,
+      "png_height": 886,
+      "creator": "Carsten Stöcker",
+      "copyright_notice": "© 2026 Carsten Stöcker. Licensed under CC BY 4.0.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": [
+        "overlapping deadlines",
+        "capacity shortfall",
+        "timing counterfactual",
+        "vulnerability repair",
+        "cryptographic migration"
+      ],
+      "source_pdf_sha256": "c56cfde2220d644fcee78c9328a2901d3f69f3b6f9b53e6bb5bf7d9dd54b2d38",
+      "artwork": "Original vector PDF from the Zenodo source package; lettering converted to outlines for self-contained SVG delivery. Canvas extended by 5 pt at the lower edge so the note is not clipped.",
+      "content_url": "/assets/cyber-defence-multi-domain-pressure/figure-07-timing-counterfactual-overlapping-deadlines.svg",
+      "downloads": [
+        {
+          "format": "SVG",
+          "encoding_format": "image/svg+xml",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-07-timing-counterfactual-overlapping-deadlines.svg",
+          "bytes": 97826,
+          "sha256": "12f0c19eb3551af012a5dd26e69035b0760d925ead5d96aa95953b44cdc52d07"
+        },
+        {
+          "format": "PNG",
+          "encoding_format": "image/png",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-07-timing-counterfactual-overlapping-deadlines.png",
+          "bytes": 103736,
+          "sha256": "6e4f81f00761406a375a64d83328e8b2c7094c02638d63ab88bfc5419586caab"
+        },
+        {
+          "format": "PDF",
+          "encoding_format": "application/pdf",
+          "url": "/assets/cyber-defence-multi-domain-pressure/figure-07-timing-counterfactual-overlapping-deadlines.pdf",
+          "bytes": 2440,
+          "sha256": "c56cfde2220d644fcee78c9328a2901d3f69f3b6f9b53e6bb5bf7d9dd54b2d38"
+        }
+      ]
+    }
+  ]
+}

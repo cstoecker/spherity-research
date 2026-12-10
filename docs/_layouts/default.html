@@ -83,6 +83,7 @@
   {% elsif page.pdf_url %}
   <link rel="alternate" type="application/pdf" href="{{ page.pdf_url | absolute_url | escape }}" title="{{ page_title | escape }} — PDF">
   {% endif %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
   <link rel="icon" type="image/png" sizes="336x336" href="{{ favicon_path | relative_url }}">
   <link rel="shortcut icon" type="image/png" href="{{ favicon_path | relative_url }}">
   <link rel="apple-touch-icon" sizes="336x336" href="{{ favicon_path | relative_url }}">
@@ -170,8 +171,11 @@
   <meta name="citation_pdf_url" content="{{ page.pdf_url | absolute_url | escape }}">
   {% endif %}
   {% endif %}
+  {% if page.doi and page.citation_metadata != false %}<meta name="citation_doi" content="{{ page.doi | escape }}">{% endif %}
 
-  {% if page.schema_type == "CollectionPage" %}
+  {% if page.case_study_collection %}
+  {% include case-study-collection-metadata.html %}
+  {% elsif page.schema_type == "CollectionPage" %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -451,6 +455,7 @@
     "@id": "{{ canonical_url | escape }}#article",
     "url": "{{ canonical_url | escape }}",
     "identifier": "{{ canonical_url | escape }}",
+    {% if page.doi %}"sameAs": "https://doi.org/{{ page.doi }}",{% endif %}
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "{{ canonical_url | escape }}"
@@ -634,6 +639,7 @@
         "name": "Spherity Research",
         "item": "{{ '/' | absolute_url }}"
       },
+      {% if page.publication_type == "case-study" %}{"@type": "ListItem", "position": 2, "name": "Case studies", "item": "{{ "/case-studies/" | absolute_url }}"},{% endif %}
       {% if page.series_position and page.series_position > 0 %}{
         "@type": "ListItem",
         "position": 2,
@@ -642,7 +648,7 @@
       },{% endif %}
       {
         "@type": "ListItem",
-        "position": {% if page.series_position and page.series_position > 0 %}3{% else %}2{% endif %},
+        "position": {% if page.publication_type == "case-study" %}3{% elsif page.series_position and page.series_position > 0 %}3{% else %}2{% endif %},
         "name": {{ page_title | jsonify }},
         "item": "{{ canonical_url | escape }}"
       }
