@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 506" width="700" height="506" role="img" aria-labelledby="fig8-title fig8-desc" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="10">
+<title id="fig8-title">Two planes: provenance chains and authority chains</title>
+<desc id="fig8-desc">Two horizontal planes. The authority plane, on top, carries authority: AUT keys and certificates, tokens and accounts, grants, mandates and roles, trust lists and registers, and the ACT actors who exercise them. Its question is: who may do this, and is that power genuine and current? Withdrawal there removes a power from then on. It is fed from the left, through one bracket, by five authority chains: CA and PKI with HSMs, identity providers, credential and mandate issuers, trust lists and registers, and policies and rule bundles. The data plane, below, carries artefacts: MAT parts and crypto chips, COD firmware and software, MOD algorithms and models, EVD data and evidence, DIR prompts and skills. Its question is: is this the artefact it claims to be, and is it fit? Withdrawal there ends use or retracts a claim. It is fed by five provenance chains: parts and crypto chips, firmware and software, algorithms and models, data, and prompts. A vertical band, Meaning (SEM), crosses both planes: terms of mandates, roles and policies on the authority plane; units, schemas, vocabularies and mappings on the data plane; one closure for both. A crypto chip is drawn across the boundary between the planes: a part with provenance on the data plane whose custody grade caps the authority of its keys on the authority plane. Both planes feed one commit point on the right, where evidence meets authority, QEU is applied under one meaning closure and a receipt is written (SC-I9); an EVD never fills an AUT slot (SC-I16). Three attacks: (1) an attacker outside tries impersonation, stolen tokens and phishing against the authority plane and is stopped by authentication and authorisation; (2) a backdoor or poison enters a provenance chain upstream, inside a release, and is caught by transparency: provenance, independent rebuild, custody records and logs; (3) an attack on the authority chain itself, by a rogue CA, identity provider, chip, issuer or contractor, is caught by custody, transparency of authority and counted independence.</desc><metadata id="spherity-figure-metadata"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"><rdf:Description rdf:about="https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-8-figure"><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Two planes: provenance chains and authority chains</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>Dr. Carsten Stöcker</rdf:li></rdf:Seq></dc:creator><dc:date>2026-11-30</dc:date><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Diagram: authority chains feed an authority plane on top, provenance chains feed a data plane below; a meaning band crosses both; a crypto chip straddles the boundary; both planes converge at a commit point; three attacker arrows mark attacks from outside, a backdoor in a provenance chain and an attack on the authority chain.</rdf:li></rdf:Alt></dc:description><dc:subject><rdf:Bag><rdf:li>authority chains</rdf:li><rdf:li>provenance</rdf:li><rdf:li>authority plane</rdf:li><rdf:li>data plane</rdf:li><rdf:li>commit point</rdf:li></rdf:Bag></dc:subject><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">© 2026 Dr. Carsten Stöcker, CC BY 4.0</rdf:li></rdf:Alt></dc:rights><dc:source>https://doi.org/10.5281/zenodo.24691030</dc:source><dc:identifier>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-8-figure</dc:identifier><dc:format>image/svg+xml</dc:format><dc:language>en</dc:language><xmpRights:Marked>True</xmpRights:Marked><xmpRights:WebStatement>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#license-and-citation</xmpRights:WebStatement><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><cc:attributionName>Dr. Carsten Stöcker</cc:attributionName></rdf:Description></rdf:RDF></metadata>
+<style>
+@media (prefers-color-scheme: dark) {
+  .f-bg{fill:#1b1b1a} .s-bg{stroke:#1b1b1a}
+  .f-ink{fill:#ededea} .s-ink{stroke:#ededea}
+  .f-ink2{fill:#cfcec7} .s-ink2{stroke:#cfcec7}
+  .f-mut{fill:#a9a89f} .s-mut{stroke:#a9a89f}
+  .f-fill{fill:#2b2b29} .s-fill{stroke:#2b2b29}
+  .f-fill2{fill:#3a3a37} .s-fill2{stroke:#3a3a37}
+  .f-line{fill:#bdbcb4} .s-line{stroke:#bdbcb4}
+  .f-line2{fill:#9d9c93} .s-line2{stroke:#9d9c93}
+  .f-grid{fill:#4a4a46} .s-grid{stroke:#4a4a46}
+  .f-acc{fill:#3987e5} .s-acc{stroke:#3987e5}
+  .f-acct{fill:#1d3049} .s-acct{stroke:#1d3049}
+  .f-ref{fill:#e06a35} .s-ref{stroke:#e06a35}
+  .f-reft{fill:#4a2618} .s-reft{stroke:#4a2618}
+  .f-dark{fill:#cfcec7} .s-dark{stroke:#cfcec7}
+}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-dark" fill="#333333"/></marker><marker id="arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-acc" fill="#2a78d6"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ref" fill="#c8501c"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut" fill="#595959"/></marker><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" class="s-acc" stroke="#2a78d6" stroke-width="1.4"/></pattern></defs>
+<rect x="0" y="0" width="700" height="506" class="f-bg" fill="#ffffff"/>
+<text x="126.0" y="16.0" font-size="11" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Authority chains</text>
+<text x="126.0" y="29.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">where power comes from</text>
+<text x="126.0" y="238.0" font-size="11" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Provenance chains</text>
+<text x="126.0" y="251.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">where artefacts come from</text>
+<rect x="292.0" y="44.0" width="260.0" height="174.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="300.0" y="61.0" font-size="11" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Authority plane: powers to act</text>
+<text x="300.0" y="76.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333" font-style="italic">Who may do this, and is that power</text>
+<text x="300.0" y="88.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333" font-style="italic">genuine and current?</text>
+<rect x="300.0" y="106.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="117.2" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">AUT  </tspan><tspan class="f-ink" fill="#000000">keys and certificates</tspan></text>
+<rect x="300.0" y="125.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="136.2" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">AUT  </tspan><tspan class="f-ink" fill="#000000">tokens and accounts</tspan></text>
+<rect x="300.0" y="144.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="155.2" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">AUT  </tspan><tspan class="f-ink" fill="#000000">grants, mandates, roles</tspan></text>
+<rect x="300.0" y="163.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="174.2" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">AUT  </tspan><tspan class="f-ink" fill="#000000">trust lists, registers</tspan></text>
+<rect x="300.0" y="182.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="193.2" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">ACT  </tspan><tspan class="f-ink" fill="#000000">actors who exercise them</tspan></text>
+<text x="300.0" y="209.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959" font-style="italic">withdrawal removes a power from then on</text>
+<rect x="292.0" y="266.0" width="260.0" height="174.0" rx="3" class="f-bg s-line" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="300.0" y="283.0" font-size="11" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Data plane: artefacts</text>
+<text x="300.0" y="298.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333" font-style="italic">Is this the artefact it claims to be, and is</text>
+<text x="300.0" y="310.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333" font-style="italic">it fit?</text>
+<rect x="300.0" y="328.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="339.1" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">MAT  </tspan><tspan class="f-ink" fill="#000000">parts and crypto chips</tspan></text>
+<rect x="300.0" y="347.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="358.1" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">COD  </tspan><tspan class="f-ink" fill="#000000">firmware and software</tspan></text>
+<rect x="300.0" y="366.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="377.1" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">MOD  </tspan><tspan class="f-ink" fill="#000000">algorithms and models</tspan></text>
+<rect x="300.0" y="385.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="396.1" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">EVD  </tspan><tspan class="f-ink" fill="#000000">data and evidence</tspan></text>
+<rect x="300.0" y="404.0" width="172.0" height="16.0" rx="2" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.8"/>
+<text x="306.0" y="415.1" font-size="9"><tspan class="f-ink" fill="#000000" font-weight="bold">DIR  </tspan><tspan class="f-ink" fill="#000000">prompts and skills</tspan></text>
+<text x="300.0" y="431.0" font-size="9" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959" font-style="italic">withdrawal ends use or retracts a claim</text>
+<rect x="480.0" y="6.0" width="64.0" height="444.0" rx="3" class="f-fill s-line2" fill="#eeeeee" stroke="#333333" stroke-width="0.9" stroke-dasharray="4,2"/>
+<text x="512.0" y="19.0" font-size="10" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">Meaning</text>
+<text x="512.0" y="31.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">(SEM)</text>
+<text x="512.0" y="110.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">terms of</text>
+<text x="512.0" y="121.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">mandates,</text>
+<text x="512.0" y="132.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">roles and</text>
+<text x="512.0" y="143.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">policies</text>
+<text x="512.0" y="332.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">units,</text>
+<text x="512.0" y="343.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">schemas,</text>
+<text x="512.0" y="354.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">vocabularies,</text>
+<text x="512.0" y="365.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">mappings</text>
+<text x="512.0" y="233.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">one closure</text>
+<text x="512.0" y="244.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">for both</text>
+<rect x="300.0" y="214.0" width="172.0" height="56.0" rx="3" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1.2"/>
+<text x="386.0" y="227.0" font-size="9" text-anchor="middle" font-weight="bold" class="f-ink" fill="#000000">Crypto chip: the crossing</text>
+<text x="386.0" y="237.5" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">a part with provenance (data plane);</text>
+<text x="386.0" y="248.0" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">its custody grade caps the authority</text>
+<text x="386.0" y="258.5" font-size="9" text-anchor="middle" font-weight="normal" class="f-ink" fill="#000000">of its keys (authority plane)</text>
+<rect x="126.0" y="49.0" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="64.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">CA / PKI and HSMs</text>
+<line x1="265.0" y1="61.4" x2="276.0" y2="61.4" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="83.8" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="99.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">identity providers</text>
+<line x1="265.0" y1="96.2" x2="276.0" y2="96.2" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="118.6" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="134.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">credential, mandate issuers</text>
+<line x1="265.0" y1="131.0" x2="276.0" y2="131.0" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="153.4" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="169.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">trust lists and registers</text>
+<line x1="265.0" y1="165.8" x2="276.0" y2="165.8" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="188.2" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="204.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">policies and rule bundles</text>
+<line x1="265.0" y1="200.6" x2="276.0" y2="200.6" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<line x1="276.0" y1="61.4" x2="276.0" y2="200.6" class="s-dark" stroke="#333333" stroke-width="1.6"/>
+<line x1="276.0" y1="131.0" x2="290.5" y2="131.0" class="s-dark" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="126.0" y="271.0" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="286.8" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">parts and crypto chips</text>
+<line x1="265.0" y1="283.4" x2="276.0" y2="283.4" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="305.8" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="321.6" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">firmware and software</text>
+<line x1="265.0" y1="318.2" x2="276.0" y2="318.2" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="340.6" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="356.4" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">algorithms and models</text>
+<line x1="265.0" y1="353.0" x2="276.0" y2="353.0" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="375.4" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="391.2" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">data</text>
+<line x1="265.0" y1="387.8" x2="276.0" y2="387.8" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<rect x="126.0" y="410.2" width="138.0" height="24.8" rx="3" class="f-bg s-line2" fill="#ffffff" stroke="#333333" stroke-width="0.9"/>
+<text x="132.0" y="426.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">prompts</text>
+<line x1="265.0" y1="422.6" x2="276.0" y2="422.6" class="s-mut" stroke="#595959" stroke-width="0.8"/>
+<line x1="276.0" y1="283.4" x2="276.0" y2="422.6" class="s-dark" stroke="#333333" stroke-width="1.6"/>
+<line x1="276.0" y1="353.0" x2="290.5" y2="353.0" class="s-dark" stroke="#333333" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="10.0" y="49.0" width="88.0" height="110.0" rx="3" class="f-reft s-ref" fill="#fbe4da" stroke="#c8501c" stroke-width="1.0"/>
+<text x="16.0" y="62.6" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">(3) Attack on the</text>
+<text x="16.0" y="73.7" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">authority chain</text>
+<text x="16.0" y="84.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">rogue CA, IdP,</text>
+<text x="16.0" y="95.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">chip, issuer or</text>
+<text x="16.0" y="106.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">contractor</text>
+<text x="16.0" y="117.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">caught by custody,</text>
+<text x="16.0" y="128.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">transparency of</text>
+<text x="16.0" y="139.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">authority and</text>
+<text x="16.0" y="150.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">independence</text>
+<line x1="99.0" y1="61.4" x2="124.5" y2="61.4" class="s-ref" stroke="#c8501c" stroke-width="1.4" marker-end="url(#arrr)"/>
+<path d="M108.0,48.4 L116.0,56.4 M108.0,56.4 L116.0,48.4" class="s-ref" stroke="#c8501c" stroke-width="2.2" fill="none"/>
+<rect x="10.0" y="305.8" width="88.0" height="99.0" rx="3" class="f-reft s-ref" fill="#fbe4da" stroke="#c8501c" stroke-width="1.0"/>
+<text x="16.0" y="319.4" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">(2) Backdoor or</text>
+<text x="16.0" y="330.4" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">poison upstream</text>
+<text x="16.0" y="341.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">inside a release</text>
+<text x="16.0" y="352.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">caught by</text>
+<text x="16.0" y="363.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">transparency:</text>
+<text x="16.0" y="374.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">provenance,</text>
+<text x="16.0" y="385.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">rebuild, custody</text>
+<text x="16.0" y="396.4" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">records, logs</text>
+<line x1="99.0" y1="318.2" x2="124.5" y2="318.2" class="s-ref" stroke="#c8501c" stroke-width="1.4" marker-end="url(#arrr)"/>
+<path d="M108.0,305.2 L116.0,313.2 M108.0,313.2 L116.0,305.2" class="s-ref" stroke="#c8501c" stroke-width="2.2" fill="none"/>
+<rect x="582.0" y="44.0" width="108.0" height="88.0" rx="3" class="f-reft s-ref" fill="#fbe4da" stroke="#c8501c" stroke-width="1.0"/>
+<text x="588.0" y="57.6" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">(1) Attacker outside</text>
+<text x="588.0" y="68.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">impersonation,</text>
+<text x="588.0" y="79.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">stolen tokens,</text>
+<text x="588.0" y="90.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">phishing</text>
+<text x="588.0" y="101.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">stopped by</text>
+<text x="588.0" y="112.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">authentication and</text>
+<text x="588.0" y="123.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ref" fill="#c8501c">authorisation</text>
+<line x1="581.0" y1="70.0" x2="553.5" y2="70.0" class="s-ref" stroke="#c8501c" stroke-width="1.4" marker-end="url(#arrr)"/>
+<path d="M563.0,57 L571.0,65 M563.0,65 L571.0,57" class="s-ref" stroke="#c8501c" stroke-width="2.2" fill="none"/>
+<rect x="582.0" y="192.0" width="108.0" height="99.0" rx="3" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="1.3"/>
+<text x="588.0" y="205.7" font-size="9" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Commit point</text>
+<text x="588.0" y="216.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">evidence meets</text>
+<text x="588.0" y="227.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">authority: QEU</text>
+<text x="588.0" y="238.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">under one meaning</text>
+<text x="588.0" y="249.7" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">closure; receipt</text>
+<text x="588.0" y="260.6" font-size="9" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">(SC-I9)</text>
+<text x="588.0" y="271.6" font-size="9" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">EVD never fills an</text>
+<text x="588.0" y="282.6" font-size="9" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">AUT slot (SC-I16)</text>
+<path d="M553.0,146.0 L636.0,146.0 L636.0,190.5" fill="none" class="s-acc" stroke="#2a78d6" stroke-width="1.4" marker-end="url(#arra)"/>
+<path d="M553.0,313.0 L636.0,313.0 L636.0,292.5" fill="none" class="s-acc" stroke="#2a78d6" stroke-width="1.4" marker-end="url(#arra)"/>
+<text x="10.0" y="468.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">(1)–(3): attack directions; ✗ where each is stopped or caught. Meaning spans both planes: it fixes what data say and what mandates and policies say, so a</text>
+<text x="10.0" y="481.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">change of meaning on the authority plane is a change of authority. Policies and rule bundles are NRM releases applied on the authority plane; services (SVC) and</text>
+<text x="10.0" y="494.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">actors (ACT) appear on both planes as issuers, operators and consumers. The planes are a view over slots; the taxonomy is unchanged (§12.1).</text>
+</svg>

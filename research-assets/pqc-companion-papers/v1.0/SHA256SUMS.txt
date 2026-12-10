@@ -1,0 +1,3 @@
+014483172e16add9439e6768a83098d165b9a1f86d3149b537f05f1bac6cd8fb  Cryptanalytic-Power-Is-Concentrating-v1.0.pdf
+49e3f674011c1c87f2417335daaf626bcddda4dfa205e8b411f7cae35c9f8035  A-Cryptographic-Emergency-Plan-for-Critical-Infrastructure-v1.0.pdf
+d29e29fcd2bdf0c9de4aa254975eb31577a634898f4be8923b06ca514bb077d4  Cryptography-Can-Now-Fail-Faster-Than-Critical-Infrastructure-Can-Replace-It-Management-Summary-v1.0.pdf

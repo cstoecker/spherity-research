@@ -14,6 +14,7 @@ description: "Preprint on critical-infrastructure cyber defence when vulnerabili
 paper_status: "Spherity Research preprint · Version 1.0 · Not peer reviewed"
 abstract: "Multi-domain pressure arises when parts of critical infrastructure need the same specialists or maintenance window at once: business IT, operational technology, and the protocols and credentials linking partners. AI models complete longer cyber tasks in tests, with a fitted doubling time below five months on one benchmark. CERT-EU observed attackers using ARTEX, an AI security-testing tool. We treat exponential amplification as a hypothesis that operator records can refute. Operator workload grows exponentially while a stable, positive share of exponential input growth reaches qualified reviewers. Growth rates for AI-assisted cryptanalysis and operator workloads remain unmeasured. Capacity: a demand bound shows when qualified reviewers cannot meet every deadline. Authority: when a central controller cannot tell two site states apart in time, a party able to observe and act locally must decide, while shared trust rules need agreement among partners. Verified recovery: repair and cryptographic migration close on separate evidence from sites and relying partners. At the saving measured in one published trial, bounded delegation to AI agents cannot close the largest gap alone. In illustrative scenarios, reviewers need 216 minutes but have 180, and a 16-week transition must start by week 4 to finish by week 20. In the US catalogue of exploited vulnerabilities, the median time allowed for remediation fell from 21 days to 3 during 2026, in steps set by policy. With these trends in place, operators must prepare in advance, invest in zero trust, cryptographic agility, trust infrastructure and business wallets, and adopt and harden AI-assisted defence tools."
 paper_version: "1.0"
+doi: "10.5281/zenodo.25067851"
 summary_heading: "What does this preprint establish, and what does it leave open?"
 authors:
   - "Dr. Carsten Stöcker"
@@ -142,6 +143,15 @@ questions_answered:
     answer: "No. It is a Spherity Research preprint, version 1.0 of 10 December 2026, deposited on Zenodo under DOI 10.5281/zenodo.25067851 and licensed CC BY 4.0. The author is founder and CEO of Spherity GmbH, which operates in a product category the paper recommends investing in. The preprint declares this interest and its use of generative AI."
 
 related_publications:
+  - title: "Cryptographic Resilience for Critical Infrastructure"
+    url: "/cryptographic-resilience-critical-infrastructure.html"
+    context: "Topic page for the two papers on concentrating cryptanalytic power and a cryptographic emergency plan. This preprint cites both for continuity under changing cryptographic assumptions."
+  - title: "Delivery Method, Governance and Crypto Agility for Trustworthy and Secure Agentic Cyber-Physical Systems"
+    url: "/gate-decisions-runtime-authority-agentic-cps.html"
+    context: "Paper G describes how release decisions can be issued and withdrawn at the points where changes take effect. This preprint cites it for withdrawable authority."
+  - title: "Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems"
+    url: "/secure-supply-chain-thinking-agentic-cps.html"
+    context: "Paper H groups supply-chain dependencies by how an artefact is used. This preprint uses that classification to identify inputs that several defensive agents may share."
   - title: "AI-Cyber, Quantum Risk, Hybrid Warfare, and Physical AI"
     url: "/threat-escalation-model-germany-eu.html"
     context: "Sets out the cross-domain escalation model for Germany and Europe. This preprint turns one part of it into testable capacity, authority and recovery conditions."
@@ -679,5 +689,5 @@ The preprint lists 83 references. The sources below are those this page relies o
 7. Barker, E. et al. [Considerations for achieving crypto agility: Strategies and practices](https://doi.org/10.6028/NIST.CSWP.39-upd1). NIST CSWP 39, update 1, 2026.
 8. Souppaya, M. and Scarfone, K. [Guide to enterprise patch management planning](https://doi.org/10.6028/NIST.SP.800-40r4). NIST SP 800-40 Rev. 4, 2022.
 9. ICANN Office of the Chief Technology Officer. [Review of the 2018 DNSSEC KSK rollover](https://www.icann.org/en/system/files/files/octo-012-01mar19-en.pdf). OCTO-012, 2019.
-10. Stöcker, C. (2026). [Secure supply-chain thinking for agentic cyber-physical systems](https://doi.org/10.5281/zenodo.24691030), Paper H, v1.0, and [Delivery method, governance and crypto agility for trustworthy and secure agentic cyber-physical systems](https://doi.org/10.5281/zenodo.24979016), Paper G, v1.0. Spherity Research.
-11. Stöcker, C. (2026). [Cryptanalytic power is concentrating](https://doi.org/10.5281/zenodo.24966778) and [A cryptographic emergency plan for critical infrastructure](https://doi.org/10.5281/zenodo.24966780). Spherity Research, v1.0.
+10. Stöcker, C. (2026). [Secure supply-chain thinking for agentic cyber-physical systems](https://doi.org/10.5281/zenodo.24691030), Paper H, v1.0, and [Delivery method, governance and crypto agility for trustworthy and secure agentic cyber-physical systems](https://doi.org/10.5281/zenodo.24979016), Paper G, v1.0. Spherity Research. On this site: [Paper H]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}) and [Paper G]({{ '/gate-decisions-runtime-authority-agentic-cps.html' | relative_url }}).
+11. Stöcker, C. (2026). [Cryptanalytic power is concentrating](https://doi.org/10.5281/zenodo.24966778) and [A cryptographic emergency plan for critical infrastructure](https://doi.org/10.5281/zenodo.24966780). Spherity Research, v1.0. On this site: [Cryptographic Resilience for Critical Infrastructure]({{ '/cryptographic-resilience-critical-infrastructure.html' | relative_url }}).

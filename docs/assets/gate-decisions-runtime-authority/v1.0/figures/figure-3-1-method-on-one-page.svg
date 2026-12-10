@@ -1,0 +1,194 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 891' width='1400' height='891' role='img' aria-labelledby='t3 t3d'>
+<title id='t3'>The delivery method on one page</title>
+<desc id='t3d'>Four numbered layers. First layer: 4 standing governance functions issue releases that projects pin at the baseline gate and adopt by change; measures and events flow back. Second layer: 10 phases, two repeat cycles and 8 workstreams that run across all phases (their phase-by-phase allocation is Figure 3.2). Third layer: one gate decision per phase (signatories in Figure 3.2); PH5 issues evidence only and its verification record is bound by the PH6 and PH8 permits. Withdrawal can occur at any time. Fourth layer: runtime admission at commit points consumes the PH6, PH7 and PH8 permits.</desc>
+<rect width='1400' height='891' fill='#ffffff'/>
+<circle cx='27' cy='22.5' r='11.5' fill='#1f1f1f'/><text x='27.0' y='28.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#ffffff'>1</text><text x='46.0' y='28.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#5a5a5a'>STANDING GOVERNANCE FUNCTIONS</text><text x='392.1' y='28.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>issue releases across projects and outlive the system; releases in S-MF MF-5</text>
+<g><title>GF-S Standards governance. Lead STG, cosigner NRA. Releases: Standards register (NRM); Adopted profile (NRM); Dated-fact register (EVD). Cadence: quarterly and on publication events. Drill: Profile change rehearsed on a non-production twin</title>
+<rect x='16.0' y='42' width='331.0' height='94' rx='5' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='26.0' y='64.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>GF-S Standards governance</text>
+<text x='26.0' y='83.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>lead STG, cosigner NRA</text>
+<text x='26.0' y='102.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>releases: NRM, EVD</text>
+</g>
+<g><title>GF-M Semantics and ontology governance. Lead SMG, cosigner NRA. Releases: Vocabulary, ontology or shape release (SEM); Crosswalk (SEM.mapping) (SEM); Taxonomy and type→class mapping (SEM). Cadence: per release train; event-driven for corrections. Drill: Replay of archived decisions under archived closures</title>
+<rect x='359.0' y='42' width='331.0' height='94' rx='5' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='369.0' y='64.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>GF-M Semantics and ontology</text>
+<text x='369.0' y='83.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>governance</text>
+<text x='369.0' y='102.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>lead SMG, cosigner NRA</text>
+<text x='369.0' y='121.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>releases: SEM</text>
+</g>
+<g><title>GF-C Crypto coordination. Lead CCO, cosigner NRA. Releases: Crypto profile with planning-date register (NRM); Algorithm horizon table (NRM); Swap plan (NRM); Entropy policy (NRM); Key ceremony evidence for shared roots (EVD); Key activation for shared roots and trust anchors (AUT). Cadence: quarterly and event-driven (agency statement, published break, CVE). Drill: Swap drill per artefact class; key-ceremony rehearsal; entropy-failure drill; stateful-signature drill</title>
+<rect x='702.0' y='42' width='331.0' height='94' rx='5' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='712.0' y='64.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>GF-C Crypto coordination</text>
+<text x='712.0' y='83.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>lead CCO, cosigner NRA</text>
+<text x='712.0' y='102.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>releases: NRM, EVD, AUT</text>
+</g>
+<g><title>GF-T Trust-domain governance. Lead TDG, cosigner RVA. Releases: Trust-domain configuration (AUT); Recognition decision (AUT); Configuration-succession record (EVD). Cadence: per change; yearly review. Drill: Recognition-withdrawal drill</title>
+<rect x='1045.0' y='42' width='331.0' height='94' rx='5' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='1055.0' y='64.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>GF-T Trust-domain governance</text>
+<text x='1055.0' y='83.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>lead TDG, cosigner RVA</text>
+<text x='1055.0' y='102.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>releases: AUT, EVD</text>
+</g>
+<line x1='84.0' y1='138.0' x2='84.0' y2='188.0' stroke='#1757ac' stroke-width='2.4'/><path d='M84.0,197.0 L89.0,188.0 L79.0,188.0 Z' fill='#1757ac'/>
+<text x='94.0' y='162.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1757ac'>pin releases in the</text><text x='94.0' y='181.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1757ac'>baseline permit (G0)</text>
+<line x1='1182.0' y1='138.0' x2='1182.0' y2='188.0' stroke='#1757ac' stroke-width='2.4'/><path d='M1182.0,197.0 L1187.0,188.0 L1177.0,188.0 Z' fill='#1757ac'/>
+<text x='1192.0' y='162.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1757ac'>successor release or</text>
+<text x='1192.0' y='181.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1757ac'>swap trigger (P8, P10)</text>
+<line x1='1026.0' y1='197.0' x2='1026.0' y2='146.0' stroke='#5a5a5a' stroke-width='1.6' stroke-dasharray='5 3'/><path d='M1026.0,138.0 L1021.6,146.0 L1030.4,146.0 Z' fill='#5a5a5a'/>
+<text x='1016.0' y='162.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>measures, drill reports</text><text x='1016.0' y='181.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>and events (EVD)</text>
+<g><title>PH0 Frame: Ecosystem, legal persons, trust domains, regimes, decision inventory, architecture-type inventory</title><path d='M18,200 h121 l11,31.0 l-11,31.0 h-121 l0,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='86.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH0</text>
+<text x='86.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Frame</text>
+</g>
+<g><title>PH1 Analyse and classify: Hazards; AI Act, CRA and Machinery Regulation classification; zones and conduits; property vectors; class-crossing analysis; crypto inventory and evidence horizons</title><path d='M154,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='222.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH1</text>
+<text x='222.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Analyse and</text>
+<text x='222.0' y='256.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>classify</text>
+</g>
+<g><title>PH2 Model: Subjects, agents, data, meaning; planes and commit points</title><path d='M290,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='358.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH2</text>
+<text x='358.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Model</text>
+</g>
+<g><title>PH3 Design: Trust architecture: keys, credentials and secrets, evidence structures, kernel rules, access, agent harness and containment, protective path, cross-domain patterns, crypto profile and swap plan, retention and decommissioning design</title><path d='M426,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='494.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH3</text>
+<text x='494.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Design</text>
+</g>
+<g><title>PH4 Build and qualify: Rule bundles, tests, evaluations, attestations, bills of materials (software, model, cryptography)</title><path d='M562,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='630.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH4</text>
+<text x='630.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Build and</text>
+<text x='630.0' y='256.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>qualify</text>
+</g>
+<g><title>PH5 Integrate and verify: Positive and negative vectors, cross-domain and cross-implementation tests, downgrade and swap tests, receipt and outage tests</title><path d='M698,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='766.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH5</text>
+<text x='766.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Integrate</text>
+<text x='766.0' y='256.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>and verify</text>
+</g>
+<g><title>PH6 Commission: Site acceptance; key ceremonies and activation; mandates issued; runtime baselines</title><path d='M834,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='902.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH6</text>
+<text x='902.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Commission</text>
+</g>
+<g><title>PH7 Operate: Admission, receipts, monitoring, drills (revocation, containment, recall, crypto swap, entropy)</title><path d='M970,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='1038.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH7</text>
+<text x='1038.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Operate</text>
+</g>
+<g><title>PH8 Change: Impact analysis, targeted revalidation, staged releases, crypto swaps, adoption of successor releases, monitor updates</title><path d='M1106,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='1174.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH8</text>
+<text x='1174.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Change</text>
+</g>
+<g><title>PH9 Transfer and decommission: Close mandates, retire keys, retain and renew evidence, tombstones, removal from peers&#x27; registers</title><path d='M1242,200 h121 l11,31.0 l-11,31.0 h-121 l11,-31.0 Z' fill='#e8eef6' stroke='#b7c4d6'/>
+<text x='1310.0' y='220.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>PH9</text>
+<text x='1310.0' y='239.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Transfer and</text>
+<text x='1310.0' y='256.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>decommission</text>
+</g>
+<path d='M794.0,268 C794.0,292 326.0,292 326.0,273' fill='none' stroke='#5a5a5a' stroke-width='1.6'/><path d='M326.0,268 l-5,9 h10 Z' fill='#5a5a5a'/><text x='560.0' y='306.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#5a5a5a'>repeat per increment (route RT-ITER)</text>
+<path d='M1202.0,268 C1202.0,292 1006.0,292 1006.0,273' fill='none' stroke='#5a5a5a' stroke-width='1.6'/><path d='M1006.0,268 l-5,9 h10 Z' fill='#5a5a5a'/><text x='1104.0' y='306.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#5a5a5a'>repeat per change</text>
+<circle cx='27' cy='284.5' r='11.5' fill='#1f1f1f'/><text x='27.0' y='290.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#ffffff'>2</text><text x='46.0' y='290.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#5a5a5a'>DELIVERY PHASES</text><text x='46.0' y='309.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>of one project or system</text>
+<line x1='16' x2='1376' y1='322' y2='322' stroke='#d9d9d9'/>
+<text x='46.0' y='344.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#5a5a5a'>WORKSTREAMS</text><text x='184.7' y='344.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>run across all phases; allocation of work products in Figure 3.2</text>
+<g><title>WS1 Ecosystem and legal, lead UCO (Use-case owner (sponsor)); owns WP-ECO, WP-REG, WP-RET, WP-TDC</title><rect x='16.0' y='354' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='24.0' y='382.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS1 Ecosystem and legal</text>
+<text x='342.0' y='382.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead UCO</text></g>
+<g><title>WS2 Architecture and planes, lead SLO (Slot owner); owns WP-DEC, WP-APT, WP-CPI, WP-ADR, WP-DRV, WP-RBR, WP-AHC, WP-ISO</title><rect x='358.0' y='354' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='366.0' y='373.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS2 Architecture and</text>
+<text x='366.0' y='391.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>planes</text>
+<text x='684.0' y='382.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead SLO</text></g>
+<g><title>WS3 Entities, agents, data and meaning, lead SMG (Semantics steward); owns WP-CLS, WP-CLO, WP-THR, WP-MAN, WP-MRV</title><rect x='700.0' y='354' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='708.0' y='373.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS3 Entities, agents,</text>
+<text x='708.0' y='391.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>data and meaning</text>
+<text x='1026.0' y='382.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead SMG</text></g>
+<g><title>WS4 Keys, identity and cryptography, lead CCO (Crypto coordinator); owns WP-CBM, WP-HZN, WP-CPR, WP-SWP, WP-KCD, WP-SCM, WP-KCE, WP-KAU, WP-RTR</title><rect x='1042.0' y='354' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='1050.0' y='373.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS4 Keys, identity and</text>
+<text x='1050.0' y='391.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>cryptography</text>
+<text x='1368.0' y='382.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead CCO</text></g>
+<g><title>WS5 Evidence and data structures, lead EVC (Evidence, record and receipt custodian); owns WP-PVC, WP-LOG, WP-OPA, WP-RNW, WP-DCD, WP-CLR</title><rect x='16.0' y='406' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='24.0' y='425.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS5 Evidence and data</text>
+<text x='24.0' y='443.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>structures</text>
+<text x='342.0' y='434.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead EVC</text></g>
+<g><title>WS6 Safety and security, lead SFA (Safety authority); owns WP-HAZ, WP-PPD, WP-ACI, WP-SRD, WP-DRL, WP-SAT</title><rect x='358.0' y='406' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='366.0' y='434.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS6 Safety and security</text>
+<text x='684.0' y='434.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead SFA</text></g>
+<g><title>WS7 Verification and AI assurance, lead ASL (Assurance lead); owns WP-QUA, WP-BOM, WP-VER, WP-AIM</title><rect x='700.0' y='406' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='708.0' y='425.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS7 Verification and AI</text>
+<text x='708.0' y='443.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>assurance</text>
+<text x='1026.0' y='434.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead ASL</text></g>
+<g><title>WS8 Value realisation and programme management, lead PGM (Programme manager); owns WP-PRM, WP-CHG</title><rect x='1042.0' y='406' width='334.0' height='46' rx='4' fill='#f3f5f8' stroke='#c9d0d8'/>
+<text x='1050.0' y='425.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>WS8 Value realisation</text>
+<text x='1050.0' y='443.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>and programme management</text>
+<text x='1368.0' y='434.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='end' fill='#5a5a5a'>lead PGM</text></g>
+<line x1='16' x2='1376' y1='460' y2='460' stroke='#d9d9d9'/>
+<circle cx='27' cy='476.5' r='11.5' fill='#1f1f1f'/><text x='27.0' y='482.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#ffffff'>3</text><text x='46.0' y='482.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#5a5a5a'>GATE DECISIONS</text><text x='219.3' y='482.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>one per phase</text>
+<text x='46.0' y='501.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>each permit is the next step&#x27;s premise; signatories in Figure 3.2</text>
+<text x='968.0' y='482.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#5a5a5a'>PH5 verification record: bound by G6 and G8</text>
+<text x='968.0' y='501.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#5a5a5a'>over the same configuration digest</text>
+<line x1='98.0' y1='549.0' x2='200.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M206.0,549.0 L200.0,545.7 L200.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='234.0' y1='549.0' x2='336.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M342.0,549.0 L336.0,545.7 L336.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='370.0' y1='549.0' x2='472.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M478.0,549.0 L472.0,545.7 L472.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='506.0' y1='549.0' x2='608.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M614.0,549.0 L608.0,545.7 L608.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='642.0' y1='549.0' x2='744.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M750.0,549.0 L744.0,545.7 L744.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='778.0' y1='549.0' x2='880.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M886.0,549.0 L880.0,545.7 L880.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='914.0' y1='549.0' x2='1016.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M1022.0,549.0 L1016.0,545.7 L1016.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='1050.0' y1='549.0' x2='1152.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M1158.0,549.0 L1152.0,545.7 L1152.0,552.3 Z' fill='#9aa3ad'/>
+<line x1='1186.0' y1='549.0' x2='1288.0' y2='549.0' stroke='#9aa3ad' stroke-width='1.2'/><path d='M1294.0,549.0 L1288.0,545.7 L1288.0,552.3 Z' fill='#9aa3ad'/>
+<g><title>G0 Baseline: issues WP-PRM (AUT); consumer: PH1; signatories PGM › TDG › UCO</title><path d='M84.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='84.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G0</text>
+<text x='84.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Baseline</text>
+</g>
+<g><title>G1 Classification: issues WP-PRM (AUT); consumer: PH2; regulatory file; signatories UCO › RVA › SFA</title><path d='M220.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='220.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G1</text>
+<text x='220.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Classification</text>
+</g>
+<g><title>G2 Model release: issues WP-PRM (AUT); consumer: PH3; closure pinning; signatories SMG › RVA › RLA</title><path d='M356.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='356.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G2</text>
+<text x='356.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Model release</text>
+</g>
+<g><title>G3 Architecture release: issues WP-PRM (AUT); consumer: PH4; signatories SLO › RVA › RLA</title><path d='M492.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='492.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G3</text>
+<text x='492.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Architecture</text>
+<text x='492.0' y='617.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>release</text>
+</g>
+<g><title>G4 Rule-bundle authorisation: issues WP-PRM (AUT) over WP-RBR digest; consumer: PH5; PH6; signatories DEV › RVA › RLA</title><path d='M628.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='628.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G4</text>
+<text x='628.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Rule-bundle</text>
+<text x='628.0' y='617.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>authorisation</text>
+</g>
+<g><title>G5 Verification: issues WP-VER (EVD only); consumer: G6; G8; signatories DEV › RVA › —</title><path d='M764.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#ffffff' stroke='#1f1f1f' stroke-width='2'/>
+<text x='764.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G5</text>
+<text x='764.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Verification</text>
+<text x='764.0' y='617.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' font-style='italic' fill='#5a5a5a'>evidence only</text>
+</g>
+<g><title>G6 Commissioning: issues WP-PRM (AUT); WP-KAU; WP-MAN; consumer: runtime admission; signatories OPR › CAB › SFA; conditional issuer RLA</title><path d='M900.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='900.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G6</text>
+<text x='900.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Commissioning</text>
+</g>
+<g><title>G7 Keep or narrow a standing grant: issues WP-PRM (AUT); consumer: runtime admission; signatories OPR › RVA › RLA</title><path d='M1036.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='1036.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G7</text>
+<text x='1036.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Keep or narrow</text>
+<text x='1036.0' y='617.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>a standing</text>
+<text x='1036.0' y='635.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>grant</text>
+</g>
+<g><title>G8 Change (including swap steps SW3 to SW5 and adoption of successor releases): issues WP-PRM (AUT), conditional under a lease; consumer: runtime admission; signatories DEV › RVA › RLA; conditional issuer SFA</title><path d='M1172.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='1172.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G8</text>
+<text x='1172.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Change</text>
+</g>
+<g><title>G9 Closure: issues WP-PRM (AUT); consumer: peers&#x27; registers; archive custodian; signatories OPR › AUD › RLA; conditional issuer SFA</title><path d='M1308.0,537.0 l12,12 l-12,12 l-12,-12 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/>
+<text x='1308.0' y='580.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#1f1f1f'>G9</text>
+<text x='1308.0' y='599.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' text-anchor='middle' fill='#1f1f1f'>Closure</text>
+</g>
+<path d='M764.0,536 C764.0,521 900.0,521 900.0,534' fill='none' stroke='#5a5a5a' stroke-width='1.4' stroke-dasharray='4 3'/><path d='M900.0,536 l-4,-8 h8 Z' fill='#5a5a5a'/>
+<path d='M764.0,536 C764.0,509 1172.0,509 1172.0,534' fill='none' stroke='#5a5a5a' stroke-width='1.4' stroke-dasharray='4 3'/><path d='M1172.0,536 l-4,-8 h8 Z' fill='#5a5a5a'/>
+<g><title>GW Withdrawal of a permit, grant, key activation or recognition, or a narrowing status entry on a closure release (GF-M); status change by a declared withdrawer; consumer: runtime admission; reassessment of receipts</title><rect x='18' y='653' width='1356' height='52' rx='4' fill='#ffffff' stroke='#1f1f1f' stroke-dasharray='6 3'/><circle cx='40.0' cy='679.0' r='11' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.8'/><path d='M34.0,673.0 L46.0,685.0 M46.0,673.0 L34.0,685.0' stroke='#1f1f1f' stroke-width='1.8'/>
+<text x='62.0' y='674.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1f1f'>GW</text><text x='96.0' y='674.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>Withdrawal of a permit, grant, key activation or recognition by a declared withdrawer, at any time:</text>
+<text x='96.0' y='694.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>no new effect after the effective time; operations under way react as declared (P3).</text></g>
+<circle cx='27' cy='757.5' r='11.5' fill='#1f1f1f'/><text x='27.0' y='763.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#ffffff'>4</text><text x='46.0' y='763.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1757ac'>RUNTIME ADMISSION</text>
+<text x='46.0' y='785.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>consumes the permits of G6, G7 and G8 at the commit points of the running system. It</text>
+<text x='46.0' y='804.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>admits an effect only under a valid, unwithdrawn permit in fresh status (P2); protective</text>
+<text x='46.0' y='823.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>commands are never gated (P4). Receipts and events (EVD) return to PH7 reassessment and</text>
+<text x='46.0' y='842.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>PH8 change.</text>
+<rect x='834' y='745' width='540' height='102' rx='6' fill='#eaf2fd' stroke='#1757ac' stroke-width='1.5'/>
+<rect x='1004.5' y='781.0' width='7' height='30' rx='1.5' fill='#1757ac'/><rect x='1022.5' y='781.0' width='7' height='30' rx='1.5' fill='#1757ac'/>
+<text x='1044.0' y='793.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1757ac'>commit points</text><text x='1044.0' y='812.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>(admission slots)</text>
+<line x1='900.0' y1='609.0' x2='900.0' y2='734.0' stroke='#1757ac' stroke-width='2.6'/><path d='M900.0,743.0 L905.0,734.0 L895.0,734.0 Z' fill='#1757ac'/>
+<line x1='1036.0' y1='645.0' x2='1036.0' y2='734.0' stroke='#1757ac' stroke-width='2.6'/><path d='M1036.0,743.0 L1041.0,734.0 L1031.0,734.0 Z' fill='#1757ac'/>
+<line x1='1172.0' y1='609.0' x2='1172.0' y2='734.0' stroke='#1757ac' stroke-width='2.6'/><path d='M1172.0,743.0 L1177.0,734.0 L1167.0,734.0 Z' fill='#1757ac'/>
+<line x1='1308.0' y1='705.0' x2='1308.0' y2='735.0' stroke='#1f1f1f' stroke-width='1.8' stroke-dasharray='5 3'/><path d='M1308.0,743.0 L1312.4,735.0 L1303.6,735.0 Z' fill='#1f1f1f'/><text x='1316.0' y='727.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#5a5a5a'>status</text>
+<path d='M25.0,869.0 l8,8 l-8,8 l-8,-8 Z' fill='#1757ac' stroke='#1757ac' stroke-width='1.6'/><text x='42.0' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>gate permit (AUT)</text><path d='M229.3,869.0 l8,8 l-8,8 l-8,-8 Z' fill='#ffffff' stroke='#1f1f1f' stroke-width='1.6'/><text x='246.3' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>evidence-only gate (PH5)</text><rect x='489.9' y='867.0' width='7' height='20' rx='1.5' fill='#1757ac'/><text x='507.4' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>commit point</text><line x1='640.9' y1='877.0' x2='665.9' y2='877.0' stroke='#1757ac' stroke-width='2.4'/><path d='M674.9,877.0 L665.9,872.0 L665.9,882.0 Z' fill='#1757ac'/><text x='682.9' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>authority</text><line x1='789.5' y1='877.0' x2='815.5' y2='877.0' stroke='#5a5a5a' stroke-width='1.6' stroke-dasharray='5 3'/><path d='M823.5,877.0 L815.5,872.6 L815.5,881.4 Z' fill='#5a5a5a'/><text x='831.5' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>evidence fed back</text><circle cx='1020.84' cy='877' r='11' fill='#1f1f1f'/><text x='1020.8' y='882.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='#ffffff'>1</text><text x='1039.8' y='882.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#1f1f1f'>layer (as in Figure 1.1)</text>
+</svg>

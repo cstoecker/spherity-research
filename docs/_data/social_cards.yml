@@ -27,6 +27,28 @@
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   visual: "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg"
   visual_fit: "contain"
+- publication_url: /cryptographic-resilience-critical-infrastructure.html
+  output: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
+  style: research-grid-v1
+  mode: generated
+  format_label: TWO PAPERS + MANAGEMENT SUMMARY · VERSION 1.0
+  title_size: 44
+  title_lines:
+  - Cryptographic resilience
+  - for critical infrastructure
+  subtitle_size: 25
+  subtitle_lines:
+  - Crypto agility and an emergency plan
+  deck_lines:
+  - When cryptography can fail faster
+  - than field hardware can be replaced.
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Crypto agility
+  - Critical infrastructure
+  - Post-quantum cryptography
+  visual: /assets/cryptographic-resilience/v1.0/management-summary-cover.jpg
+  visual_fit: contain
 
 - publication_url: /top-10-global-ai-safety-companies-2026.html
   output: /assets/preview-global-ai-safety-2026.webp
@@ -522,3 +544,170 @@
     - "for Germany and Europe."
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   visual_type: "risk-orbits"
+
+- publication_url: /case-studies/verifiable-ai-lab-results.html
+  output: /assets/preview-verifiable-ai-lab-results.webp
+  style: research-grid-v1
+  mode: generated
+  format_label: CONCEPTUAL CASE STUDY
+  title_size: 44
+  title_lines:
+    - Verifiable AI
+    - Lab Analysis
+  subtitle_size: 25
+  subtitle_lines:
+    - From measurement to evidence
+  deck_lines:
+    - Calibration. Materials. Agent validation.
+    - Business wallets and accountable results.
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  visual_type: case-evidence
+  visual_fit: contain
+  topics: [Trusted AI, Digital identity, Evidence graphs]
+
+- publication_url: /case-studies/
+  output: /assets/preview-case-studies.webp
+  page_type: website
+  style: research-grid-v1
+  mode: generated
+  format_label: CASE STUDIES · SPHERITY RESEARCH
+  title_size: 46
+  title_lines: ["From real-world", "questions to", "testable architectures"]
+  deck_lines: ["Practical scenarios. Explicit evidence.", "Digital identity and trusted AI."]
+  byline: "Spherity Research · Open access"
+  visual_type: case-evidence
+  topics: ["Case studies", "Digital identity", "Trusted AI"]
+
+- publication_url: "/securing-meaning-in-trust-infrastructure.html"
+  output: "/assets/preview-securing-meaning-in-trust-infrastructure.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "RESEARCH PROGRAMME · PAPERS A, B AND H"
+  title_size: 44
+  title_lines:
+    - "Securing Meaning in"
+    - "Trust Infrastructure"
+  subtitle_size: 25
+  subtitle_lines:
+    - "The semantic supply chain"
+  deck_lines:
+    - "Verifiable credentials, JSON-LD, knowledge"
+    - "graphs and AI agents."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  visual: "/assets/securing-semantic-supply-chain/v1.0/executive-brief-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/securing-semantic-supply-chain.html"
+  output: "/assets/preview-securing-semantic-supply-chain.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER A · BRIEF + ARTICLE + S1–S5"
+  title_size: 44
+  title_lines:
+    - "Securing the Semantic"
+    - "Supply Chain"
+  subtitle_size: 25
+  subtitle_lines:
+    - "Meaning as trust infrastructure"
+  deck_lines:
+    - "Why a valid signature is not"
+    - "a valid meaning."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Identity"
+    - "Evidence graphs"
+    - "Trusted AI"
+  visual: "/assets/securing-semantic-supply-chain/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/high-assurance-w3c-vc-baseline.html"
+  output: "/assets/preview-high-assurance-w3c-vc-baseline.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER B · BRIEF + ARTICLE + S1–S7"
+  title_size: 44
+  title_lines:
+    - "High-Assurance W3C"
+    - "Verifiable Credentials"
+  subtitle_size: 25
+  subtitle_lines:
+    - "An independent baseline analysis"
+  deck_lines:
+    - "Meaning, qualified attestations"
+    - "and evidence graphs."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Identity"
+    - "Evidence graphs"
+    - "European Business Wallet"
+  visual: "/assets/high-assurance-w3c-vc/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/secure-supply-chain-thinking-agentic-cps.html"
+  output: "/assets/preview-secure-supply-chain-thinking-agentic-cps.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER H · BRIEF + ARTICLE + S1–S11"
+  title_size: 44
+  title_lines:
+    - "Secure Supply-Chain"
+    - "Thinking"
+  subtitle_size: 25
+  subtitle_lines:
+    - "For agentic cyber-physical systems"
+  deck_lines:
+    - "One model for every supply chain,"
+    - "from origin to end of life."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Evidence graphs"
+  visual: "/assets/secure-supply-chain-thinking/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/securing-agentic-cyber-physical-systems.html"
+  output: "/assets/preview-securing-agentic-cyber-physical-systems.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "RESEARCH SERIES · PAPERS H AND G"
+  title_size: 44
+  title_lines:
+    - "Securing Agentic"
+    - "Cyber-Physical Systems"
+  subtitle_size: 25
+  subtitle_lines:
+    - "Physical AI, agents and safety"
+  deck_lines:
+    - "Every supply chain, every gate"
+    - "decision, over the system's life."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Physical AI"
+  visual: "/assets/gate-decisions-runtime-authority/v1.0/article-cover.jpg"
+  visual_fit: "contain"
+
+- publication_url: "/gate-decisions-runtime-authority-agentic-cps.html"
+  output: "/assets/preview-gate-decisions-runtime-authority-agentic-cps.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER G · ARTICLE + S-MF, S-AP, S-CR + PAT"
+  title_size: 44
+  title_lines:
+    - "The Agentic CPS"
+    - "Delivery Method"
+  subtitle_size: 25
+  subtitle_lines:
+    - "Gate Decisions as Runtime Authority"
+  deck_lines:
+    - "Governance and crypto agility for"
+    - "agentic cyber-physical systems."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Trusted AI"
+    - "Resilience"
+    - "Physical AI"
+  visual: "/assets/gate-decisions-runtime-authority/v1.0/article-cover.jpg"
+  visual_fit: "contain"

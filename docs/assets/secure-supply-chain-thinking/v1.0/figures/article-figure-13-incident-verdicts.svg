@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 477" width="700" height="477" role="img" aria-labelledby="fig13-title fig13-desc" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="10">
+<title id="fig13-title">Would the model have stopped these 96 incidents? Two independent coders</title>
+<desc id="fig13-desc">Horizontal bar chart. Two coders judged, independently and blind, whether the supply-chain model as stated would have stopped each of 96 public supply-chain incidents. Four verdicts: prevented, the attack would not have succeeded; contained, it would have started but been detected or kept from spreading; not bounded, the model would not have helped; cannot assess, the public record is too thin. For each verdict a solid bar shows the round-3 share on which both coders agree, a hatched band extends it to the share that at least one coder gave, and whiskers show the Wilson 95 % interval of the both-coders share. A slimmer grey bar below shows the round-1 share on which both coders agreed, coded blind before the nine settled readings of the model text. Prevented: round 3 both 41 of 96 (42.7 %, interval 33.3 to 52.7), at least one 49 (51.0 %); round 1 both 33 (34.4 %, interval 25.6 to 44.3). Contained: round 3 both 17 (17.7 %, interval 11.4 to 26.5), at least one 31 (32.3 %); round 1 both 11 (11.5 %, interval 6.5 to 19.4). Not bounded: round 3 both 13 (13.5 %, interval 8.1 to 21.8), at least one 25 (26.0 %); round 1 both 13 (13.5 %). Cannot assess: round 3 both 6 (6.2 %, interval 2.9 to 13.0), at least one 10 (10.4 %); round 1 both 5 (5.2 %, interval 2.2 to 11.6). Prevented or contained, both coders: round 3 64 of 96 (67 %); round 1 56 of 96 (58 %). Verdict kappa: round 1 0.50, round 3 0.71; raw agreement in round 3 80.2 %. Limits: the result is a counterfactual that assumes the model is fully and correctly implemented; the coders are AI agents on one model; the incidents also informed the rules, so this is not a held-out test.</desc><metadata id="spherity-figure-metadata"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"><rdf:Description rdf:about="https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-13-figure"><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Would the model have stopped these incidents? Verdicts on the 96-incident development corpus</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>Dr. Carsten Stöcker</rdf:li></rdf:Seq></dc:creator><dc:date>2026-11-30</dc:date><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Bar chart of four verdicts for 96 incidents, round 3 against round 1. Both coders agree in round 3 (at least one coder; both in round 1): prevented 41 (49; 33), contained 17 (31; 11), not bounded 13 (25; 13), cannot assess 6 (10; 5), with Wilson 95 % intervals.</rdf:li></rdf:Alt></dc:description><dc:subject><rdf:Bag><rdf:li>incident tests</rdf:li><rdf:li>supply-chain incidents</rdf:li><rdf:li>counterfactual</rdf:li><rdf:li>inter-coder agreement</rdf:li></rdf:Bag></dc:subject><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">© 2026 Dr. Carsten Stöcker, CC BY 4.0</rdf:li></rdf:Alt></dc:rights><dc:source>https://doi.org/10.5281/zenodo.24691030</dc:source><dc:identifier>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#paper-h-article-figure-13-figure</dc:identifier><dc:format>image/svg+xml</dc:format><dc:language>en</dc:language><xmpRights:Marked>True</xmpRights:Marked><xmpRights:WebStatement>https://spherity.github.io/spherity-research/secure-supply-chain-thinking-agentic-cps.html#license-and-citation</xmpRights:WebStatement><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/><cc:attributionName>Dr. Carsten Stöcker</cc:attributionName></rdf:Description></rdf:RDF></metadata>
+<style>
+@media (prefers-color-scheme: dark) {
+  .f-bg{fill:#1b1b1a} .s-bg{stroke:#1b1b1a}
+  .f-ink{fill:#ededea} .s-ink{stroke:#ededea}
+  .f-ink2{fill:#cfcec7} .s-ink2{stroke:#cfcec7}
+  .f-mut{fill:#a9a89f} .s-mut{stroke:#a9a89f}
+  .f-fill{fill:#2b2b29} .s-fill{stroke:#2b2b29}
+  .f-fill2{fill:#3a3a37} .s-fill2{stroke:#3a3a37}
+  .f-line{fill:#bdbcb4} .s-line{stroke:#bdbcb4}
+  .f-line2{fill:#9d9c93} .s-line2{stroke:#9d9c93}
+  .f-grid{fill:#4a4a46} .s-grid{stroke:#4a4a46}
+  .f-acc{fill:#3987e5} .s-acc{stroke:#3987e5}
+  .f-acct{fill:#1d3049} .s-acct{stroke:#1d3049}
+  .f-ref{fill:#e06a35} .s-ref{stroke:#e06a35}
+  .f-reft{fill:#4a2618} .s-reft{stroke:#4a2618}
+  .f-dark{fill:#cfcec7} .s-dark{stroke:#cfcec7}
+}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-dark" fill="#333333"/></marker><marker id="arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-acc" fill="#2a78d6"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-ref" fill="#c8501c"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="f-mut" fill="#595959"/></marker><pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" class="s-acc" stroke="#2a78d6" stroke-width="1.4"/></pattern></defs>
+<rect x="0" y="0" width="700" height="477" class="f-bg" fill="#ffffff"/>
+<text x="10.0" y="18.0" font-size="13" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Would the model have stopped these 96 incidents? Two independent coders</text>
+<text x="10.0" y="35.0" font-size="10" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">Two coders judged each of 96 public supply-chain incidents on their own, against the model&#x27;s rules as stated.</text>
+<text x="10.0" y="63.0" font-size="10" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Round 3 (final, κ 0.71):</text>
+<rect x="126.7" y="54" width="22" height="11" rx="2" class="f-acc" fill="#2a78d6"/>
+<text x="154.7" y="63.0" font-size="10" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">both coders agree</text>
+<rect x="251.3" y="54" width="22" height="11" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="0.8"/>
+<rect x="251.3" y="54" width="22" height="11" fill="url(#hatch)"/>
+<text x="279.3" y="63.0" font-size="10" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">at least one coder</text>
+<line x1="374.8" y1="59.5" x2="396.8" y2="59.5" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="374.8" y1="54.0" x2="374.8" y2="65.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="396.8" y1="54.0" x2="396.8" y2="65.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<text x="402.8" y="63.0" font-size="10" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">95 % interval (both)</text>
+<text x="10.0" y="82.0" font-size="10" text-anchor="start" font-weight="bold" class="f-ink" fill="#000000">Round 1 (blind, before the nine settled readings, κ 0.50):</text>
+<rect x="286.7" y="75" width="22" height="7" rx="1.5" class="f-mut" fill="#595959"/>
+<text x="314.7" y="82.0" font-size="10" text-anchor="start" font-weight="normal" class="f-ink" fill="#000000">both coders agree</text>
+<text x="10.0" y="98.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">κ measures agreement beyond chance: 0 is chance, 1 is perfect.</text>
+<line x1="64.0" y1="131.0" x2="64.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="1.0"/>
+<line x1="64.0" y1="197.0" x2="64.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="1.0"/>
+<line x1="64.0" y1="263.0" x2="64.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="1.0"/>
+<line x1="64.0" y1="329.0" x2="64.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="1.0"/>
+<text x="64.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">0 %</text>
+<line x1="130.0" y1="131.0" x2="130.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="130.0" y1="197.0" x2="130.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="130.0" y1="263.0" x2="130.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="130.0" y1="329.0" x2="130.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="130.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">10 %</text>
+<line x1="196.0" y1="131.0" x2="196.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="196.0" y1="197.0" x2="196.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="196.0" y1="263.0" x2="196.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="196.0" y1="329.0" x2="196.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="196.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">20 %</text>
+<line x1="262.0" y1="131.0" x2="262.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="262.0" y1="197.0" x2="262.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="262.0" y1="263.0" x2="262.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="262.0" y1="329.0" x2="262.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="262.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">30 %</text>
+<line x1="328.0" y1="131.0" x2="328.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="328.0" y1="197.0" x2="328.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="328.0" y1="263.0" x2="328.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="328.0" y1="329.0" x2="328.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="328.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">40 %</text>
+<line x1="394.0" y1="131.0" x2="394.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="394.0" y1="197.0" x2="394.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="394.0" y1="263.0" x2="394.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="394.0" y1="329.0" x2="394.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="394.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">50 %</text>
+<line x1="460.0" y1="131.0" x2="460.0" y2="175.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="460.0" y1="197.0" x2="460.0" y2="241.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="460.0" y1="263.0" x2="460.0" y2="307.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<line x1="460.0" y1="329.0" x2="460.0" y2="373.0" class="s-grid" stroke="#bbbbbb" stroke-width="0.6"/>
+<text x="460.0" y="386.0" font-size="9.5" text-anchor="middle" font-weight="normal" class="f-mut" fill="#595959">60 %</text>
+<text x="262.0" y="400.0" font-size="10" text-anchor="middle" font-weight="normal" class="f-ink2" fill="#333333">share of the 96 incidents</text>
+<text x="10.0" y="126.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">Prevented</tspan><tspan class="f-ink2" fill="#333333">: the attack would not have succeeded</tspan></text>
+<text x="56.0" y="147.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 3</text>
+<g><title>Prevented, round 3: at least one coder 49 of 96 (51.0 %, Wilson 95 % interval 41.2–60.8 %)</title><rect x="345.8" y="134.0" width="54.8" height="18" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="0.8"/><rect x="345.8" y="134.0" width="54.8" height="18" fill="url(#hatch)"/></g>
+<g><title>Prevented, round 3: both coders agree 41 of 96 (42.7 %, Wilson 95 % interval 33.3–52.7 %)</title><path d="M64.0,134.0 L341.8,134.0 Q345.8,134.0 345.8,138.0 L345.8,148.0 Q345.8,152.0 341.8,152.0 L64.0,152.0 Z" class="f-acc" fill="#2a78d6"/></g>
+<line x1="283.8" y1="143.0" x2="411.8" y2="143.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="283.8" y1="137.0" x2="283.8" y2="149.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="411.8" y1="137.0" x2="411.8" y2="149.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<text x="472.0" y="147.0" font-size="10"><tspan class="f-mut" fill="#595959">both </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">41</tspan><tspan class="f-ink" fill="#000000"> (43 %)</tspan><tspan class="f-mut" fill="#595959">  ·  at least one </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">49</tspan><tspan class="f-ink2" fill="#333333"> (51 %)</tspan></text>
+<text x="56.0" y="165.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 1</text>
+<g><title>Prevented, round 1: both coders agree 33 of 96 (34.4 %, Wilson 95 % interval 25.6–44.3 %)</title><path d="M64.0,157.0 L289.0,157.0 Q291.0,157.0 291.0,159.0 L291.0,164.0 Q291.0,166.0 289.0,166.0 L64.0,166.0 Z" class="f-mut" fill="#595959"/></g>
+<text x="472.0" y="165.0" font-size="9.5"><tspan class="f-mut" fill="#595959">round 1: both </tspan><tspan class="f-ink2" fill="#333333" font-weight="bold">33</tspan><tspan class="f-ink2" fill="#333333"> (34 %)</tspan></text>
+<text x="10.0" y="192.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">Contained</tspan><tspan class="f-ink2" fill="#333333">: it would have started but been detected or kept from spreading</tspan></text>
+<text x="56.0" y="213.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 3</text>
+<g><title>Contained, round 3: at least one coder 31 of 96 (32.3 %, Wilson 95 % interval 23.8–42.2 %)</title><rect x="180.8" y="200.0" width="96.4" height="18" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="0.8"/><rect x="180.8" y="200.0" width="96.4" height="18" fill="url(#hatch)"/></g>
+<g><title>Contained, round 3: both coders agree 17 of 96 (17.7 %, Wilson 95 % interval 11.4–26.5 %)</title><path d="M64.0,200.0 L176.8,200.0 Q180.8,200.0 180.8,204.0 L180.8,214.0 Q180.8,218.0 176.8,218.0 L64.0,218.0 Z" class="f-acc" fill="#2a78d6"/></g>
+<line x1="139.2" y1="209.0" x2="238.9" y2="209.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="139.2" y1="203.0" x2="139.2" y2="215.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="238.9" y1="203.0" x2="238.9" y2="215.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<text x="472.0" y="213.0" font-size="10"><tspan class="f-mut" fill="#595959">both </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">17</tspan><tspan class="f-ink" fill="#000000"> (18 %)</tspan><tspan class="f-mut" fill="#595959">  ·  at least one </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">31</tspan><tspan class="f-ink2" fill="#333333"> (32 %)</tspan></text>
+<text x="56.0" y="231.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 1</text>
+<g><title>Contained, round 1: both coders agree 11 of 96 (11.5 %, Wilson 95 % interval 6.5–19.4 %)</title><path d="M64.0,223.0 L137.9,223.0 Q139.9,223.0 139.9,225.0 L139.9,230.0 Q139.9,232.0 137.9,232.0 L64.0,232.0 Z" class="f-mut" fill="#595959"/></g>
+<text x="472.0" y="231.0" font-size="9.5"><tspan class="f-mut" fill="#595959">round 1: both </tspan><tspan class="f-ink2" fill="#333333" font-weight="bold">11</tspan><tspan class="f-ink2" fill="#333333"> (12 %)</tspan></text>
+<text x="10.0" y="258.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">Not bounded</tspan><tspan class="f-ink2" fill="#333333">: the model would not have helped</tspan></text>
+<text x="56.0" y="279.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 3</text>
+<g><title>Not bounded, round 3: at least one coder 25 of 96 (26.0 %, Wilson 95 % interval 18.3–35.6 %)</title><rect x="153.1" y="266.0" width="82.5" height="18" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="0.8"/><rect x="153.1" y="266.0" width="82.5" height="18" fill="url(#hatch)"/></g>
+<g><title>Not bounded, round 3: both coders agree 13 of 96 (13.5 %, Wilson 95 % interval 8.1–21.8 %)</title><path d="M64.0,266.0 L149.1,266.0 Q153.1,266.0 153.1,270.0 L153.1,280.0 Q153.1,284.0 149.1,284.0 L64.0,284.0 Z" class="f-acc" fill="#2a78d6"/></g>
+<line x1="117.5" y1="275.0" x2="207.9" y2="275.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="117.5" y1="269.0" x2="117.5" y2="281.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="207.9" y1="269.0" x2="207.9" y2="281.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<text x="472.0" y="279.0" font-size="10"><tspan class="f-mut" fill="#595959">both </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">13</tspan><tspan class="f-ink" fill="#000000"> (14 %)</tspan><tspan class="f-mut" fill="#595959">  ·  at least one </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">25</tspan><tspan class="f-ink2" fill="#333333"> (26 %)</tspan></text>
+<text x="56.0" y="297.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 1</text>
+<g><title>Not bounded, round 1: both coders agree 13 of 96 (13.5 %, Wilson 95 % interval 8.1–21.8 %)</title><path d="M64.0,289.0 L151.1,289.0 Q153.1,289.0 153.1,291.0 L153.1,296.0 Q153.1,298.0 151.1,298.0 L64.0,298.0 Z" class="f-mut" fill="#595959"/></g>
+<text x="472.0" y="297.0" font-size="9.5"><tspan class="f-mut" fill="#595959">round 1: both </tspan><tspan class="f-ink2" fill="#333333" font-weight="bold">13</tspan><tspan class="f-ink2" fill="#333333"> (14 %)</tspan></text>
+<text x="10.0" y="324.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">Cannot assess</tspan><tspan class="f-ink2" fill="#333333">: the public record is too thin</tspan></text>
+<text x="56.0" y="345.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 3</text>
+<g><title>Cannot assess, round 3: at least one coder 10 of 96 (10.4 %, Wilson 95 % interval 5.8–18.1 %)</title><rect x="104.9" y="332.0" width="27.7" height="18" class="f-acct s-acc" fill="#dce9f8" stroke="#2a78d6" stroke-width="0.8"/><rect x="104.9" y="332.0" width="27.7" height="18" fill="url(#hatch)"/></g>
+<g><title>Cannot assess, round 3: both coders agree 6 of 96 (6.2 %, Wilson 95 % interval 2.9–13.0 %)</title><path d="M64.0,332.0 L100.9,332.0 Q104.9,332.0 104.9,336.0 L104.9,346.0 Q104.9,350.0 100.9,350.0 L64.0,350.0 Z" class="f-acc" fill="#2a78d6"/></g>
+<line x1="83.1" y1="341.0" x2="149.8" y2="341.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="83.1" y1="335.0" x2="83.1" y2="347.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<line x1="149.8" y1="335.0" x2="149.8" y2="347.0" class="s-ink" stroke="#000000" stroke-width="1.4"/>
+<text x="472.0" y="345.0" font-size="10"><tspan class="f-mut" fill="#595959">both </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">6</tspan><tspan class="f-ink" fill="#000000"> (6 %)</tspan><tspan class="f-mut" fill="#595959">  ·  at least one </tspan><tspan class="f-ink" fill="#000000" font-weight="bold">10</tspan><tspan class="f-ink2" fill="#333333"> (10 %)</tspan></text>
+<text x="56.0" y="363.0" font-size="9.5" text-anchor="end" font-weight="normal" class="f-mut" fill="#595959">round 1</text>
+<g><title>Cannot assess, round 1: both coders agree 5 of 96 (5.2 %, Wilson 95 % interval 2.2–11.6 %)</title><path d="M64.0,355.0 L96.3,355.0 Q98.3,355.0 98.3,357.0 L98.3,362.0 Q98.3,364.0 96.3,364.0 L64.0,364.0 Z" class="f-mut" fill="#595959"/></g>
+<text x="472.0" y="363.0" font-size="9.5"><tspan class="f-mut" fill="#595959">round 1: both </tspan><tspan class="f-ink2" fill="#333333" font-weight="bold">5</tspan><tspan class="f-ink2" fill="#333333"> (5 %)</tspan></text>
+<text x="10.0" y="423.0" font-size="10.5"><tspan class="f-ink" fill="#000000" font-weight="bold">Prevented or contained, both coders: </tspan><tspan class="f-ink" fill="#000000">round 3 64 of 96 (67 %); round 1 56 of 96 (58 %)</tspan></text>
+<text x="10.0" y="440.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">Counterfactual: assumes the model is fully and correctly implemented.</text>
+<text x="10.0" y="452.5" font-size="9.5" text-anchor="start" font-weight="normal" class="f-ink2" fill="#333333">Coders are AI agents on one model; the incidents also informed the rules (not a held-out test).</text>
+<text x="10.0" y="467.0" font-size="9.5" text-anchor="start" font-weight="normal" class="f-mut" fill="#595959">Raw agreement, round 3: 80.2 %. Source: S4-agreement-v2.md §2–§3 (round 1) and §8 (round 3).</text>
+</svg>
