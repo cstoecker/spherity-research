@@ -9,6 +9,24 @@
   deck_lines: [Building trust in the, digital economy.]
   topics: [Trusted AI, Digital identity, Product passports, Data spaces]
 
+- publication_url: "/cyber-defence-multi-domain-pressure-amplified-by-ai.html"
+  output: "/assets/preview-cyber-defence-multi-domain-pressure.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "RESEARCH PREPRINT · CYBER RESILIENCE"
+  title_size: 40
+  title_lines:
+    - "Cyber Defence Under"
+    - "Sustained Multi-Domain"
+    - "Pressure Exponentially"
+    - "Amplified by AI"
+  deck_lines:
+    - "Capacity, authority and verified recovery"
+    - "for vulnerability repair and cryptographic"
+    - "migration in critical infrastructure."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  visual: "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg"
+  visual_fit: "contain"
 - publication_url: /cryptographic-resilience-critical-infrastructure.html
   output: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
   style: research-grid-v1

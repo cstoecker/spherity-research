@@ -21,3 +21,6 @@ docs/Spherity-Verifiable-AI-Lab-Analysis-Carousel-v12.pdf binary
 
 # Semantic supply chain harness: SRI digests and SHA256SUMS cover exact bytes.
 research-assets/semantic-supply-chain/** -text
+docs/Stoecker-2026-Cyber-Defence-Under-Sustained-Multi-Domain-Pressure-preprint-v1.0.pdf binary
+docs/assets/cyber-defence-multi-domain-pressure/** -text whitespace=cr-at-eol
+docs/assets/cyber-defence-multi-domain-pressure/*.pdf binary

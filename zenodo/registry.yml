@@ -218,6 +218,18 @@ entries:
       record_id: 24966780
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
 
+  # ---- Cyber defence of critical infrastructure ----------------------------
+  - id: cyber-defence-multi-domain-pressure
+    page: docs/cyber-defence-multi-domain-pressure-amplified-by-ai.md
+    publication_type: preprint
+    status: existing-record
+    reason: "Preprint version 1.0 dated 10 December 2026, published on Zenodo by the author outside this script. The website PDF is a byte-identical copy of the deposited file (MD5 and SHA-256 checked against the live record on 10 December 2026). Concept DOI and record id read from the live Zenodo record on that date."
+    zenodo:
+      doi: 10.5281/zenodo.25067851
+      concept_doi: 10.5281/zenodo.25067850
+      record_id: 25067851
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: open, metadata_review: open }
+
   # ---- Strategy, market and briefing material ------------------------------
   - id: spherity-dpp-strategy-market-positioning
     page: docs/spherity-dpp-dbp-strategy-market-positioning.md
