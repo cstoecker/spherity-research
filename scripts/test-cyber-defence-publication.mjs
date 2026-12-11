@@ -68,4 +68,8 @@ test('cover is the first page of the hosted PDF with rights metadata', async () 
   assert.equal(page.associated_media[0].cover_image, page.cover_image);
   assert.equal(manifest.cover.sha256, digest('sha256', page.cover_image));
   assert.ok(cover.height > cover.width);
+  // The cover is shown on the page, linked to the PDF, at its intrinsic size.
+  const shown = source.match(/<a href="\{\{ page\.pdf_url \| relative_url \}\}"><img src="\{\{ page\.cover_image \| relative_url \}\}" alt="\{\{ page\.cover_image_alt \}\}" width="(\d+)" height="(\d+)"/);
+  assert.ok(shown, 'paper cover figure is missing from the page');
+  assert.deepEqual([Number(shown[1]), Number(shown[2])], [cover.width, cover.height]);
 });

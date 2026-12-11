@@ -497,6 +497,11 @@ This page is the Spherity Research overview of the preprint, **version 1.0, 10 D
 
 The PDF offered here is byte-identical to the file deposited on Zenodo. Its SHA-256 checksum is recorded in the [file manifest]({{ '/assets/cyber-defence-multi-domain-pressure/assets-manifest.json' | relative_url }}). To cite the archived version, use: Stöcker, C. (2026). *Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI: Capacity, Authority and Verified Recovery for Vulnerability Repair and Cryptographic Migration in Critical Infrastructure* (Version 1.0). Zenodo. [https://doi.org/10.5281/zenodo.25067851](https://doi.org/10.5281/zenodo.25067851)
 
+<figure class="paper-figure centered-figure">
+  <a href="{{ page.pdf_url | relative_url }}"><img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_image_alt }}" width="1132" height="1600" loading="lazy" decoding="async"></a>
+  <figcaption><strong>Preprint, version 1.0.</strong> <cite>Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI</cite>, Carsten Stöcker, Spherity GmbH, 10 December 2026. Title page with abstract. Not peer reviewed. CC BY 4.0.</figcaption>
+</figure>
+
 <section class="abstract-box">
 <h2 id="abstract">Abstract</h2>
 <p>Multi-domain pressure arises when parts of critical infrastructure need the same specialists or maintenance window at once: business IT, operational technology, and the protocols and credentials linking partners.</p>
