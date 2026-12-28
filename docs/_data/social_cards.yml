@@ -31,7 +31,7 @@
   output: "/assets/preview-cyber-defence-fault-lines-weekly-briefing.webp"
   style: "research-grid-v1"
   mode: "generated"
-  format_label: "WEEKLY BRIEFING · EDITION 6 · INTERACTIVE MAP"
+  format_label: "WEEKLY BRIEFING · EDITION 7 · INTERACTIVE MAP"
   title_size: 44
   title_lines:
     - "Reading the"
@@ -41,7 +41,7 @@
     - "the answers, and AI for defence."
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   topics: ["Critical infrastructure", "Cyber defence", "AI for Defence"]
-  visual: "/assets/fault-lines/edition-6/deck-cover.jpg"
+  visual: "/assets/fault-lines/edition-7/deck-cover.jpg"
   visual_fit: "contain"
 - publication_url: "/fault-lines/"
   page_type: website
@@ -58,7 +58,7 @@
     - "and how defenders answered."
   byline: "Spherity Research · Spherity GmbH"
   topics: ["Weekly register", "Time journey", "AI for Defence"]
-  visual: "/assets/fault-lines/edition-6/deck-page-4-map.jpg"
+  visual: "/assets/fault-lines/edition-7/deck-page-3-map.jpg"
   visual_fit: "contain"
 - publication_url: /cryptographic-resilience-critical-infrastructure.html
   output: /assets/preview-cryptographic-resilience-critical-infrastructure.webp

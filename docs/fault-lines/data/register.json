@@ -1,8 +1,8 @@
 {
   "map": {
     "title": "Reading the Fault Lines: the weekly map",
-    "last_updated": "2026-12-21",
-    "current_edition": 6,
+    "last_updated": "2026-12-28",
+    "current_edition": 7,
     "projection": {
       "west": -180,
       "east": 180,
@@ -27,6 +27,60 @@
     "data_licence": "https://creativecommons.org/licenses/by/4.0/"
   },
   "editions": [
+    {
+      "number": 7,
+      "date": "2026-12-28",
+      "title": "Ubiquitous offensive AI. Board priority no. 1 for 2027.",
+      "register_window": "7–27 Dec 2026",
+      "register_cases": 113,
+      "pdf": "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-7-2026-12-28.pdf",
+      "cover": "/assets/fault-lines/edition-7/deck-cover.jpg",
+      "pages": 31,
+      "weekly_counts": [
+        {
+          "week": "9 Nov",
+          "total": 4,
+          "ai_stated": 0,
+          "week_start": "2026-11-09"
+        },
+        {
+          "week": "16 Nov",
+          "total": 12,
+          "ai_stated": 1,
+          "week_start": "2026-11-16"
+        },
+        {
+          "week": "23 Nov",
+          "total": 9,
+          "ai_stated": 4,
+          "week_start": "2026-11-23"
+        },
+        {
+          "week": "30 Nov",
+          "total": 30,
+          "ai_stated": 6,
+          "week_start": "2026-11-30"
+        },
+        {
+          "week": "7 Dec",
+          "total": 37,
+          "ai_stated": 5,
+          "week_start": "2026-12-07"
+        },
+        {
+          "week": "14 Dec",
+          "total": 40,
+          "ai_stated": 7,
+          "week_start": "2026-12-14"
+        },
+        {
+          "week": "21 Dec",
+          "total": 26,
+          "ai_stated": 2,
+          "week_start": "2026-12-21"
+        }
+      ]
+    },
     {
       "number": 6,
       "date": "2026-12-21",
@@ -639,8 +693,8 @@
         "Multi-sector",
         "Fire sale"
       ],
-      "next": "One confirmed campaign disrupts two critical sectors.",
-      "basis": "Unchanged in edition 6. Closest: NemesIIS. Microsoft observed the ARTEX framework \"in many of the attacks\"; ENISA calls it \"an outbreak campaign\". Short of level 3: several frameworks and actors, and no authority confirms one campaign that disrupted two critical sectors."
+      "next": "Authorities confirm one AI-run campaign that disrupted two or more critical sectors.",
+      "basis": "Unchanged in edition 7. Reached on 13 Nov (FBI). CERT-EU, 16 Dec: AI is now \"the means to carry it out\". Victims name ARTEX. Closest to level 3: Kansas, 21 Dec: \"a coordinated series\" targeting three areas. One state's order; no federal confirmation."
     },
     {
       "id": "cyber-conflict",
@@ -648,7 +702,6 @@
       "level": 4,
       "level_label": "Open conflict",
       "level_qualifier": "on our scale, not a war",
-      "change_note": "Raised from 3 on 14 December: an EU legal act attributes attacks in France to Iran's IRGC, \"resulting in … at least 15 fires\".",
       "steps": [
         "None",
         "Crime",
@@ -657,7 +710,7 @@
         "Open conflict"
       ],
       "next": "Moves down if no attributed attack with damage or a cut in supply is confirmed for twelve months.",
-      "basis": "Raised from 3 to 4 in edition 6. Council Implementing Regulation (EU) 2026/2748 of 14 Dec: the IRGC unit Shahid Kaveh disrupted refrigeration at 700 supermarkets in France, \"resulting in substantial stock losses, financial damage and at least 15 fires\". An attributed attack did physical damage. Our scale, not a declaration of war; no ally has invoked a collective response."
+      "basis": "Unchanged in edition 7. Reached on 14 Dec: the EU says an Iranian IRGC unit hit refrigeration at 700 French supermarkets, with at least 15 fires. New: eight non-EU countries align with the EU listing (23 Dec, reported). On 24 Dec Macron condemned Iran's \"hostile actions\"; Iran's president rejects the accusations (via Al Jazeera). Our scale, not a war. No collective response by allies found. No supply cut is attributed."
     },
     {
       "id": "crypto",
@@ -672,7 +725,7 @@
         "Q-Day"
       ],
       "next": "A verified demonstration breaks a standard key size.",
-      "basis": "Unchanged in edition 6. BSI: if unvalidated AI-assisted results are confirmed and improved, 256- and 384-bit curves could fall below the 120-bit target; no acute threat. No break verified."
+      "basis": "Unchanged in edition 7. The U.S., the EU and the UK have set dates. India's licensed authorities stop issuing new P-256 signature certificates on 1 Jan 2027; New York adds a date for utilities. NIST's \"more aggressive\" timeline was not published by 27 Dec. Closest to level 3: BN254 \"should now be treated as insecure\" (Ethereum Foundation); a preprint estimates an attack. Not a break, and not P-256."
     },
     {
       "id": "defence-overload",
@@ -687,7 +740,7 @@
         "Overwhelmed"
       ],
       "next": "An authority rations help and says who is served first.",
-      "basis": "Unchanged in edition 6. EU CSIRTs Network Chair, 18 Dec: \"a sustained increase in operational demands\". Swiss BACS, 16 Dec: response providers reach their capacity limits. Help rationed by retainer is reported by commercial parties, not ordered by an authority."
+      "basis": "Unchanged in edition 7. Reached on 11 Dec (Maryland). Stronger now: Lithuania's cyber centre says its \"own hands alone are really no longer enough for everyone\" (LRT, our translation); the Dutch NCSC reports high pressure on incident-response capacity; a sector body, CI-ISAC Australia, reports \"saturation\". Closest to level 3: a Dutch trade body asked for priorities and still waited on 17 Dec. We found no authority that says who is served first."
     }
   ],
   "cases": [
@@ -715,7 +768,7 @@
         "dependency",
         "frontier-ai-in-attack"
       ],
-      "summary": "At least 17 states report attacks on their jobless systems from early December: CT, KS, ME, MD, MI, MS, MO, NJ, OH, PA, SC, SD, TX, UT, VA, WI, WY. AP found sites offline in nine. Kansas confirms AI use (separate entry); no federal agency names an actor, a tool or a way in. The Labor Department says no federal cyber infrastructure was compromised.",
+      "summary": "At least 17 states report attacks on their jobless systems from early December: CT, KS, ME, MD, MI, MS, MO, NJ, OH, PA, SC, SD, TX, UT, VA, WI, WY. AP found sites offline in nine. Kansas confirms AI use (separate entry); no federal agency names an actor, a tool or a way in. The Labor Department says no federal cyber infrastructure was compromised. Update 22 Dec: offline or disrupted in GA, CT, KS, ME, MD, MS and TX (StateScoop); restored in NJ, WI and PA (Baltimore Sun via Spokesman-Review, 25 Dec). Connecticut called off its 22 Dec relaunch (CT Mirror).",
       "sources": [
         {
           "label": "AP via Maryland Coordination and Analysis Center, 10 Dec",
@@ -728,6 +781,18 @@
         {
           "label": "StateScoop, 15 Dec",
           "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
+        },
+        {
+          "label": "StateScoop, 22 Dec",
+          "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/"
+        },
+        {
+          "label": "Baltimore Sun via Spokesman-Review, 25 Dec",
+          "url": "https://www.spokesman.com/stories/2026/dec/25/maryland-unemployment-outage-enters-third-week-wit/"
+        },
+        {
+          "label": "CT Mirror, 22 Dec",
+          "url": "https://ctmirror.org/2026/12/22/reemployct-delay-security-unemployment-ai/"
         }
       ],
       "sector": "government"
@@ -757,7 +822,7 @@
         "dependency",
         "frontier-ai-in-attack"
       ],
-      "summary": "Executive order: a vendor backlog left the State \"unable to deploy the services of its contractors at the scale needed\". National Guard called in. Update 18 Dec: still \"under a state of emergency\"; the BEACON system offline with no date; certification by web form, phone or in person.",
+      "summary": "Executive order: a vendor backlog left the State \"unable to deploy the services of its contractors at the scale needed\". National Guard called in. Update 18 Dec: still \"under a state of emergency\"; the BEACON system offline with no date; certification by web form, phone or in person. Update 25 Dec: BEACON still offline, no date; more than 7,000 people paid through the alternative route (Baltimore Sun via Spokesman-Review).",
       "sources": [
         {
           "label": "Governor of Maryland, press release, 11 Dec",
@@ -770,6 +835,10 @@
         {
           "label": "Maryland Department of Labor, 18 Dec",
           "url": "https://labor.maryland.gov/whatsnews/govmoore-mdlabor-new-options-unemployment-cyber-incident-response.shtml"
+        },
+        {
+          "label": "Baltimore Sun via Spokesman-Review, 25 Dec",
+          "url": "https://www.spokesman.com/stories/2026/dec/25/maryland-unemployment-outage-enters-third-week-wit/"
         }
       ],
       "sector": "government"
@@ -785,7 +854,7 @@
       "lon": 11.5755,
       "date": "2026-12-07",
       "date_label": "7 Dec",
-      "severity": 3,
+      "severity": 2,
       "ai_stated": false,
       "burst": false,
       "evidence": "documented",
@@ -830,7 +899,7 @@
         "cyber",
         "dependency"
       ],
-      "summary": "Network cut. Citizen services, such as IDs and passports, down 10 to 12 Dec, mostly restored on 12 Dec and fully by 14 Dec. Attackers unknown. The deputy minister says no traces of agentic AI tools have been found so far.",
+      "summary": "Network cut. Citizen services, such as IDs and passports, down 10 to 12 Dec, mostly restored on 12 Dec and fully by 14 Dec. Attackers unknown. The deputy minister says no traces of agentic AI tools have been found so far. Update 21 Dec: the government approves up to 70 soldiers to help, for now until the end of March 2027 (ČTK).",
       "sources": [
         {
           "label": "Radio Prague International, 13 Dec",
@@ -839,6 +908,10 @@
         {
           "label": "isvs.cz, technical summary (Czech)",
           "url": "https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-technicky-souhrn/"
+        },
+        {
+          "label": "ČTK, 21 Dec (Czech)",
+          "url": "https://www.ceskenoviny.cz/zpravy/vlada-schvalila-pomoc-az-70-vojaku-po-kybernetickem-utoku-na-vnitro/2916493"
         }
       ],
       "sector": "government"
@@ -1205,8 +1278,8 @@
       "lat": 39.05,
       "lon": -95.69,
       "date": "2026-12-15",
-      "date_label": "15 Dec (found 7 Dec)",
-      "severity": 3,
+      "date_label": "Found 7 Dec; emergency 21 Dec",
+      "severity": 4,
       "ai_stated": true,
       "burst": true,
       "evidence": "documented",
@@ -1218,11 +1291,19 @@
         "cyber",
         "frontier-ai-in-attack"
       ],
-      "summary": "Suspicious activity found 7 Dec; public, then staff access disabled. The investigation \"confirmed that artificial intelligence (AI) was used to gain unauthorized access to the UI system\". No date for the website. It does not say how AI was used or by whom.",
+      "summary": "Suspicious activity found 7 Dec; public, then staff access disabled. The investigation \"confirmed that artificial intelligence (AI) was used to gain unauthorized access to the UI system\"; the notice of 15 Dec does not say how or by whom. Update 21 Dec: the Governor declares a state of disaster emergency (separate entry). A state release says \"an AI agent had accessed and obtained some degree of personal information\" (via Sabetha Herald). No date for full access.",
       "sources": [
         {
           "label": "Kansas Department of Labor, 15 Dec",
           "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4368105"
+        },
+        {
+          "label": "Kansas Executive Order 26-08, 21 Dec",
+          "url": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf"
+        },
+        {
+          "label": "Sabetha Herald, state release, 22 Dec",
+          "url": "https://www.sabethaherald.com/2026/12/22/governor-issues-disaster-declaration-executive-order-in-response-to-cyberattack/"
         }
       ],
       "sector": "government"
@@ -1357,7 +1438,7 @@
       "lat": 41.26,
       "lon": -95.93,
       "date": "2026-12-13",
-      "date_label": "From 13 Dec",
+      "date_label": "From 13 Dec; extortion confirmed 23 Dec",
       "severity": 3,
       "ai_stated": false,
       "burst": false,
@@ -1368,11 +1449,15 @@
         "cyber",
         "dependency"
       ],
-      "summary": "A shared system outage \"confirmed as a cyberattack\": payments, voter registration, WIC and General Assistance down. Police book by hand; 911 working.",
+      "summary": "A shared system outage, caused by a cyberattack, officials say: payments, voter registration, WIC and General Assistance down. Police book by hand; 911 working. Update 23 Dec: the mayor and the county board chairman confirm extortion and data theft; services still limited (The Record).",
       "sources": [
         {
           "label": "WOWT, 15 Dec",
           "url": "https://www.wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/"
+        },
+        {
+          "label": "The Record, 23 Dec",
+          "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
         }
       ],
       "sector": "government"
@@ -1432,11 +1517,23 @@
         "cyber",
         "dependency"
       ],
-      "summary": "Fuel payments and dispensing disrupted. The Płock refinery was cut off from IT and kept producing. All 30 ORLEN Baltics stations in Lithuania closed; the Slovak network closed for a time. Gas trading on the Polish Power Exchange reported halted. Depots restored 18 Dec. Ransomware, says Deputy PM Krzysztof Gawkowski. No attribution.",
+      "summary": "Fuel payments and dispensing disrupted. The Płock refinery was cut off from IT and kept producing. All 30 ORLEN Baltics stations in Lithuania closed; the Slovak network closed for a time. Gas trading on the Polish Power Exchange reported halted. Depots restored 18 Dec. Ransomware, says Deputy PM Krzysztof Gawkowski. No attribution. Update: card payments back 18 Dec; all 30 Lithuanian stations back by 19 Dec (Gridinsoft, citing ORLEN and LRT). 22 Dec: not yet at full capacity; work continues for at least several weeks (UA.News, citing RMF24). A deputy minister cannot confirm that the ORLEN and Tauron attacks are connected (CyberDefence24).",
       "sources": [
         {
           "label": "The Record, 18 Dec",
           "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+        },
+        {
+          "label": "Gridinsoft, 21 Dec",
+          "url": "https://blog.gridinsoft.com/orlen-cyberattack-fuel-depots-card-payments/"
+        },
+        {
+          "label": "UA.News, 22 Dec",
+          "url": "https://ua.news/en/world/orlen-shche-ne-vidnoviv-robotu-na-100-pislia-kiberataki-rmf24"
+        },
+        {
+          "label": "CyberDefence24, 18 Dec (Polish)",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki"
         }
       ],
       "sector": "energy"
@@ -1445,28 +1542,46 @@
       "id": "lithuania-15-organisations",
       "edition": 6,
       "kind": "incident",
-      "title": "15 Lithuanian organisations",
-      "place": "Lithuania, mostly municipalities, plus clinics",
+      "title": "Lithuania: 16 organisations, defence e-mail servers",
+      "place": "Lithuania (16 organisations, 11 of them public)",
       "precision": "country",
       "lat": 54.69,
       "lon": 25.28,
       "date": "2026-12-18",
-      "date_label": "Reported 18 Dec",
+      "date_label": "Reported 18 Dec, updated 22 Dec",
       "severity": 3,
-      "ai_stated": false,
+      "ai_stated": true,
       "burst": true,
       "evidence": "reported",
-      "themes": [],
+      "themes": [
+        "ai-burst"
+      ],
       "pattern": "Cyber",
       "patterns": [
         "cyber",
         "pressure-to-change"
       ],
-      "summary": "Hit through a \"global Microsoft vulnerability\", the National Cyber Security Centre says. E-health signature and timestamp services suspended, then restored. The centre asked ENISA to assist.",
+      "summary": "Hit through a \"global Microsoft vulnerability\", the National Cyber Security Centre says; AI-based tools were used in part of the incidents, says its director (via LRT). E-health signature and timestamp services suspended, then restored. Update 22 Dec: 16 organisations, 11 of them public. E-mail servers of the defence ministry and the armed forces breached; no classified data leaked, says the minister. Data of more than 120,000 patients of the clinic Centro Poliklinika may have leaked, on preliminary figures (via LRT).",
       "sources": [
         {
           "label": "LRT, 18 Dec",
           "url": "https://www.lrt.lt/en/news-in-english/19/3148073/15-lithuanian-organisations-hit-by-cyber-incidents-linked-to-microsoft-vulnerability"
+        },
+        {
+          "label": "LRT, defence ministry and military servers",
+          "url": "https://lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
+        },
+        {
+          "label": "LRT, 18 Dec (Lithuanian)",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/del-microsoft-pazeidziamumo-lietuvoje-fiksuota-15-kibernetinio-saugumo-incidentu"
+        },
+        {
+          "label": "LRT, defence e-mail servers, 22 Dec (Lithuanian)",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius"
+        },
+        {
+          "label": "LRT, Centro Poliklinika, 21 Dec (Lithuanian)",
+          "url": "https://www.lrt.lt/naujienos/sveikata/682/3151325/per-kibernetine-ataka-galejo-nuteketi-per-120-tukst-centro-poliklinikos-pacientu-duomenu"
         }
       ],
       "sector": "government"
@@ -1667,7 +1782,7 @@
       "lat": 52.52,
       "lon": 13.4,
       "date": "2026-12-11",
-      "date_label": "Before 11 Dec; still restricted 19 Dec",
+      "date_label": "Before 11 Dec; still restricted 23 Dec",
       "severity": 2,
       "ai_stated": false,
       "burst": false,
@@ -1678,11 +1793,15 @@
         "cyber",
         "dependency"
       ],
-      "summary": "Services taken offline after an incident; transfers restricted for more than a week and still on 19 Dec.",
+      "summary": "Services taken offline after an incident; transfers restricted for more than a week and still on 19 Dec. On 23 Dec many customers still lacked full access, Handelsblatt reports.",
       "sources": [
         {
           "label": "Kontist statement (German)",
           "url": "https://kontist.com/product/statement-zum-aktuellen-kontist-vorfall/"
+        },
+        {
+          "label": "Handelsblatt, 23 Dec (German)",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html"
         }
       ],
       "sector": "banking"
@@ -1938,8 +2057,8 @@
       "title": "Belgian FPS Finance",
       "place": "Brussels, Belgium",
       "precision": "city",
-      "lat": 50.85,
-      "lon": 4.35,
+      "lat": 50.83,
+      "lon": 4.33,
       "date": "2026-12-18",
       "date_label": "Reported 18 Dec",
       "severity": 1,
@@ -2045,7 +2164,7 @@
         "cyber",
         "dependency"
       ],
-      "summary": "4 Dec: cyber criminals accessed a customer database of about 14 million Australian member and customer records; no card data. 8 Dec: further systems hit; online shopping and Everyday Rewards shut down in Australia and New Zealand, with BIG W and Milkrun. Stores open, but distribution runs partly by hand and shelves have gaps; sales hit about A$180m from 8 to 13 Dec. CEO, 16 Dec: online services \"will not be restored until the new year\". No actor or AI use stated.",
+      "summary": "4 Dec: cyber criminals accessed a customer database of about 14 million Australian member and customer records; no card data. 8 Dec: further systems hit; online shopping and Everyday Rewards shut down in Australia and New Zealand, with BIG W and Milkrun. Stores open, but distribution runs partly by hand and shelves have gaps; sales hit about A$180m from 8 to 13 Dec. CEO, 16 Dec: online services \"will not be restored until the new year\". No actor or AI use stated. Update 21 Dec: online still off until the new year; core systems at several distribution centres are being restored.",
       "sources": [
         {
           "label": "Woolworths Group, ASX, 8 Dec",
@@ -2066,6 +2185,10 @@
         {
           "label": "Woolworths Group, cyber incident page",
           "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html"
+        },
+        {
+          "label": "Woolworths Group, 21 Dec",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html"
         }
       ],
       "sector": "food-retail"
@@ -4812,6 +4935,1419 @@
         {
           "label": "CISA, Emergency Services Sector holiday bulletin 2026",
           "url": "https://content.govdelivery.com/attachments/USDHSCISA/2026/12/08/file_attachments/3886467/ESS%20Holiday%20Bulletin%202026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "orlando-health-artex",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Orlando Health: names \"Artex\"",
+      "place": "Orlando, Florida",
+      "precision": "headquarters",
+      "lat": 28.54,
+      "lon": -81.38,
+      "date": "2026-12-20",
+      "date_label": "20 Dec",
+      "severity": 3,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "The hospital group took select IT systems offline after a cyberattack, a \"purposeful and proactive decision\". It names \"Artex, an AI-enabled hacking tool\". Electronic records and phone lines affected; paper prescriptions; emergency rooms in Florida open. 26 Dec: \"we believe the incident is contained\", not yet restored.",
+      "sources": [
+        {
+          "label": "Orlando Health, updates page",
+          "url": "https://www.orlandohealth.com/updates"
+        }
+      ],
+      "sector": "health"
+    },
+    {
+      "id": "csg-forte-payments",
+      "edition": 7,
+      "kind": "incident",
+      "title": "CSG / CSG Forte: billing and payments",
+      "place": "Englewood, Colorado",
+      "precision": "headquarters",
+      "lat": 39.65,
+      "lon": -104.99,
+      "date": "2026-12-17",
+      "date_label": "From 17 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Dependency",
+      "patterns": [
+        "cyber",
+        "dependency",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "A \"service disruption related to a cybersecurity incident\", says CSG, a billing supplier to utilities and businesses. Its platform CSG Forte, which supports card and bank-transfer (ACH) payments, was degraded from 17 Dec. DC Water could not send bills; its water service is not affected. Some Texas benefit messages disrupted, benefits not. On 27 Dec restoration still varied by customer. A CSG statement of 18 Dec spoke of an \"AI-assisted cyberattack\"; it is no longer shown on CSG's page, ForeThreat reports.",
+      "sources": [
+        {
+          "label": "CSG, service update",
+          "url": "https://www.csgi.com/csg-service-update"
+        },
+        {
+          "label": "PYMNTS, 24 Dec",
+          "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
+        },
+        {
+          "label": "DC Water, 18 Dec",
+          "url": "https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption"
+        },
+        {
+          "label": "Texas Tribune, 23 Dec",
+          "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/"
+        },
+        {
+          "label": "ForeThreat, updated 25 Dec",
+          "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
+        }
+      ],
+      "sector": "payments"
+    },
+    {
+      "id": "ivanti-itsm-cloud",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Ivanti: service-desk cloud suspended",
+      "place": "South Jordan, Utah",
+      "precision": "headquarters",
+      "lat": 40.56,
+      "lon": -111.93,
+      "date": "2026-12-21",
+      "date_label": "17 to 21 Dec",
+      "severity": 3,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Dependency",
+      "patterns": [
+        "dependency",
+        "frontier-ai-in-attack",
+        "authority"
+      ],
+      "summary": "All cloud environments of its IT service-desk product (ITSM) suspended on 21 Dec after \"an automated attack originating from AI tooling, including at least ARTEX\". Credentials that customers stored there \"should be considered compromised\". Hundreds of customers report attempted use. No restoration date on 26 Dec. No government is named as being behind it.",
+      "sources": [
+        {
+          "label": "Ivanti, security incident page",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      ],
+      "sector": "digital-infrastructure"
+    },
+    {
+      "id": "wyoming-web-servers",
+      "edition": 7,
+      "kind": "incident",
+      "title": "State of Wyoming: web servers",
+      "place": "Cheyenne, Wyoming",
+      "precision": "city",
+      "lat": 41.14,
+      "lon": -104.82,
+      "date": "2026-12-20",
+      "date_label": "20 Dec",
+      "severity": 2,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "Unauthorised activity on a group of state web servers, taken offline; the Governor's site and Secretary of State services down. \"No indication that personal information was taken\". Preliminary forensic findings indicate that the attackers used AI to probe state systems, a state spokesperson says (StateScoop). Officials have identified no connection to the attacks on jobless systems.",
+      "sources": [
+        {
+          "label": "Governor of Wyoming",
+          "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+        },
+        {
+          "label": "StateScoop, 22 Dec",
+          "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "erie-county-ai-bot",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Erie County: \"an AI bot\", says the county",
+      "place": "Buffalo, New York",
+      "precision": "city",
+      "lat": 42.89,
+      "lon": -78.88,
+      "date": "2026-12-19",
+      "date_label": "19 to 21 Dec",
+      "severity": 2,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "Entry through the internet phone system; about 20 servers reached; not ransomed; network back on 21 Dec. County Executive Poloncarz: \"it appears that it was an AI bot that actually performed the attack\". New York State's security director says it is unclear which AI model led the attack and speaks of the Artex framework (Spectrum News).",
+      "sources": [
+        {
+          "label": "BTPM, 21 Dec",
+          "url": "https://www.btpm.org/local/2026-12-21/poloncarz-erie-county-subjected-to-cyberattack-over-weekend-significant-damage-avoided"
+        },
+        {
+          "label": "Spectrum News, 21 Dec",
+          "url": "https://spectrumlocalnews.com/nys/buffalo/technology/2026/12/21/it-staff--cybersecurity-specialists-stop-cyberattack-on-erie-county-network"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "caixa-geral-digital",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Caixa Geral de Depósitos: app and home banking off",
+      "place": "Lisbon, Portugal",
+      "precision": "headquarters",
+      "lat": 38.72,
+      "lon": -9.14,
+      "date": "2026-12-20",
+      "date_label": "20 to 24 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "After an attack the bank suspended website, app and home banking \"por precaução\" (as a precaution). Site back 21 Dec, app and home banking 24 Dec. Cards and cash machines kept working. No impact on customers' or the bank's assets, says the CEO.",
+      "sources": [
+        {
+          "label": "RTP (Portuguese)",
+          "url": "https://www.rtp.pt/noticias/economia/servicos-digitais-da-cgd-ja-se-encontram-disponiveis_n1787612"
+        },
+        {
+          "label": "Diário de Notícias, 21 Dec (Portuguese)",
+          "url": "https://www.dn.pt/empresas/caixa-geral-de-depsitos-alvo-de-ciberataque-que-deixa-app-site-e-homebanking-em-baixo"
+        },
+        {
+          "label": "Notícias ao Minuto, 22 Dec (Portuguese)",
+          "url": "https://www.noticiasaominuto.com/tech/3103547/ciberataque-a-cgd-o-que-se-passou-e-o-que-falta-resolver"
+        },
+        {
+          "label": "Notícias ao Minuto, CEO statement, 24 Dec (Portuguese)",
+          "url": "https://www.noticiasaominuto.com/tech/3104813/ceo-da-cgd-garante-que-ciberataque-nao-teve-impacto-nas-contas-dos-clientes-ou-do-banco"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "luxembourg-land-registry",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Luxembourg: land registry and positioning service",
+      "place": "Luxembourg",
+      "precision": "city",
+      "lat": 49.61,
+      "lon": 6.13,
+      "date": "2026-12-20",
+      "date_label": "Night of 20 to 21 Dec; still down 23 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "A malicious act compromised servers of the land registry and mapping agency ACT, the government says. All its services and the national geoportal suspended. Still down on 23 Dec: cadastral extracts, surveys and the satellite positioning correction service.",
+      "sources": [
+        {
+          "label": "Government of Luxembourg, 23 Dec (French)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/23-cerc-act.html"
+        },
+        {
+          "label": "Government of Luxembourg, 21 Dec (French)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "basware-invoice-platform",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Basware invoice platform",
+      "place": "Espoo, Finland (customers in Finland and the Netherlands)",
+      "precision": "headquarters",
+      "lat": 60.21,
+      "lon": 24.66,
+      "date": "2026-12-21",
+      "date_label": "Customer notices, 21 to 24 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": true,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Dependency",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "Basware reported a data breach in its systems, says Finland's state forestry body Metsähallitus, which was told on 21 Dec and could not process or pay supplier invoices as normal. The Dutch university TU Delft speaks of a cyber incident: payments may be delayed, and it cannot rule out that data is involved. We did not find Basware's own statement.",
+      "sources": [
+        {
+          "label": "TU Delft notice",
+          "url": "https://www.tudelft.nl/en/2026/tu-delft/basware-cyber-incident-potential-consequences-for-suppliers"
+        },
+        {
+          "label": "Metsähallitus notice (Finnish)",
+          "url": "https://www.metsa.fi/tiedotteet/metsahallituksen-kayttamassa-ostolasku-ja-tilausjarjestelmassa-havaittu-tietomurto/"
+        }
+      ],
+      "sector": "digital-infrastructure"
+    },
+    {
+      "id": "bpost-data-labels",
+      "edition": 7,
+      "kind": "incident",
+      "title": "bpost: data taken, shipping labels disrupted",
+      "place": "Brussels, Belgium",
+      "precision": "headquarters",
+      "lat": 50.85,
+      "lon": 4.36,
+      "date": "2026-12-18",
+      "date_label": "18 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "ID-card data of 292,000 citizens (Sign4Me) and about 100,000 business contacts taken. The attack also hit the webshop and the tool for creating shipping labels, ahead of the holiday parcel peak (Brussels Signal). Route not stated.",
+      "sources": [
+        {
+          "label": "bpost press release (Dutch)",
+          "url": "https://press.bnode.com/cyberaanval-bpost-bevestigt-dat-persoonsgegevens-onrechtmatig-zijn-ontvreemd"
+        },
+        {
+          "label": "Brussels Signal, 21 Dec",
+          "url": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/"
+        }
+      ],
+      "sector": "transport"
+    },
+    {
+      "id": "paycenter-cards",
+      "edition": 7,
+      "kind": "incident",
+      "title": "PayCenter: cards and accounts",
+      "place": "Freising, Germany",
+      "precision": "headquarters",
+      "lat": 48.4,
+      "lon": 11.75,
+      "date": "2026-12-22",
+      "date_label": "22 to 23 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "Cyberattack on large parts of the IT of its card processor. Cards back after almost 21 hours on 23 Dec; online account and apps still down that evening. About half a million people affected. Bavaria's interior ministry speaks of an industry-wide attack with the help of AI (via dpa); the company does not say so.",
+      "sources": [
+        {
+          "label": "IT Finanzmagazin (German)",
+          "url": "https://www.it-finanzmagazin.de/paycenter-ausfall-online-konto-gesperrt-256375/"
+        }
+      ],
+      "sector": "payments"
+    },
+    {
+      "id": "spain-dgt-traffic",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Spain: traffic authority DGT",
+      "place": "Madrid, Spain",
+      "precision": "city",
+      "lat": 40.44,
+      "lon": -3.69,
+      "date": "2026-12-21",
+      "date_label": "21 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Online services restricted after a cyberattack; the authority expects \"temporary disruptions over the coming days\" and takes \"exceptional measures\". No cause given.",
+      "sources": [
+        {
+          "label": "Al Jazeera, 21 Dec",
+          "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted"
+        }
+      ],
+      "sector": "transport"
+    },
+    {
+      "id": "french-interior-hesperis",
+      "edition": 7,
+      "kind": "incident",
+      "title": "French Interior Ministry: HESPERIS, fines payment site",
+      "place": "Paris, France",
+      "precision": "city",
+      "lat": 48.87,
+      "lon": 2.32,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The phone-management system HESPERIS was suspended after the cyber agency ANSSI warned of suspicious connections, which concerned fewer than 20 of 15,000 accounts. Online payment of fines suspended. Nothing at this stage attributes the Christmas attacks to AI agents, Le Monde Informatique writes.",
+      "sources": [
+        {
+          "label": "Le Monde Informatique (French)",
+          "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "suez-water-portals",
+      "edition": 7,
+      "kind": "incident",
+      "title": "SUEZ: water customer portals",
+      "place": "Paris, France",
+      "precision": "headquarters",
+      "lat": 48.89,
+      "lon": 2.24,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The national customer portal was hit; at least 24 local customer portals suspended. No disruption of drinking water confirmed.",
+      "sources": [
+        {
+          "label": "Le Monde Informatique (French)",
+          "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+        }
+      ],
+      "sector": "drinking-water"
+    },
+    {
+      "id": "a2a-customer-systems",
+      "edition": 7,
+      "kind": "incident",
+      "title": "A2A: customer systems",
+      "place": "Brescia, Italy",
+      "precision": "headquarters",
+      "lat": 45.54,
+      "lon": 10.22,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Website, customer area and app of the energy company down after an attempted attack, the company says (via local press). No data theft confirmed.",
+      "sources": [
+        {
+          "label": "QuiBrescia, 25 Dec (Italian)",
+          "url": "https://www.quibrescia.it/cronaca/2026/12/25/attacco-hacker-ad-a2a-inaccessibili-sito-area-clienti-e-app-mya2a/857297/"
+        }
+      ],
+      "sector": "energy"
+    },
+    {
+      "id": "argenta-website",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Argenta: website",
+      "place": "Antwerp, Belgium",
+      "precision": "headquarters",
+      "lat": 51.22,
+      "lon": 4.4,
+      "date": "2026-12-18",
+      "date_label": "18 to 21 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The bank's public website was offline after an attack and back on 21 Dec; about 3,000 contact forms accessed. Online banking unaffected.",
+      "sources": [
+        {
+          "label": "La Libre, 21 Dec (French)",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/le-site-internet-dargenta-a-nouveau-accessible-MWFK67VVTNHUFLWSPDZ4GLVP44/"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "nexi-card-data",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Nexi: card data taken",
+      "place": "Milan, Italy",
+      "precision": "headquarters",
+      "lat": 45.46,
+      "lon": 9.19,
+      "date": "2026-12-10",
+      "date_label": "10 Dec; disclosed by 21 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Unauthorised access to one of the payment firm's systems. Theft of payment transaction data \"with a high degree of certainty\", including card details and in limited cases the CVV. About 42,000 transactions, Nexi says (Reuters).",
+      "sources": [
+        {
+          "label": "Nexi notice (Italian)",
+          "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+        },
+        {
+          "label": "Reuters via Euronext, 25 Dec",
+          "url": "https://live.euronext.com/en/financial-news/italys-nexi-says-card-data-relating-42000-transactions-affected-hack"
+        }
+      ],
+      "sector": "payments"
+    },
+    {
+      "id": "pse-website",
+      "edition": 7,
+      "kind": "incident",
+      "title": "PSE: grid operator's website",
+      "place": "Konstancin-Jeziorna, Poland",
+      "precision": "headquarters",
+      "lat": 52.09,
+      "lon": 21.12,
+      "date": "2026-12-21",
+      "date_label": "21 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The corporate website of the Polish transmission grid operator was offline after a cyberattack; PSE was working to restore it. The power system runs stably, PSE says; no grid system breached.",
+      "sources": [
+        {
+          "label": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/europe/polish-power-grid-operator-hit-by-cyberattack/4167034"
+        }
+      ],
+      "sector": "energy"
+    },
+    {
+      "id": "norway-sveve-sms",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Norway: health authority via SMS supplier Sveve",
+      "place": "Hamar, Norway",
+      "precision": "headquarters",
+      "lat": 60.79,
+      "lon": 11.07,
+      "date": "2026-12-19",
+      "date_label": "19 to 20 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Dependency",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "Attack at the SMS supplier of the South-Eastern Norway health authority: phone numbers and message contents to e-treatment patients may be exposed. The treatment platform shows no sign of attack.",
+      "sources": [
+        {
+          "label": "Helse Sør-Øst (Norwegian)",
+          "url": "https://www.helse-sorost.no/nyheter/datainnbrudd-hos-leverandor-av-sms-tjenester/"
+        }
+      ],
+      "sector": "health"
+    },
+    {
+      "id": "kelag-customer-data",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Kelag: customer data",
+      "place": "Klagenfurt, Austria",
+      "precision": "headquarters",
+      "lat": 46.62,
+      "lon": 14.31,
+      "date": "2026-12-20",
+      "date_label": "20 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "A cyberattack affected up to 240,000 customer records of the energy company, with bank data of 121 customers, the company says (via Kurier). Supply unaffected.",
+      "sources": [
+        {
+          "label": "Kurier (German)",
+          "url": "https://kurier.at/wirtschaft/kelag-cyberangriff-kundendaten-betroffen/403215309"
+        }
+      ],
+      "sector": "energy"
+    },
+    {
+      "id": "camden-online-accounts",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Camden Council: online accounts",
+      "place": "London, United Kingdom",
+      "precision": "city",
+      "lat": 51.54,
+      "lon": -0.14,
+      "date": "2026-12-25",
+      "date_label": "25 Dec, updated 27 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "A security incident affecting online accounts. The first notice said no financial information; the update of 27 Dec says \"in a limited number of cases, more sensitive data may have been accessed, including financial information\".",
+      "sources": [
+        {
+          "label": "Camden Council",
+          "url": "https://news.camden.gov.uk/security-incident-affecting-camden-online-accounts/"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "fimlab-ai-assisted",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Fimlab: AI-assisted, says the company",
+      "place": "Tampere, Finland",
+      "precision": "headquarters",
+      "lat": 61.5,
+      "lon": 23.76,
+      "date": "2026-12-22",
+      "date_label": "22 Dec",
+      "severity": 1,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "Break-in at the laboratory's form service: about 500 order forms. The company says the mechanism was identified as AI-assisted. Test results not concerned.",
+      "sources": [
+        {
+          "label": "Fimlab notice (Finnish)",
+          "url": "https://fimlab.fi/ajankohtaista/fimlabin-lomakepalveluun-on-kohdistunut-tietomurto-ei-koske-tutkimustuloksia/"
+        }
+      ],
+      "sector": "health"
+    },
+    {
+      "id": "salling-group-employees",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Salling Group: employee data",
+      "place": "Aarhus, Denmark (also Germany, Poland)",
+      "precision": "headquarters",
+      "lat": 56.16,
+      "lon": 10.2,
+      "date": "2026-12-23",
+      "date_label": "23 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Outsiders had access to personal data of a number of current and former employees; stores operate as normal. The release gives no number. It also reports a separate leak of customer data at a supplier.",
+      "sources": [
+        {
+          "label": "Salling Group via Ritzau (Danish)",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15368184/salling-group-udsat-for-hackerangreb?lang=da"
+        }
+      ],
+      "sector": "retail"
+    },
+    {
+      "id": "vodafone-uk-customers",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Vodafone UK: customer data",
+      "place": "Newbury, United Kingdom",
+      "precision": "headquarters",
+      "lat": 51.4,
+      "lon": -1.32,
+      "date": "2026-12-22",
+      "date_label": "Found 22 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "An \"unauthorised third party\" accessed data of fewer than 25,000 customers, for some of them bank account number, sort code and partial card details. Customers told on 27 Dec. Communication services not affected. Way in not stated.",
+      "sources": [
+        {
+          "label": "ISPreview",
+          "url": "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html"
+        }
+      ],
+      "sector": "digital-infrastructure"
+    },
+    {
+      "id": "bangladesh-banks",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Bangladesh: at least 34 banks cut online services",
+      "place": "Dhaka, Bangladesh",
+      "precision": "city",
+      "lat": 23.81,
+      "lon": 90.41,
+      "date": "2026-12-20",
+      "date_label": "From 20 Dec",
+      "severity": 3,
+      "ai_stated": true,
+      "burst": true,
+      "evidence": "reported",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack",
+        "authority"
+      ],
+      "summary": "The central bank reports 14 institutions under attack; its on-site checks found servers down at 13 of them. At least 34 banks suspended or restricted online services, some as a precaution. Preliminary losses at Krishi Bank: about Tk 27 crore (270 million taka). The central bank's initial assessment, as reported: coordinated and AI-powered. Citizens Bank denies an attack.",
+      "sources": [
+        {
+          "label": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506"
+        },
+        {
+          "label": "Asia News Network, 24 Dec",
+          "url": "https://asianews.network/13-of-14-cyberattack-hit-institutions-had-servers-down-says-bangladesh-bank/"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "cambodia-banks",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Cambodia: customers' money moved at several banks",
+      "place": "Cambodia (several banks)",
+      "precision": "country",
+      "lat": 11.56,
+      "lon": 104.92,
+      "date": "2026-12-23",
+      "date_label": "23 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Attackers took control of several banks' IT systems and moved customers' money, says the central bank governor. From 25 Dec cross-bank QR transfers were capped at 2 million riel (US$500) per transaction for about two weeks. Banks and amounts not named.",
+      "sources": [
+        {
+          "label": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/business/banking-finance/40075049"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "japan-mynaportal-applications",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Japan: e-applications through Mynaportal stopped",
+      "place": "Tokyo, Japan",
+      "precision": "city",
+      "lat": 35.68,
+      "lon": 139.77,
+      "date": "2026-12-19",
+      "date_label": "From 19 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Unauthorised access to the government's e-application system and its company set-up service. Data of about 300,000 people may have leaked. Online applications stopped since 19 Dec; restoration aimed for early January. The citizens' portal Mynaportal itself is not fully offline.",
+      "sources": [
+        {
+          "label": "Digital Agency, 25 Dec (Japanese)",
+          "url": "https://www.digital.go.jp/press/20261225_01"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "korea-customs-ai",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Korea Customs Service: hacking used AI, the agency judges",
+      "place": "Daejeon, South Korea",
+      "precision": "headquarters",
+      "lat": 36.35,
+      "lon": 127.38,
+      "date": "2026-12-22",
+      "date_label": "22 Dec",
+      "severity": 1,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "Names, birth dates and part of the passport numbers of about 860,000 travellers accessed through the declaration site. The agency says it judged the abnormal access to be hacking that used AI (etoday, our translation); it has not explained why (Al Jazeera).",
+      "sources": [
+        {
+          "label": "Al Jazeera, 25 Dec",
+          "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+        },
+        {
+          "label": "etoday, 25 Dec (Korean)",
+          "url": "https://www.etoday.co.kr/news/view/2665363"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "bank-of-india-transfers",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Bank of India: transfers suspended",
+      "place": "Mumbai, India",
+      "precision": "headquarters",
+      "lat": 19.08,
+      "lon": 72.88,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The bank suspended fund transfers and the adding of new payees after \"an attempt of cyber incident was detected in the transaction flow\" of its application; login details of a few customers are suspected to be compromised, its filing says. QR payments were suspended too and the app was view-only (PSU Watch).",
+      "sources": [
+        {
+          "label": "Bank of India, stock-exchange filing, 24 Dec",
+          "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf"
+        },
+        {
+          "label": "PSU Watch",
+          "url": "https://psuwatch.com/newsupdates/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "queensland-health-supplier",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Queensland Health: supplier platform MAPLE",
+      "place": "Brisbane, Queensland",
+      "precision": "headquarters",
+      "lat": -27.47,
+      "lon": 153.03,
+      "date": "2026-12-07",
+      "date_label": "7 to 10 Dec; notices from 22 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Dependency",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "A cyber-attack on a supplier's platform affected names, birth dates, addresses and licence details of 28,965 people and 6,841 businesses. \"No evidence that the cyber-attack breached the Queensland Health network\", the department says.",
+      "sources": [
+        {
+          "label": "Intelligent CIO, 22 Dec",
+          "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"
+        }
+      ],
+      "sector": "health"
+    },
+    {
+      "id": "kfc-japan-analytics",
+      "edition": 7,
+      "kind": "incident",
+      "title": "KFC Japan: outside analytics service",
+      "place": "Yokohama, Japan",
+      "precision": "headquarters",
+      "lat": 35.44,
+      "lon": 139.64,
+      "date": "2026-12-18",
+      "date_label": "18 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Dependency",
+      "patterns": [
+        "cyber",
+        "dependency"
+      ],
+      "summary": "Unauthorised access to a third-party cloud analytics service. Up to about 17.45 million app members is the ceiling of the investigation, not a confirmed leak.",
+      "sources": [
+        {
+          "label": "Impress Watch (Japanese)",
+          "url": "https://www.watch.impress.co.jp/docs/news/2167497.html"
+        }
+      ],
+      "sector": "retail"
+    },
+    {
+      "id": "rogers-internal-system",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Rogers: internal system",
+      "place": "Toronto, Canada",
+      "precision": "headquarters",
+      "lat": 43.65,
+      "lon": -79.38,
+      "date": "2026-12-20",
+      "date_label": "20 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "A third party reached an internal system used by staff who serve three provinces; contact data and account numbers possibly accessed. Services not reported affected.",
+      "sources": [
+        {
+          "label": "Global News",
+          "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+        }
+      ],
+      "sector": "digital-infrastructure"
+    },
+    {
+      "id": "japan-post-bank-remittance",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Japan Post Bank: remittance website",
+      "place": "Tokyo, Japan",
+      "precision": "headquarters",
+      "lat": 35.67,
+      "lon": 139.73,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Unauthorised access to the international remittance website; part of customers' personal data leaked. The site was stopped to limit damage, with no restart date. No fraudulent transfers found so far; the notice gives no number.",
+      "sources": [
+        {
+          "label": "Japan Post Bank (Japanese)",
+          "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "maybank-singapore-web",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Maybank Singapore: web banking",
+      "place": "Singapore",
+      "precision": "city",
+      "lat": 1.3,
+      "lon": 103.85,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "Unauthorised activity on about 1,160 customers' accounts, 138 of them with transfers totalling S$227,000, to be reimbursed. Web banking suspended; app, cards and cash machines working. The regulator MAS is \"following up closely\".",
+      "sources": [
+        {
+          "label": "Stomp",
+          "url": "https://www.stomp.sg/trending-now/mas-closely-following-maybank-singapore-cyberattack-unauthorised-fund-transfers-227k"
+        }
+      ],
+      "sector": "banking"
+    },
+    {
+      "id": "yonsei-university",
+      "edition": 7,
+      "kind": "incident",
+      "title": "Yonsei University",
+      "place": "Seoul, South Korea",
+      "precision": "headquarters",
+      "lat": 37.57,
+      "lon": 126.94,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "An outsider had access to the main website and portal for about two hours. Resident registration numbers, bank account numbers and military service data leaked. Police asked to investigate.",
+      "sources": [
+        {
+          "label": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911175"
+        }
+      ],
+      "sector": "education"
+    },
+    {
+      "id": "kansas-eo-26-08",
+      "edition": 7,
+      "kind": "response",
+      "title": "Kansas: disaster emergency, Executive Order 26-08",
+      "place": "Topeka, Kansas",
+      "precision": "city",
+      "lat": 39.05,
+      "lon": -95.69,
+      "date": "2026-12-21",
+      "date_label": "21 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "The Governor declares a state of disaster emergency and speaks of \"a coordinated series of increasingly sophisticated cybersecurity attacks powered by artificial intelligence\" targeting critical infrastructure, public-benefits systems and financial services. The order gives no evidence and names no actor; no federal agency has confirmed \"coordinated\".",
+      "sources": [
+        {
+          "label": "Kansas Executive Order 26-08, 21 Dec",
+          "url": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lithuania-eu-reserve",
+      "edition": 7,
+      "kind": "response",
+      "title": "Lithuania calls in the EU Cybersecurity Reserve",
+      "place": "Vilnius, Lithuania",
+      "precision": "city",
+      "lat": 54.69,
+      "lon": 25.28,
+      "date": "2026-12-18",
+      "date_label": "18 Dec",
+      "evidence": "reported",
+      "themes": [
+        "defence-overload"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber"
+      ],
+      "summary": "The reserve was brought in to help some organisations, says the head of the National Cyber Security Centre, because \"our own hands alone are really no longer enough for everyone\" (our translation). No page of ENISA or the centre confirms it.",
+      "sources": [
+        {
+          "label": "LRT, 18 Dec (Lithuanian)",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/del-microsoft-pazeidziamumo-lietuvoje-fiksuota-15-kibernetinio-saugumo-incidentu"
+        }
+      ]
+    },
+    {
+      "id": "australia-offline-by-choice",
+      "edition": 7,
+      "kind": "response",
+      "title": "Australia: \"controlled interruption over uncontrolled disruption\"",
+      "place": "Canberra, Australia",
+      "precision": "city",
+      "lat": -35.28,
+      "lon": 149.13,
+      "date": "2026-12-22",
+      "date_label": "22 Dec to 4 Jan",
+      "evidence": "documented",
+      "themes": [
+        "containment"
+      ],
+      "pattern": "Cyber",
+      "patterns": [
+        "cyber",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "The head of the Australian Signals Directorate backs organisations that choose \"controlled interruption over uncontrolled disruption\". National Cabinet speaks of an \"unprecedented wave\" of incidents. The Directorate received \"1,089 reports from 1 July to 21 December 2026, compared with 639 over the same period last year\". The regulator ASIC takes registers and portals offline from 23 Dec to 4 Jan \"to reduce its attack surface\": a precaution, not an attack.",
+      "sources": [
+        {
+          "label": "National Cabinet, 22 Dec",
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+        },
+        {
+          "label": "Press conference with the ASD Director-General, 22 Dec",
+          "url": "https://www.pm.gov.au/media/press-conference-sydney-42"
+        },
+        {
+          "label": "ASIC statement",
+          "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+        }
+      ]
+    },
+    {
+      "id": "ecb-tuominen-interview",
+      "edition": 7,
+      "kind": "response",
+      "title": "ECB's Anneli Tuominen: incidents reported by banks doubled",
+      "place": "Frankfurt, Germany",
+      "precision": "headquarters",
+      "lat": 50.1109,
+      "lon": 8.6821,
+      "date": "2026-12-21",
+      "date_label": "21 Dec",
+      "evidence": "documented",
+      "themes": [
+        "containment"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "dependency",
+        "frontier-ai-in-attack"
+      ],
+      "summary": "The Supervisory Board member says incidents reported by banks rose \"from 45 to 90\"; about 40% of operational incidents link to third-party providers. She advises \"a limited amount of cash at home for an emergency\" and says of service gaps: \"Customers have to get used to this.\" Her view, not a decision of the ECB's Governing Council.",
+      "sources": [
+        {
+          "label": "ECB Banking Supervision, interview, 21 Dec",
+          "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+        }
+      ]
+    },
+    {
+      "id": "india-cca-p256",
+      "edition": 7,
+      "kind": "response",
+      "title": "India: no new P-256 or RSA-2048 certificates from 1 January",
+      "place": "New Delhi, India",
+      "precision": "city",
+      "lat": 28.61,
+      "lon": 77.21,
+      "date": "2026-12-08",
+      "date_label": "8 Dec (from 1 Jan 2027)",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC and AI cryptanalysis",
+      "patterns": [
+        "pqc-migration"
+      ],
+      "summary": "The Controller of Certifying Authorities orders: \"All CAs shall discontinue the issuance of fresh Digital Signature Certificates using: RSA 2048-bit keys; and ECC P-256 keys\", with effect from 1 January 2027. It covers end-user keys, new certificates only, and India's licensed authorities only.",
+      "sources": [
+        {
+          "label": "Controller of Certifying Authorities, order of 8 Dec",
+          "url": "https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cert-eu-ai-driven-attacks",
+      "edition": 7,
+      "kind": "response",
+      "title": "CERT-EU: \"AI-driven attacks are here\"",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2026-12-16",
+      "date_label": "16 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst",
+        "containment"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "frontier-ai-in-attack",
+        "time"
+      ],
+      "summary": "Attackers use AI \"not as an assistant during a hacking operation, but as the means to carry it out\". \"The techniques are not new. The speed and scale are.\" AI-driven attacks \"are not the signature of a single threat actor\". Advice: \"Turn off what you do not need.\"",
+      "sources": [
+        {
+          "label": "CERT-EU, 16 Dec",
+          "url": "https://www.cert.europa.eu/blog/close-the-doors-before-the-break"
+        }
+      ]
+    },
+    {
+      "id": "france-c4-ai-note",
+      "edition": 7,
+      "kind": "response",
+      "title": "France's C4: flaw tried within 14 hours of its patch",
+      "place": "Paris, France",
+      "precision": "headquarters",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "date": "2026-12-21",
+      "date_label": "21 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst",
+        "containment"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "frontier-ai-in-attack",
+        "time"
+      ],
+      "summary": "The note by ANSSI and four partner services links several incidents in different sectors to AI tools: Artex, Cairn, PentAGI, Cyberstrike. NemesIIS: patch on 8 Dec at 19:00, attempts from 08:30 on 9 Dec. The note's advice: be able to isolate any system from the internet without delay.",
+      "sources": [
+        {
+          "label": "CERT-FR, CERTFR-2026-CTI-011 (French)",
+          "url": "https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-behind-the-prompts",
+      "edition": 7,
+      "kind": "response",
+      "title": "Microsoft: five days of AI attack for about $30",
+      "place": "Redmond, Washington",
+      "precision": "headquarters",
+      "lat": 47.64,
+      "lon": -122.13,
+      "date": "2026-12-23",
+      "date_label": "23 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "frontier-ai-in-attack",
+        "authority"
+      ],
+      "summary": "A vendor report on agentic attack tools; in one case, \"more than 17,000 model calls\" in just under five days, \"for an estimated inference cost of about $30\", against 25 hostnames of financial institutions. Model cost only, Microsoft's own estimate; it does not say that any of the 25 was breached. In a separate case it describes data theft from a financial institution.",
+      "sources": [
+        {
+          "label": "Microsoft, \"Behind the prompts\", 23 Dec (vendor report)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+        }
+      ]
+    },
+    {
+      "id": "swiss-bacs-holidays",
+      "edition": 7,
+      "kind": "response",
+      "title": "Switzerland: reports at a record 149 in December",
+      "place": "Bern, Switzerland",
+      "precision": "city",
+      "lat": 46.948,
+      "lon": 7.4474,
+      "date": "2026-12-24",
+      "date_label": "24 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst",
+        "containment"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "frontier-ai-in-attack",
+        "time"
+      ],
+      "summary": "Reports under the critical-infrastructure reporting duty are at their highest level so far, 149 in December. The attacks are carried out mostly with AI agents, says the Federal Office for Cyber Security, and it expects no calming over the holidays. Its advice: switch off or disconnect what is not needed; patch within 24 hours.",
+      "sources": [
+        {
+          "label": "BACS, 24 Dec (German)",
+          "url": "https://www.bacs.admin.ch/de/26-bedrohung-festtage-de"
+        }
+      ]
+    },
+    {
+      "id": "eight-countries-align-eu-listing",
+      "edition": 7,
+      "kind": "response",
+      "title": "Eight non-EU countries align with the EU's Iran listing",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2026-12-23",
+      "date_label": "23 Dec",
+      "evidence": "reported",
+      "themes": [
+        "cyber-conflict"
+      ],
+      "pattern": "Cyber conflict",
+      "patterns": [
+        "cyber-conflict"
+      ],
+      "summary": "Albania, Bosnia and Herzegovina, Iceland, Moldova, Montenegro, North Macedonia, Norway and Ukraine align with the Council decision of 14 Dec, which lists three Iranian individuals and Shahid Kaveh, a cyber unit of Iran's Revolutionary Guard Corps. An alignment on sanctions, not a collective defence response.",
+      "sources": [
+        {
+          "label": "Brussels Times, 23 Dec",
+          "url": "https://www.brusselstimes.com/2463175/eight-nations-align-with-eu-cyber-attack-sanctions-expand-global-reach-of-measures"
+        },
+        {
+          "label": "Diplo, 25 Dec",
+          "url": "https://www.diplomacy.edu/updates/eight-countries-align-eu-cyber-sanctions/"
+        }
+      ]
+    },
+    {
+      "id": "fbi-countershift-01",
+      "edition": 7,
+      "kind": "response",
+      "title": "FBI, citing CISA: AI tools make attackers faster, not new",
+      "place": "Washington, D.C.",
+      "precision": "headquarters",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "date": "2026-12-15",
+      "date_label": "15 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "patterns": [
+        "frontier-ai-in-attack",
+        "time"
+      ],
+      "summary": "An FBI notice cites CISA, which \"has responded to numerous incidents involving these tools\": \"the tools do not change the techniques attackers use or the weaknesses they target. They let attackers work faster and against more organizations at once.\"",
+      "sources": [
+        {
+          "label": "FBI, Countershift 01, 15 Dec",
+          "url": "https://www.ic3.gov/CSA/2026/261215.pdf"
         }
       ]
     }

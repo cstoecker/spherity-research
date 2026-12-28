@@ -32,7 +32,7 @@
   const REGIONS = {
     world: { label: "World", box: null },
     "north-america": { label: "North America", lon: [-128, -62], latCenter: 37 },
-    europe: { label: "Europe", lon: [-12, 36], latCenter: 46.3 }
+    europe: { label: "Europe", lon: [-28, 49], latCenter: 50.6 }
   };
   const regionBox = id => {
     const region = REGIONS[id];

@@ -1,8 +1,8 @@
 - title: "Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure"
   publication_type: paper
   type: Weekly briefing · Cyber pressure on critical infrastructure
-  date_label: Edition 6 · 21 December 2026 · Christmas edition
-  date_iso: '2026-12-21'
+  date_label: Edition 7 · 28 December 2026 · Year-end edition
+  date_iso: '2026-12-28'
   description: "A weekly register of cyber incidents, responses and defensive AI at critical infrastructure and government, with the deck and an interactive map."
   byline: Dr. Carsten Stöcker · Spherity GmbH
   topics:
@@ -10,9 +10,9 @@
   - Critical infrastructure
   - AI for defence
   filters: resilience ai infrastructure
-  search: reading the fault lines weekly briefing cyber attack map interactive map time journey cyberattacks critical infrastructure government ai-driven cyberattacks ai burst defence overload cyber triage cyber conflict containment trusted channel ai day before q-day ai for defence frontier ai cyber defense gemini titanium project glasswing gpt-6 cyber export controls maryland state of emergency transnet durban kritische infrastruktur cyberangriff christmas edition holiday cover pqc and ai cryptanalysis cryptographic emergency planning black start business wallet authorised channel air gap nine patterns carsten stöcker spherity
+  search: reading the fault lines weekly briefing cyber attack map interactive map time journey cyberattacks critical infrastructure government ai-driven cyberattacks ai burst defence overload cyber triage cyber conflict containment trusted channel ai day before q-day ai for defence frontier ai cyber defense gemini titanium project glasswing gpt-6 cyber export controls maryland state of emergency transnet durban kritische infrastruktur cyberangriff ubiquitous offensive ai board priority 2027 prediction offline by choice year-end edition christmas edition holiday cover pqc and ai cryptanalysis cryptographic emergency planning black start business wallet authorised channel air gap nine patterns carsten stöcker spherity
   image: /assets/preview-cyber-defence-fault-lines-weekly-briefing.webp
-  image_alt: Reading the Fault Lines weekly briefing, with the first slide of edition 6.
+  image_alt: Reading the Fault Lines weekly briefing, with the first slide of edition 7.
   image_width: 1200
   image_height: 630
   media_class: card-media-wide
@@ -34,7 +34,7 @@
     url: /fault-lines/business-wallet/
     secondary: true
   - label: Deck PDF
-    url: /Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-6-2026-12-21.pdf
+    url: /Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-7-2026-12-28.pdf
     arrow: ↓
     secondary: true
 - title: "Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI"
