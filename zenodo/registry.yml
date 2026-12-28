@@ -599,6 +599,47 @@ entries:
     reason: "Paper G v1.0 (sole author). DOI reserved and record published on 8 Dec 2026 on the author's explicit go. On 8 Dec 2026 the author confirmed the confidentiality, rights and metadata gates and the claim register 0.5 review, accepted the open points as stated limits, and asked for the DOI reservation; a management summary is added to the record."
     gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
 
+  - id: negative-trust-misuse-of-valid-authority
+    page: docs/negative-trust-misuse-of-valid-authority.md
+    title: "Negative Trust: Detecting the Misuse of Valid Authority by People, Machines and AI Agents: Polarity, Tripwire-on-Verify and Map-Blind Custody"
+    version: "1.0"
+    publication_date: "2026-12-30"
+    publication_type: workingpaper
+    description: "Zero Trust asks whether a principal may use a resource. It is not designed to see a principal who may, and does so for the wrong reason: an insider, an external attacker with a stolen account, a compromised service, a steered AI agent, or a protective AI that has itself been subverted. This paper gives the misuse of valid authority a sensor.\n\nIt adds a second coordinate to trust, polarity: an artefact is either released so that someone can rely on it, or placed so that no legitimate task ever needs it. Touching, presenting or exporting a negative artefact yields evidence about the principal without inspecting genuine activity. The paper contributes a model in which this negative layer raises no assurance level and changes no released task; tripwire-on-verify, which moves the last step that separates decoys from genuine artefacts to an authenticated online lookup; a breakdown of false alarms based on released tasks, with arming only after a trial phase; and map-blind custody, in which no single role, the platform operator or the protective AI can list all decoys alone. Decoys are woven into production without a filter that would reveal them, because production decides on positive release evidence only. The paper extends the approach to attacking AI agents and to the defender's own AI, and it runs the custody of the decoys under Zero Trust: no function answers whether an artefact is a decoy, receipts about genuine use are written under keys that do not open, and the leaks that remain are stated. An event starts containment, inspection and, against attacking sessions, counter-actions under mandates. All of them stay inside the defender's own domain; counter-exploitation is excluded. The method is published in full, while the map, keys, seeds and thresholds of a deployment stay secret.\n\nThe evidence is design-level. Seven bounded models check the stated rules, and all 183 seeded rule violations are caught. Nothing is measured in a deployment: the paper claims no detection rate, no false-alarm rate and no delay of real attackers. Legal positions are the author's reading, not legal advice."
+    keywords: ["negative trust", "zero trust", "insider threat", "AI agent security", "deception technology", "honeytokens", "decoys", "tripwires", "digital identity", "verifiable credentials", "key custody", "separation of duties", "privacy-enhancing technologies", "bounded model checking", "employee data protection"]
+    files:
+      - /Spherity-Research-Negative-Trust-Management-Summary.pdf
+      - /Spherity-Research-Negative-Trust-Article.pdf
+      - /Spherity-Research-Negative-Trust-S1-Claim-Register.pdf
+      - /Spherity-Research-Negative-Trust-S3-Prior-Art-Ledger.pdf
+      - /downloads/Spherity-Research-Negative-Trust-Models-and-Figures.zip
+    related_identifiers:
+      - relation: references
+        identifier: "10.5281/zenodo.24979016"
+      - relation: references
+        identifier: "10.5281/zenodo.24691030"
+      - relation: references
+        identifier: "10.5281/zenodo.24691034"
+      - relation: references
+        identifier: "10.5281/zenodo.24293613"
+    notes_for_zenodo: >-
+      Research cut-off: external sources checked to 28 December 2026. The record holds one work: a management
+      summary, the research article, the claim register, the prior-art ledger, and a ZIP archive with the
+      bounded models, their recorded results and the figures (code under Apache 2.0, text and figures under CC
+      BY 4.0). All examples are constructed. The method is disclosed in full; no parameters of any deployment
+      are included. Defensive publication: no patent has been filed on the method described, and none is
+      planned. Drafting, research support, the models, the figures and the reviews used AI tools under the
+      author's direction; the reviews were made by AI agents and are neither a peer review nor a legal review.
+      The author reviewed the claims and is responsible for the content.
+    status: published
+    zenodo:
+      doi: 10.5281/zenodo.25724245
+      concept_doi: 10.5281/zenodo.25724244
+      record_id: 25724245
+      published: "2026-12-28T17:29Z"
+    reason: "Paper N v1.0 (sole author). DOI reserved, draft reviewed by the author and record published on 28 Dec 2026 on the author's explicit go; the title page and the record carry the publication date 30 Dec 2026. The author confirmed the confidentiality, disclosure, rights and metadata gates."
+    gates: { confidentiality: pass, disclosure: pass, coauthors: n/a, rights: pass, metadata_review: pass }
+
   - id: planned-agent-key-management-safety-kernel
     status: hold
     reason: "Manuscript in preparation. The mechanisms are the author's own IP (confirmed 10 Nov 2026); third-party project context is left out. Publication policy decided (publish, no patent filing)."

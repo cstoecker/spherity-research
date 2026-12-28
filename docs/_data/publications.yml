@@ -1,3 +1,35 @@
+- title: "Negative Trust: Detecting the Misuse of Valid Authority by People, Machines and AI Agents"
+  publication_type: paper
+  type: Research paper and management summary · Decoys, Zero Trust and AI agents
+  date_label: Version 1.0 · 30 December 2026
+  date_iso: '2026-12-30'
+  description: "Decoys that no task needs make the misuse of valid access visible: by insiders, attackers with stolen accounts and misled AI agents, without reading genuine work."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Cyber resilience
+  - Identity
+  - Trusted AI
+  filters: resilience ai identity infrastructure
+  search: negative trust misuse of valid authority valid access polarity tripwire-on-verify map-blind custody honeypot honeypots honeytoken honeytokens decoy decoys deception technology cyber deception insider threat insider attack stolen account compromised credentials apt advanced persistent threat ai burst attack nation-state zero trust zta zero trust architecture ai agent security agentic ai misled ai agent prompt injection protective ai threshold cryptography attested execution separation of duties digital identity verifiable credentials incident response nis2 gdpr dsgvo betrvg works council betriebsrat employee data protection bounded model checking defensive publication zenodo carsten stöcker carsten stoecker spherity
+  image: /assets/preview-negative-trust-misuse-of-valid-authority.webp
+  image_alt: "Negative Trust: Detecting the Misuse of Valid Authority research preview with the research article cover."
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + PDFs + bounded models + 7 figures
+  links:
+  - label: Read the research
+    url: /negative-trust-misuse-of-valid-authority.html
+    arrow: →
+  - label: Management summary
+    url: /Spherity-Research-Negative-Trust-Management-Summary.pdf
+    arrow: ↓
+    secondary: true
+  - label: Article PDF
+    url: /Spherity-Research-Negative-Trust-Article.pdf
+    arrow: ↓
+    secondary: true
+
 - title: "Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure"
   publication_type: paper
   type: Weekly briefing · Cyber pressure on critical infrastructure

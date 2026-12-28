@@ -744,3 +744,26 @@
     - "Physical AI"
   visual: "/assets/gate-decisions-runtime-authority/v1.0/article-cover.jpg"
   visual_fit: "contain"
+
+- publication_url: "/negative-trust-misuse-of-valid-authority.html"
+  output: "/assets/preview-negative-trust-misuse-of-valid-authority.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "PAPER N · ARTICLE + SUMMARY + MODELS"
+  title_size: 58
+  title_lines:
+    - "Negative Trust"
+  subtitle_size: 25
+  subtitle_lines:
+    - "Detecting the misuse of valid authority"
+    - "by people, machines and AI agents"
+  deck_lines:
+    - "Decoys that no task needs show when"
+    - "valid access is misused."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics:
+    - "Cyber resilience"
+    - "Identity"
+    - "Trusted AI"
+  visual: "/assets/negative-trust/v1.0/article-cover.jpg"
+  visual_fit: "contain"
