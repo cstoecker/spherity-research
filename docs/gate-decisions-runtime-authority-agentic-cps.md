@@ -29,7 +29,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-12-08"
-last_modified_at: "2026-12-08"
+last_modified_at: "2026-12-28"
 research_cutoff: "2026-12-08"
 research_cutoff_label: "External sources checked to this date; agency positions as of 7 December 2026 and planning dates as of 8 December 2026; legal facts read as of December 2026"
 lang: "en"
@@ -393,6 +393,9 @@ related_publications:
   - title: "Revocation and Containment in AI Agent Networks"
     url: "/ai-agent-revocation-containment-multi-agent-systems.html"
     context: "Earlier work on revocation, status propagation, finite leases and bounded containment, on which the withdrawal and in-flight reaction build."
+  - title: "Negative Trust: Detecting the Misuse of Valid Authority"
+    url: "/negative-trust-misuse-of-valid-authority.html"
+    context: "Paper N embeds the lifecycle of decoys in the gates, permits and stop rules of this method and uses them to notice the misuse of valid authority."
 
 toc_items:
   - title: "Downloads"
@@ -574,6 +577,8 @@ The supplements are part of the publication. Where a supplement and the article 
 <h2 id="series">Related work in the series</h2>
 
 This paper is part of the series [Securing Agentic Cyber-Physical Systems]({{ '/securing-agentic-cyber-physical-systems.html' | relative_url }}). It builds on [Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}) ([doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030)) without restating it: Paper H states what must hold for every artefact an agentic cyber-physical system relies on, and this paper gives the delivery and governance method that produces those artefacts and keeps them valid. It also uses the claim classes and authority status semantics of [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}) ([doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034)), and the runtime-assurance and revocation work listed below.
+
+Later work outside the series: [Paper N, Negative Trust]({{ '/negative-trust-misuse-of-valid-authority.html' | relative_url }}), version 1.0 of 30 December 2026 ([doi:10.5281/zenodo.25724245](https://doi.org/10.5281/zenodo.25724245)), embeds the lifecycle of decoys in the gates, permits and stop rules of this method and uses them to notice when valid authority is misused.
 
 <h2 id="references">Selected references</h2>
 

@@ -29,7 +29,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-11-30"
-last_modified_at: "2026-12-08"
+last_modified_at: "2026-12-28"
 research_cutoff: "2026-11-30"
 research_cutoff_label: "External sources checked to this date (final review checks; most sources accessed earlier, as dated in the references); legal facts read as of November 2026"
 lang: "en"
@@ -527,6 +527,9 @@ related_publications:
   - title: "PACE: Verifiable Safety and Cyber Evidence Graphs for Physical AI"
     url: "/physical-ai-compliance-evidence-pace.html"
     context: "Earlier work on verifiable safety and cyber evidence for physical AI, cited as anticipating part of the runtime-observation rules."
+  - title: "Negative Trust: Detecting the Misuse of Valid Authority"
+    url: "/negative-trust-misuse-of-valid-authority.html"
+    context: "Paper N adds the counterpart to this model: artefacts that nobody should ever rely on, placed so that their use shows the misuse of valid authority."
 
 toc_items:
   - title: "Downloads"
@@ -712,6 +715,8 @@ The HO5 frame snapshot files, and texts built from them, are not redistributed, 
 This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), treats meaning as a supply chain for verifiable credentials and JSON-LD; this paper relies on it and does not repeat it. [Paper B, High-Assurance W3C Verifiable Credentials]({{ '/high-assurance-w3c-vc-baseline.html' | relative_url }}), deposited in parallel in a separate Zenodo record ([doi:10.5281/zenodo.24691034](https://doi.org/10.5281/zenodo.24691034)), treats credential-level context integrity and supplies the assessment model QEU used at commit points; Paper B in turn takes its authority and evidence classes from this paper's taxonomy (S8, S9).
 
 This paper is also the first paper of the series [Securing Agentic Cyber-Physical Systems]({{ '/securing-agentic-cyber-physical-systems.html' | relative_url }}). [Paper G, the Agentic CPS Delivery Method]({{ '/gate-decisions-runtime-authority-agentic-cps.html' | relative_url }}), version 1.0 of 8 December 2026 ([doi:10.5281/zenodo.24979016](https://doi.org/10.5281/zenodo.24979016)), builds on it with the delivery and governance method that produces the artefacts this model describes.
+
+Later work outside the series: [Paper N, Negative Trust]({{ '/negative-trust-misuse-of-valid-authority.html' | relative_url }}), version 1.0 of 30 December 2026 ([doi:10.5281/zenodo.25724245](https://doi.org/10.5281/zenodo.25724245)), adds artefacts that nobody should ever rely on, so that their use shows the misuse of valid authority by people, machines and AI agents.
 
 <h2 id="references">Selected references</h2>
 

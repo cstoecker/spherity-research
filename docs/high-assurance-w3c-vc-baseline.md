@@ -29,7 +29,7 @@ author_affiliations:
   - "Dr. Carsten Stöcker — Spherity GmbH"
 affiliation: "Spherity GmbH"
 date: "2026-11-30"
-last_modified_at: "2026-11-30"
+last_modified_at: "2026-12-28"
 research_cutoff: "2026-11-30"
 research_cutoff_label: "Web sources accessed 17 November 2026, primary-source checks 24 November 2026, later editions read 27 November and final review checks to this date"
 lang: "en"
@@ -387,6 +387,9 @@ related_publications:
   - title: "European Business Wallets: Regulation, Roadmap and Business Value"
     url: "/ebw-roadmap.html"
     context: "Background on the proposed European Business Wallet Regulation, which the paper's EU reference case reads as a proposal still in the legislative procedure."
+  - title: "Negative Trust: Detecting the Misuse of Valid Authority"
+    url: "/negative-trust-misuse-of-valid-authority.html"
+    context: "Paper N builds on the levels of positive trust used here and asks the opposite question: how to notice that a genuine credential or mandate is being misused."
 
 toc_items:
   - title: "Downloads"
@@ -539,6 +542,8 @@ ETSI documents are cited, not redistributed.
 <h2 id="programme">Related work in the programme</h2>
 
 This paper is part of the research programme [Securing Meaning in Trust Infrastructure]({{ '/securing-meaning-in-trust-infrastructure.html' | relative_url }}). It turns the 91 requirements of [Paper A, Securing the Semantic Supply Chain]({{ '/securing-semantic-supply-chain.html' | relative_url }}), into requirements per role; Supplement S6 records which it incorporates, merges, assigns to modules, defers or treats as experimental. Its authority and evidence classes, class integrity and status semantics come from the supply-chain taxonomy of [Paper H, Secure Supply-Chain Thinking for Agentic Cyber-Physical Systems]({{ '/secure-supply-chain-thinking-agentic-cps.html' | relative_url }}), deposited in parallel in a separate Zenodo record ([doi:10.5281/zenodo.24691030](https://doi.org/10.5281/zenodo.24691030)), which in turn uses this paper's assessment model QEU at its commit points.
+
+Later work: [Paper N, Negative Trust]({{ '/negative-trust-misuse-of-valid-authority.html' | relative_url }}), version 1.0 of 30 December 2026 ([doi:10.5281/zenodo.25724245](https://doi.org/10.5281/zenodo.25724245)), adds a second coordinate to the levels of positive trust. It uses decoys that no task needs to notice when valid authority is misused.
 
 <h2 id="references">Selected references</h2>
 
