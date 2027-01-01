@@ -13,17 +13,17 @@
   output: /assets/preview-verifiable-world-models.webp
   style: research-grid-v1
   mode: generated
-  format_label: RESEARCH PAPER · CRITICAL REVIEW
+  format_label: RESEARCH PAPER · POSITION AND REVIEW
   title_size: 46
   title_lines:
   - Verifiable
-  - World Models?
+  - World Models
   subtitle_size: 25
   subtitle_lines:
   - Provenance, authority & revocation
   deck_lines:
-  - A critical test for industrial AI,
-  - with a claims register.
+  - Why they are a necessity
+  - for industrial AI.
   byline: Dr. Carsten Stöcker · Spherity GmbH
   visual: /assets/verifiable-world-models/social-visual.png
   visual_fit: contain

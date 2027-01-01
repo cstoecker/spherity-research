@@ -1,18 +1,18 @@
-- title: "Verifiable World Models? Provenance, Authority and Revocation for Industrial AI"
+- title: "Verifiable World Models: Why Provenance, Authority and Revocation Are a Necessity for Industrial AI"
   publication_type: paper
-  type: Research paper · Critical review with claims register
-  date_label: 31 December 2026
-  date_iso: '2026-12-31'
-  description: "Critical review of AI world models and data provenance: what a verifiable world model adds for industrial AI, what prior work covers, and where it fails."
+  type: Research paper · Position paper with prior-art review and claims register
+  date_label: 1 January 2027
+  date_iso: '2027-01-01'
+  description: "Why industrial AI needs verifiable world models: error budgets, signed facts with authority and revocation, prior work, limits and a test."
   byline: Dr. Carsten Stöcker · Spherity GmbH
   topics:
   - Trusted AI
   - Evidence graphs
   - Identity
   filters: ai identity wallets infrastructure dpp
-  search: verifiable world model attested world state ai world models data provenance evidence graph knowledge graph digital twin verifiable credentials revocation status lists ai agent identity mandates authority guaranteed safe ai trusted ai industrial ai european business wallet digital product passport battery passport claims register weltmodell ki digitaler zwilling datenherkunft unternehmenswallet industrielle ki carsten stöcker spherity
+  search: verifiable world model attested world state ai world models data provenance evidence graph knowledge graph digital twin verifiable credentials revocation status lists ai agent identity mandates authority guaranteed safe ai trusted ai industrial ai european business wallet digital product passport battery passport claims register ai reliability six sigma ppm evidence defect rate deterministic guardrail weltmodell ki digitaler zwilling datenherkunft unternehmenswallet industrielle ki carsten stöcker spherity
   image: /assets/preview-verifiable-world-models.webp
-  image_alt: Verifiable World Models research preview with a diagram of signed assertions feeding a deterministic check.
+  image_alt: "Research preview: Verifiable World Models. Why provenance, authority and revocation are a necessity for industrial AI, with a diagram of signed assertions feeding a deterministic check."
   image_width: 1200
   image_height: 630
   media_class: card-media-wide

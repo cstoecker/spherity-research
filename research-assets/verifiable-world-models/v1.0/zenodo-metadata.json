@@ -2,7 +2,7 @@
   "metadata": {
     "upload_type": "publication",
     "publication_type": "workingpaper",
-    "title": "Verifiable World Models? Provenance, Authority and Revocation for Industrial AI",
+    "title": "Verifiable World Models: Why Provenance, Authority and Revocation Are a Necessity for Industrial AI",
     "creators": [
       {
         "name": "Stöcker, Carsten",
@@ -10,8 +10,8 @@
         "orcid": "0009-0003-7417-8872"
       }
     ],
-    "description": "<p>This paper tests a thesis instead of defending it. The thesis says that the \"world models\" of current AI are learned predictors that cannot say where a fact came from, who asserted it, under which authority, in which version, or whether it has been revoked, and that a <em>verifiable world model</em>, in which every fact is a signed, versioned and revocable assertion and every verdict a signed record that can be re-derived, would therefore be a distinctive contribution. We checked the thesis against the literature on world models, on safety architectures that require a world model, and on provenance, trust management and credential standards, with searches completed on 31 December 2026.</p><p>The thesis survives only in a narrow form. Mainstream learned world models do not, in the papers we examined, record the provenance, authority or revocation of individual facts. But the unqualified claim is false: several 2026 preprints attach provenance to world-model state, the contrast between opaque generative models and auditable knowledge bases was argued in 2023, and every building block of the proposed design has at least partial prior art, some of it thirty years old. The term \"verifiable world model\" is already used with two other meanings, and a store of signed facts has no dynamics, so it is not a world model by most of the definitions we read. We therefore propose the more modest name <strong>attested world state</strong> and define it precisely. What we did not find in a single published work is the combination of issuer-signed assertions, a checkable chain of authority from a register through a legal entity and a mandate to an agent, two time axes, revocation that reaches dependent conclusions, and signed verdicts that can be re-derived, evaluated in a cross-organisational industrial setting. That is an integration and evaluation gap, not a new primitive. We state the limits, list open questions, and propose an evaluation that could show the idea to be wrong. Claims taken from sources are traced to a claims register published with the paper; definitions, examples and proposals are marked as the author's own.</p>",
-    "publication_date": "2026-12-31",
+    "description": "<p>This paper argues that industrial AI in regulated and safety-relevant settings needs a verifiable world model: a world model whose facts are held in a record in which every fact is an assertion signed by its source, carries a version, can be revoked, and comes from a party whose authority to assert it can be checked, and in which every verdict that depends on those facts is a signed record that can be re-derived. The argument rests on error budgets. In some regulated domains, such as large aeroplanes, high-integrity safety systems and sterile medicines, the tolerated failure rates lie at one in a million or far below, each in its own unit, while the error rates published for learned models and agents on the benchmarks we found are in per cent. A gap of that size is closed by the system around the model. Deterministic checking of model proposals, which is explicit in the published agent architectures of several major vendors and is becoming a standard component, removes only the errors it can test on the facts it is given. We count a decision that rested on a stale, revoked, superseded, forged or unauthorised fact as defective, whatever the outcome.</p><p>Before taking this position we tested three narrower claims against the literature, with searches completed on 1 January 2027, and we report what did not survive. The necessity argument itself is reasoned, not tested. Every building block has at least partial prior art, some of it thirty years old, and several 2026 preprints come close to the whole design. The term \"verifiable world model\" is already used with two other meanings, and a store of signed facts predicts nothing, so we name the record itself an <strong>attested world state</strong> and define it precisely. Signatures prove origin and integrity, never truth. The paper adopts the known elements with credit and proposes three contributions of its own: an evidence defect rate with its own budget next to model error, the outline of a rule set for what a revocation means for earlier machine verdicts depending on its reason, and a falsifiable evaluation across independent organisations. All three are partly covered by earlier work, which we name. What we did not find in one published work is the combination of issuer-signed assertions, a checkable chain of authority from a register through a legal entity and a mandate to an agent, two time axes, revocation that reaches dependent conclusions and re-derivable signed verdicts, evaluated in a cross-organisational industrial setting. Claims taken from sources are traced to a claims register published with the paper; definitions, examples and proposals are marked as the author's own.</p>",
+    "publication_date": "2027-01-01",
     "language": "eng",
     "access_right": "open",
     "license": "cc-by-4.0",
@@ -19,6 +19,9 @@
       "Verifiable world model",
       "Attested world state",
       "AI world models",
+      "AI reliability",
+      "Six Sigma",
+      "Evidence defect rate",
       "Data provenance",
       "Evidence graph",
       "AI agent identity",
@@ -41,6 +44,6 @@
         "scheme": "url"
       }
     ],
-    "notes": "The author is chief executive and founder of Spherity GmbH, which funded this work and develops credential and organisational-identity software; the thesis tested here concerns Spherity's own positioning. Literature search, source verification and drafting were carried out with AI assistance under the author's direction. The author is responsible for the content."
+    "notes": "The author is chief executive and founder of Spherity GmbH, which funded this work and develops credential and organisational-identity software; the position argued here concerns Spherity's own field and positioning. Literature search, source verification and drafting were carried out with AI assistance under the author's direction. The author is responsible for the content."
   }
 }

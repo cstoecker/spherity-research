@@ -5,6 +5,12 @@
 .claim-ref { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.62em; line-height: 0; white-space: nowrap; }
 .claim-ref a { text-decoration: none; }
 .claim-ref a:hover, .claim-ref a:focus-visible { text-decoration: underline; }
+.table-scroll[aria-label^="Illustrative"] .academic-table, .table-scroll[aria-label^="Contributions"] .academic-table { min-width: 0; }
+@media screen and (max-width: 640px) {
+  .table-scroll[aria-label^="Illustrative"] .academic-table, .table-scroll[aria-label^="Contributions"] .academic-table { min-width: 660px; table-layout: fixed; }
+  .table-scroll[aria-label^="Illustrative"] th:first-child { width: 10rem; }
+  .table-scroll[aria-label^="Contributions"] th:first-child { width: 13rem; }
+}
 .claims-register { min-width: 1080px; table-layout: fixed; font-size: 0.8rem; }
 .claims-register th, .claims-register td { overflow-wrap: anywhere; }
 .claims-register tbody th { white-space: nowrap; }
