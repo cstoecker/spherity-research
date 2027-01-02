@@ -1,3 +1,31 @@
+- title: "Verifiable World Models: Why Provenance, Authority and Revocation Are a Necessity for Industrial AI"
+  publication_type: paper
+  type: Research paper · Position paper with prior-art review and claims register
+  date_label: 1 January 2027
+  date_iso: '2027-01-01'
+  description: "Why industrial AI needs verifiable world models: error budgets, signed facts with authority and revocation, prior work, limits and a test."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Trusted AI
+  - Evidence graphs
+  - Identity
+  filters: ai identity wallets infrastructure dpp
+  search: verifiable world model attested world state ai world models data provenance evidence graph knowledge graph digital twin verifiable credentials revocation status lists ai agent identity mandates authority guaranteed safe ai trusted ai industrial ai european business wallet digital product passport battery passport claims register ai reliability six sigma ppm evidence defect rate deterministic guardrail weltmodell ki digitaler zwilling datenherkunft unternehmenswallet industrielle ki carsten stöcker spherity
+  image: /assets/preview-verifiable-world-models.webp
+  image_alt: "Research preview: Verifiable World Models. Why provenance, authority and revocation are a necessity for industrial AI, with a diagram of signed assertions feeding a deterministic check."
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + 2 figures + claims register (CSV, JSON)
+  links:
+  - label: Read the research
+    url: /verifiable-world-models-provenance-industrial-ai.html
+    arrow: →
+  - label: Claims register CSV
+    url: /downloads/verifiable-world-models/claims-register.csv
+    arrow: ↓
+    secondary: true
+
 - title: "Proofs over Statements: Verifiable Evidence Graphs"
   publication_type: paper
   type: Research paper and executive brief · Credential formats for industrial graphs

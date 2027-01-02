@@ -1,0 +1,35 @@
+/* Verifiable World Models paper only: claim markers, claims register, table captions and row headers. */
+.table-scroll { container-type: inline-size; }
+.caption-text { display: block; position: sticky; left: 0; box-sizing: border-box; width: 100%; max-width: 100cqw; padding: 0.7rem 0.9rem 0; }
+.academic-table tbody th { padding: 0.8rem 0.9rem; text-align: left; vertical-align: top; border-top: 1px solid var(--border-soft); }
+.claim-ref { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.62em; line-height: 0; white-space: nowrap; }
+.claim-ref a { text-decoration: none; }
+.claim-ref a:hover, .claim-ref a:focus-visible { text-decoration: underline; }
+.table-scroll[aria-label^="Illustrative"] .academic-table, .table-scroll[aria-label^="Contributions"] .academic-table { min-width: 0; }
+@media screen and (max-width: 640px) {
+  .table-scroll[aria-label^="Illustrative"] .academic-table, .table-scroll[aria-label^="Contributions"] .academic-table { min-width: 660px; table-layout: fixed; }
+  .table-scroll[aria-label^="Illustrative"] th:first-child { width: 10rem; }
+  .table-scroll[aria-label^="Contributions"] th:first-child { width: 13rem; }
+}
+.claims-register { min-width: 1080px; table-layout: fixed; font-size: 0.8rem; }
+.claims-register th, .claims-register td { overflow-wrap: anywhere; }
+.claims-register tbody th { white-space: nowrap; }
+.claims-register th:nth-child(1) { width: 7rem; }
+.claims-register th:nth-child(4) { width: 4.6rem; }
+.claims-register th:nth-child(5) { width: 6.6rem; }
+.claims-register th:nth-child(6) { width: 6.6rem; }
+.claims-register tr { scroll-margin-top: 1rem; }
+.claims-register tr:target { background: #fff8d6; }
+.reference-list li { overflow-wrap: anywhere; }
+@media print {
+  .table-scroll { container-type: normal; }
+  .caption-text { position: static; max-width: none; }
+  .academic-table:not(.claims-register) { break-inside: avoid; }
+  .academic-table.claims-register { min-width: 0; font-size: 6.6pt; }
+  .academic-table.claims-register th, .academic-table.claims-register td { padding: 3pt; }
+  .academic-table.claims-register th:nth-child(1) { width: 46pt; }
+  .academic-table.claims-register th:nth-child(4) { width: 28pt; }
+  .academic-table.claims-register th:nth-child(5) { width: 47pt; }
+  .academic-table.claims-register th:nth-child(6) { width: 44pt; }
+  .claims-register tr, .reference-list li { break-inside: avoid; }
+}

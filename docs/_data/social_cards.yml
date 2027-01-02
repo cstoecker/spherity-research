@@ -9,6 +9,25 @@
   deck_lines: [Building trust in the, digital economy.]
   topics: [Trusted AI, Digital identity, Product passports, Data spaces]
 
+- publication_url: /verifiable-world-models-provenance-industrial-ai.html
+  output: /assets/preview-verifiable-world-models.webp
+  style: research-grid-v1
+  mode: generated
+  format_label: RESEARCH PAPER · POSITION AND REVIEW
+  title_size: 46
+  title_lines:
+  - Verifiable
+  - World Models
+  subtitle_size: 25
+  subtitle_lines:
+  - Provenance, authority & revocation
+  deck_lines:
+  - Why they are a necessity
+  - for industrial AI.
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  visual: /assets/verifiable-world-models/social-visual.png
+  visual_fit: contain
+
 - publication_url: /top-10-global-ai-safety-companies-2026.html
   output: /assets/preview-global-ai-safety-2026.webp
   style: research-grid-v1

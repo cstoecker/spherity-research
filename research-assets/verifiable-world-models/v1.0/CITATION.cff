@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: Please cite the paper given under preferred-citation.
+title: 'Verifiable World Models: Why Provenance, Authority and Revocation Are a Necessity for Industrial AI'
+authors:
+  - family-names: Stöcker
+    given-names: Carsten
+    affiliation: Spherity GmbH
+    orcid: https://orcid.org/0009-0003-7417-8872
+version: '1.0'
+date-released: '2027-01-01'
+license: CC-BY-4.0
+url: https://spherity.github.io/spherity-research/verifiable-world-models-provenance-industrial-ai.html
+abstract: 'This paper argues that industrial AI in regulated and safety-relevant settings needs a verifiable world model: a world model whose facts are held in a record in which every fact is an assertion signed by its source, carries a version, can be revoked, and comes from a party whose authority to assert it can be checked, and in which every verdict that depends on those facts is a signed record that can be re-derived. The argument rests on error budgets. In some regulated domains, such as large aeroplanes, high-integrity safety systems and sterile medicines, the tolerated failure rates lie at one in a million or far below, each in its own unit, while the error rates published for learned models and agents on the benchmarks we found are in per cent. A gap of that size is closed by the system around the model. Deterministic checking of model proposals, which is explicit in the published agent architectures of several major vendors and is becoming a standard component, removes only the errors it can test on the facts it is given. We count a decision that rested on a stale, revoked, superseded, forged or unauthorised fact as defective, whatever the outcome.
+
+
+  The paper sits at an intersection. People want world models in order to predict, plan and act. Each of these steps rests on facts, models and mandates that come from other organisations, and the quality of a prediction says nothing about whether they are genuine, authorised and still valid. That is the task of trust infrastructure: organisational identity and business wallets, Digital Product Passports, provenance for AI models and services, mandates for agents, key management, and verifiable evidence graphs built on open standards and open-world semantics. Section 13.3 maps each of these to the design and to Spherity''s published work, and separates what is offered today from what is a proposal.
+
+
+  Before taking this position we tested three narrower claims against the literature, with searches completed on 1 January 2027, and we report what did not survive. The necessity argument itself is reasoned, not tested. Every building block has at least partial prior art, some of it thirty years old, and several 2026 preprints come close to the whole design. The term "verifiable world model" is already used with two other meanings, and a store of signed facts predicts nothing, so we name the record itself an attested world state and define it precisely. Signatures prove origin and integrity, never truth. The paper adopts the known elements with credit and proposes three contributions of its own: an evidence defect rate with its own budget next to model error, the outline of a rule set for what a revocation means for earlier machine verdicts depending on its reason, and a falsifiable evaluation across independent organisations. All three are partly covered by earlier work, which we name. What we did not find in one published work is the combination of issuer-signed assertions, a checkable chain of authority from a register through a legal entity and a mandate to an agent, two time axes, revocation that reaches dependent conclusions and re-derivable signed verdicts, evaluated in a cross-organisational industrial setting. Claims taken from sources are traced to a claims register published with the paper; definitions, examples and proposals are marked as the author''s own.'
+keywords:
+  - Verifiable world model
+  - Attested world state
+  - AI world models
+  - AI reliability
+  - Six Sigma
+  - Evidence defect rate
+  - Data provenance
+  - Evidence graph
+  - AI agent identity
+  - Verifiable credentials
+  - Revocation and status lists
+  - European Business Wallet
+  - Digital product passport
+  - AI Service Passport
+  - AI provenance
+  - Trust infrastructure
+  - Zero trust architecture
+  - Key management
+  - Battery passport
+  - Industrial AI
+  - Trusted AI
+  - Guaranteed Safe AI
+  - Digital twin
+  - Knowledge graph
+preferred-citation:
+  type: report
+  title: 'Verifiable World Models: Why Provenance, Authority and Revocation Are a Necessity for Industrial AI'
+  authors:
+    - family-names: Stöcker
+      given-names: Carsten
+      affiliation: Spherity GmbH
+      orcid: https://orcid.org/0009-0003-7417-8872
+  institution:
+    name: Spherity GmbH
+  year: 2027
+  month: 1
+  version: '1.0'
+  url: https://spherity.github.io/spherity-research/verifiable-world-models-provenance-industrial-ai.html
+  license: CC-BY-4.0
